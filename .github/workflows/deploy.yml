@@ -73,7 +73,7 @@ jobs:
           docker run -d \
             --name bmride \
             --restart unless-stopped \
-            -p 8080:80 \
+            -p 8005:80 \
             --add-host=host.docker.internal:host-gateway \
             -v /srv/bmride/storage:/var/www/html/storage \
             -v /srv/bmride/.env:/var/www/html/.env:ro \
