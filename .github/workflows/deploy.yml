@@ -85,9 +85,6 @@ jobs:
       - name: Discover packages
         run: docker exec bmride php artisan package:discover --ansi
 
-      - name: Run migrations
-        run: docker exec bmride php artisan migrate --force
-
       - name: Cache config, routes, views
         run: |
           docker exec bmride php artisan config:cache
