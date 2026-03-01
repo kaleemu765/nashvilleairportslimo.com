@@ -14,7 +14,7 @@ RUN npm run build
 # ============================================================
 # Stage 2: Install Composer dependencies (no scripts)
 # ============================================================
-FROM composer:2.7 AS composer-builder
+FROM composer:2.8 AS composer-builder
 
 WORKDIR /app
 
@@ -32,7 +32,7 @@ RUN composer dump-autoload --no-dev --optimize --no-scripts
 # ============================================================
 # Stage 3: Production image
 # ============================================================
-FROM php:8.2-fpm-alpine AS production
+FROM php:8.4-fpm-alpine AS production
 
 # Install system packages
 RUN apk add --no-cache \
