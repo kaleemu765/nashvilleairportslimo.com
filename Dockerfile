@@ -37,7 +37,6 @@ FROM php:8.4-fpm-alpine AS production
 # Install system packages
 RUN apk add --no-cache \
     nginx \
-    supervisor \
     curl \
     libpng-dev \
     libjpeg-turbo-dev \
@@ -76,7 +75,6 @@ COPY --chown=www-data:www-data --from=assets-builder /app/public/build ./public/
 
 # Copy Docker config files
 COPY docker/nginx/default.conf /etc/nginx/http.d/default.conf
-COPY docker/supervisord.conf /etc/supervisord.conf
 COPY docker/php/php.ini /usr/local/etc/php/conf.d/app.ini
 COPY docker/php/www.conf /usr/local/etc/php-fpm.d/www.conf
 COPY docker/entrypoint.sh /entrypoint.sh
@@ -97,4 +95,4 @@ RUN mkdir -p \
 EXPOSE 80
 
 ENTRYPOINT ["/entrypoint.sh"]
-CMD ["/usr/bin/supervisord", "-c", "/etc/supervisord.conf"]
+CMD ["nginx", "-g", "daemon off;"]

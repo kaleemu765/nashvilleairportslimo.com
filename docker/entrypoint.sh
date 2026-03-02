@@ -24,4 +24,7 @@ chmod -R 775 \
 # (composer dump-autoload used --no-scripts so this was skipped at build time)
 su -s /bin/sh www-data -c "php /var/www/html/artisan package:discover --ansi" || true
 
+# Start php-fpm in the background
+php-fpm -D
+
 exec "$@"

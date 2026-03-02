@@ -1,2 +1,30 @@
 User-agent: *
-Disallow:
+Allow: /
+Allow: /wp-admin/admin-ajax.php
+Allow: /wp-content/uploads/
+
+# Block Admin and System Areas
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /cgi-bin/
+Disallow: /xmlrpc.php
+
+# Block Temporary and Staging Areas
+Disallow: /tmp/
+Disallow: /test/
+Disallow: /staging/
+Disallow: /backup/
+
+# Block Low-Value Search & Parameters (Duplicate Content Control)
+Disallow: /?s=
+Disallow: /search/
+Disallow: /*?*replytocom
+
+# =========================
+# Sitemap Locations
+# =========================
+Sitemap: https://atlairportslimo.com/sitemap-main.xml
+Sitemap: https://atlairportslimo.com/sitemap-our-services.xml
+Sitemap: https://atlairportslimo.com/sitemap-fleet.xml
+Sitemap: https://atlairportslimo.com/sitemap-cities.xml
+Sitemap: https://atlairportslimo.com/sitemap-blogs.xml
