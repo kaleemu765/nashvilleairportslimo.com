@@ -55,7 +55,7 @@
                         </div>
                     </div>
 
-                    <livewire:contact-us-form />
+                    <livewire:components.contact-us-form />
                 </div>
 
                 <div class="col-md-6">
