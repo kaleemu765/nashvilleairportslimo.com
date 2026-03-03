@@ -3,11 +3,12 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
-                    <h1>Airport Transportation in Atlanta – Luxury Limo Service & Rates | ATL Airports Limo</h1>
+                    <h1>Nashville Airport Limo Services – Luxury Chauffeur Service | Nashville Airports Limo</h1>
 
                     <p class="breadcrum-p">
-                        Looking for affordable airport transportation in Atlanta? View our limo service rates, book
-                        luxury sedans, SUVs, and buses with 24/7 on-time pickup. Serving 40+ miles around Atlanta.
+                        Experience the ultimate in luxury Nashville airport transportation. Discover our premium limo
+                        rates and book high-end sedans, SUVs, and executive vans with guaranteed on-time pickups across
+                        the Nashville region.
                     </p>
 
                     <div class="breadcrumb-container">
@@ -36,33 +37,33 @@
         <div class="container">
             <div class="row">
                 <!-- Main Content -->
-                <div class="col-lg-8 order-lg-1">
+                <div>
                     <div class="sid-services-intro-section mb-50">
                         <div class="custom-heading02" style="font-size: 14px; margin-bottom: 30px">
                             <h2 style="font-size: 40px; margin-bottom: 7px !important">
-                                Elite Transportation Services Across Georgia
+                                Premium Transportation Services
                             </h2>
                         </div>
                         <p>
-                            At <b>Atl Airports Limo</b>, we specialize in delivering exceptional ground transportation
-                            services throughout Georgia. Whether you're traveling for business, attending a special
-                            event, or need reliable airport transfers, our team is dedicated to providing a smooth,
-                            stylish, and stress-free experience.
+                            At <b>Nashville Airports Limo</b>, we specialize in providing elite ground transportation
+                            results across the Middle Tennessee region. Whether you are traveling for business,
+                            coordinating a special event, or simply need a refined airport transfer, our team is
+                            dedicated to delivering a seamless, elegant, and worry-free experience.
                         </p>
                         <p>
-                            We proudly serve Atlanta, Savannah, Augusta, Macon, Athens, and surrounding areas, offering
-                            a full range of transportation options tailored to your needs. Our fleet of modern,
-                            well-maintained vehicles and highly trained chauffeurs are ready to accommodate individuals,
-                            families, and groups of all sizes.
+                            We proudly serve Nashville, Franklin, Brentwood, Murfreesboro, Hendersonville, and the
+                            surrounding areas. Our fleet of contemporary, well-appointed vehicles and professional
+                            chauffeurs stands ready to accommodate the diverse needs of families, business groups, and
+                            solo travelers alike.
                         </p>
                     </div>
 
                     <div class="row">
                         <!-- Service Card 1 -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-md-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
-                                    <img src="{{ asset('img/service-secs/airport-transfers.webp') }}"
+                                    <img src="{{ asset('img/services/airport-transportation.webp') }}"
                                         alt="Airport Transfer" />
                                 </div>
                                 <div class="service-body">
@@ -70,13 +71,13 @@
                                         <h4>Airport Transportation</h4>
                                     </div>
                                     <p class="sub-p-font-size1">
-                                        Punctual, stress-free <b>airport transfer</b> service across Georgia. Serving
-                                        ATL, Savannah, Augusta, and more.
+                                        Punctual, stress-free <b>airport transportation</b> across Tennessee.
+                                        Specializing in Nashville International Airport (BNA) and regional hubs.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a wire:navigate href="{{ route('airport-transportation') }}"
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}"
                                             class="btn btn-bin">
-                                            <span> Read More </span>
+                                            <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
@@ -88,10 +89,10 @@
                         </div>
 
                         <!-- Service Card 2 -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-md-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
-                                    <img src="{{ asset('img/service-secs/hourly-service.webp') }}"
+                                    <img src="{{ asset('img/services/corporate-transportation.webp') }}"
                                         alt="Hourly Service" />
                                 </div>
                                 <div class="service-body">
@@ -99,12 +100,12 @@
                                         <h4>Corporate transportation</h4>
                                     </div>
                                     <p class="sub-p-font-size1">
-                                        Flexible <b>hourly service</b> for executives and travelers who value time as
-                                        much as comfort.
+                                        Flexible <b>hourly chauffeur services</b> for VIPs and travelers who prioritize
+                                        their time and comfort above all else.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a wire:navigate href="#" class="btn btn-bin">
-                                            <span> Read More </span>
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
@@ -116,10 +117,10 @@
                         </div>
 
                         <!-- Service Card 3 -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-md-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
-                                    <img src="{{ asset('img/service-secs/corporate-limo.webp') }}"
+                                    <img src="{{ asset('img/services/wedding-limo.webp') }}"
                                         alt="Corporate Limo Service" />
                                 </div>
                                 <div class="service-body">
@@ -127,12 +128,12 @@
                                         <h4>Wedding limo</h4>
                                     </div>
                                     <p class="sub-p-font-size1">
-                                        Professional <b>corporate limo service</b> Delivering professionalism and
-                                        precision for all business needs.
+                                        Professional <b>corporate transportation</b> providing precision and
+                                        sophistication for all your business travel requirements in Nashville.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a wire:navigate href="#" class="btn btn-bin">
-                                            <span> Read More </span>
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
@@ -144,10 +145,10 @@
                         </div>
 
                         <!-- Service Card 4 -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-md-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
-                                    <img src="{{ asset('img/service-secs/cruise-port-transfers.webp') }}"
+                                    <img src="{{ asset('img/services/prom-limo.webp') }}"
                                         alt="Cruise Port Transfers" />
                                 </div>
                                 <div class="service-body">
@@ -155,12 +156,330 @@
                                         <h4>Prom Limo</h4>
                                     </div>
                                     <p class="sub-p-font-size1">
-                                        Seamless <b>cruise port transfers</b> city to ship. Reliable ETA tracking and
-                                        luggage support.
+                                        Premium <b>Nashville prom limo</b> services. Arrive in style and safety with our
+                                        dedicated chauffeur team for your special night.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a wire:navigate href="#" class="btn btn-bin">
-                                            <span> Read More </span>
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Shuttle Services -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/shuttle-services.webp') }}"
+                                        alt="Nashville Shuttle Services" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Shuttle Services</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Efficient and reliable <b>Nashville shuttle services</b> for groups of any size.
+                                        Perfect for corporate events, wedding guest transport, or coordinated outings
+                                        across Middle Tennessee.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hourly Service -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/hourly-service.webp') }}"
+                                        alt="Nashville Hourly Chauffeur Service" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Hourly Service</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Enjoy the ultimate flexibility with our <b>Nashville hourly service</b>. Keep a
+                                        professional chauffeur at your disposal for multi-stop meetings, shopping trips,
+                                        or dynamic itineraries.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bachelor Parties -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/bachelor-parties.webp') }}"
+                                        alt="Nashville Bachelor Parties Limo" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Bachelor Parties</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Celebrate in style with our <b>Nashville bachelor party transportation</b>. From
+                                        Broadway to Midtown, enjoy a safe, luxurious, and unforgettable ride for your
+                                        entire group.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Prom Limo -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/prom-limo.webp') }}"
+                                        alt="Nashville Prom Limo" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Prom Limo</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Make your night extraordinary with our <b>Nashville prom limo</b> services.
+                                        Arrive in style and safety with our dedicated chauffeur team ensuring a
+                                        glamorous experience.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Wine Tours -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/wine-tours.webp') }}"
+                                        alt="Nashville Wine Tours Limo" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Wine Tours</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Explore Middle Tennessee's vineyards with our luxury <b>Nashville wine
+                                            tours</b>. Sit back and relax as we handle the navigation through the scenic
+                                        countryside.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Funeral Transportation -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/funeral-transportation.webp') }}"
+                                        alt="Nashville Funeral Transportation" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Funeral Transportation</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Dignified and respectful <b>Nashville funeral transportation</b>. We provide
+                                        compassionate service to support families during difficult times with
+                                        professional coordination.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sports Events -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/sports-events-transortation.webp') }}"
+                                        alt="Nashville Sports Events Transportation" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Sports Events Transortation</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Skip the parking hassle with our <b>Nashville sports events transportation</b>.
+                                        Arrive at Nissan Stadium or Bridgestone Arena like a VIP and focus on the game.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Special Occasions -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/special-occasions.webp') }}"
+                                        alt="Nashville Special Occasions Limo" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Special Occasions</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Make milestones memorable with our <b>Nashville special occasion limo</b>
+                                        services. Whether it's an anniversary or birthday, we add a touch of elegance to
+                                        your celebration.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tours & Sightseeing -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/tours-and-sightseeing.webp') }}"
+                                        alt="Nashville Tours & Sightseeing" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Tours & Sightseeing</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Discover the Music City with our <b>Nashville tours & sightseeing</b> services.
+                                        Explore iconic landmarks and hidden gems with the comfort of a private
+                                        chauffeur.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Hotel Transportation -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/hotel-transportation.webp') }}"
+                                        alt="Nashville Hotel Transportation" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Hotel Transportation</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Seamless <b>Nashville hotel transportation</b> for travelers. We provide prompt
+                                        transfers between BNA and downtown Nashville's premier hotels and luxury
+                                        resorts.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
+                                        </a>
+                                        <a wire:navigate href="{{ route('book-online') }}"
+                                            class="btn btn-bin-transparent">
+                                            <span style="color: #e8b470"> Book Now </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Chauffeur Service -->
+                        <div class="col-md-4 mb-30">
+                            <div class="service-feature-box">
+                                <div class="service-media">
+                                    <img src="{{ asset('img/services/chauffeur-service.webp') }}"
+                                        alt="Nashville Premium Chauffeur Service" />
+                                </div>
+                                <div class="service-body">
+                                    <div class="custom-heading">
+                                        <h4>Chauffeur Service</h4>
+                                    </div>
+                                    <p class="sub-p-font-size1">
+                                        Experience excellence with our <b>Nashville chauffeur service</b>. Professional,
+                                        discreet, and dedicated to providing a superior level of ground transportation
+                                        for every passenger.
+                                    </p>
+                                    <div class="d-flex gap-2 mt-20">
+                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                            <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
@@ -172,14 +491,11 @@
                         </div>
                     </div>
                 </div>
-
-                <!-- Sidebar -->
-                <div class="col-lg-4 order-lg-2">
-                    <livewire:components.services-sidebar />
-                </div>
             </div>
         </div>
     </div>
 
     <livewire:components.cta-section />
 </div>
+
+

@@ -3,11 +3,11 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
-                    <h1>Explore Our Luxury Limo Fleet in Atlanta</h1>
+                    <h1>Discover Our Premium Nashville Limo Fleet</h1>
                     <p class="breadcrum-p">
-                        Explore our luxury limo fleet in Atlanta featuring premium sedans, SUVs, sprinters, and charter
-                        buses. Perfect for airport transfers, weddings, and corporate travel. Available 24/7
-                        across 40+ miles.
+                        Explore our elite Nashville limo fleet, featuring luxury sedans, spacious SUVs, executive
+                        Sprinters, and professional charter buses. Ideal for Nashville International Airport (BNA)
+                        transfers, elegant weddings, and high-profile corporate travel.
                     </p>
                     <div class="breadcrumb-container">
                         <ul class="breadcrumb clearfix">
@@ -38,20 +38,20 @@
                         Premium Vehicles for Every Occasion
                     </h2>
                     <p>
-                        At Atlanta Airport Limo, we pride ourselves on offering
-                        a diverse fleet of luxury vehicles to suit your travel
-                        needs. Whether you're heading to the airport, a
-                        corporate event, or a special occasion, our high-end
-                        fleet ensures comfort, style, and reliability.
+                    <p>
+                        At Nashville Airports Limo, we take immense pride in maintaining a diverse and sophisticated
+                        fleet of high-end vehicles. Whether you require a refined airport transfer to BNA, executive
+                        transportation for a board meeting, or an elegant ride for a special celebration, our fleet is
+                        designed to provide unparalleled luxury and reliability.
                     </p>
                 </div>
             </div>
             <!-- Latest post loop -->
             <div class="fleet-grid">
-                <!-- Tesla Model S -->
+                
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1560958089-b8a46dd52d60?w=600&h=500&fit=crop"
+                        <img src="{{ asset('img/our-fleet/hyundai-genesis.webp') }}"
                             alt="Tesla Model S Exterior" class="card-image" id="img1">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
@@ -77,10 +77,9 @@
                     </div>
                 </div>
 
-                <!-- BMW i7 -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1600186833058-a4a6b3e48948?w=600&h=500&fit=crop"
+                        <img src="{{ asset('img/our-fleet/lincoln-mkt.webp') }}"
                             alt="BMW i7 Exterior" class="card-image" id="img2">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
@@ -106,10 +105,9 @@
                     </div>
                 </div>
 
-                <!-- Mercedes-AMG C63 -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&h=500&fit=crop"
+                        <img src="{{ asset('img/our-fleet/cadillac-xts.webp') }}"
                             alt="Mercedes-AMG C63 Exterior" class="card-image" id="img3">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
@@ -135,10 +133,9 @@
                     </div>
                 </div>
 
-                <!-- Range Rover Velar -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
+                        <img src="{{ asset('img/our-fleet/mercedes-s550.webp') }}"
                             alt="Range Rover Velar Exterior" class="card-image" id="img4">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
@@ -166,8 +163,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/chevrolet-suburban.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img5">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(5, 'ext')">Ext</button>
@@ -194,8 +191,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/cadillac-escalade.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img6">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(6, 'ext')">Ext</button>
@@ -222,8 +219,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/lincoln-town-stretch.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img7">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(7, 'ext')">Ext</button>
@@ -250,8 +247,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/lincoln-mkt-stretch.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img8">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(8, 'ext')">Ext</button>
@@ -278,8 +275,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/mercedes-sprinter.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img9">
                         <div class="card-label">Luxury Sprinter</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(9, 'ext')">Ext</button>
@@ -306,8 +303,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/escalade-limo.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img10">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(10, 'ext')">Ext</button>
@@ -334,8 +331,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/black-hummer-limo.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img11">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(11, 'ext')">Ext</button>
@@ -362,8 +359,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/mercedes-sprinter-limo.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img12">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(12, 'ext')">Ext</button>
@@ -390,8 +387,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/mini-bus-25-passengers.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img13">
                         <div class="card-label">Luxury Bus</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(13, 'ext')">Ext</button>
@@ -418,8 +415,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/44-passengers-bus.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img14">
                         <div class="card-label">Luxury Bus</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(14, 'ext')">Ext</button>
@@ -446,8 +443,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/55-passengers-bus.webp') }}"
+                            alt="Range Rover Velar Exterior" class="card-image" id="img15">
                         <div class="card-label">Luxury Bus</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(15, 'ext')">Ext</button>
@@ -772,15 +769,14 @@
                     </div>
 
                     <p class="sub-p-font-size1">
-                        Whether you need a sleek sedan for a business meeting or
-                        a spacious limo for a celebration,
-                        Atlanta Airport Limo has the perfect vehicle for you.
+                        From sleek executive sedans to spacious group transportation solutions,
+                        Nashville Airports Limo provides the ideal vehicle to match your specific itinerary.
                     </p>
 
                     <div class="table-container">
                         <div class="custom-heading" style="margin-top: 20px">
                             <h2 class="table-title">
-                                Limo Rental Cost in Atlanta
+                                Nashville Limo Service Rates
                             </h2>
                         </div>
 

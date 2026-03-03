@@ -71,7 +71,7 @@
                             margin-bottom: 20px;
                         ">
                         <iframe
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4082.633064428179!2d-84.34227642371849!3d33.73612173435549!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f501664708c0df%3A0x9121cc96d81f2008!2s662%20East%20Side%20Ave%20SE%2C%20Atlanta%2C%20GA%2030316%2C%20USA!5e1!3m2!1sen!2s!4v1736272573967!5m2!1sen!2s"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d102921.5746979201!2d-86.8530384871926!3d36.18608221803738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8864ec3213eb9003%3A0x1263a0547b74f38e!2sNashville%2C%20TN%2C%20USA!5e0!3m2!1sen!2s!4v1715852573967!5m2!1sen!2s"
                             width="100%" height="370px" style="border: 0" allowfullscreen="" loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
@@ -114,7 +114,7 @@
                                 d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6" />
                         </svg>
                         <span class="text-big">
-                            <a style="cursor: pointer">662 East Side Ave SE Atlanta, GA 30316</a>
+                            <a style="cursor: pointer">Nashville, Tennessee</a>
                         </span>
                     </div>
                 </div>

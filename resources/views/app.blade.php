@@ -4,25 +4,25 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="author" content="BMGroup Inc." />
+    <meta name="author" content="Nashville Airports Limo" />
     <meta name="google-site-verification" content="" />
-    <meta name="publisher" content="ATL Airports Limo" />
+    <meta name="publisher" content="Nashville Airports Limo" />
 
     <!-- <title>@yield('title')</title> -->
 
-    <meta property="og:image" content="https://atlairportslimo.com/favicon.jpg" />
-    <meta property="og:url" content="https://atlairportslimo.com" />
+    <meta property="og:image" content="{{ asset('img/favicon.png') }}" />
+    <meta property="og:url" content="https://nashvilleairportslimo.com" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_US" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="ATL Airport Limo" />
+    <meta name="twitter:title" content="Nashville Airport Limo" />
     <meta name="twitter:description"
-        content="Enjoy top-tier luxury with the best limo service in Atlanta. Book your ATL luxury limousine for a comfortable and stylish ride today" />
-    <meta name="twitter:image" content="https://atlairportslimo.com/favicon.jpg" />
-    <meta name="twitter:url" content="https://atlairportslimo.com" />
+        content="Enjoy top-tier luxury with the best limo service in Nashville. Book your Nashville luxury limousine for a comfortable and stylish ride today" />
+    <meta name="twitter:image" content="{{ asset('img/favicon.png') }}" />
+    <meta name="twitter:url" content="https://nashvilleairportslimo.com" />
 
-    <link rel="shortcut icon" type="image/jpeg" href="{{ asset('favicon.jpg') }}" />
+    <link rel="shortcut icon" type="image/jpeg" href="{{ asset('img/favicon.png') }}" />
     @php
     $canonicalUrl = url()->current();
     // Remove trailing slash from all URLs
@@ -136,24 +136,64 @@
     <script>
         const vehicleImages = {
             1: {
-                ext: 'https://images.unsplash.com/photo-1560958089-b8a46dd52d60?w=600&h=500&fit=crop',
-                int: 'https://images.unsplash.com/photo-1556505114-3a20e9e7f8bc?w=600&h=500&fit=crop'
+                ext: '/img/our-fleet/hyundai-genesis.webp',
+                int: '/img/our-fleet/hyundai-genesis-int.webp'
             },
             2: {
-                ext: 'https://images.unsplash.com/photo-1600186833058-a4a6b3e48948?w=600&h=500&fit=crop',
-                int: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=500&fit=crop'
+                ext: '/img/our-fleet/lincoln-mkt.webp',
+                int: '/img/our-fleet/lincoln-mkt-int.webp'
             },
             3: {
-                ext: 'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&h=500&fit=crop',
-                int: 'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop'
+                ext: '/img/our-fleet/cadillac-xts.webp',
+                int: '/img/our-fleet/cadillac-xts-int.webp'
             },
             4: {
-                ext: 'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop',
-                int: 'https://images.unsplash.com/photo-1556505114-3a20e9e7f8bc?w=600&h=500&fit=crop'
+                ext: '/img/our-fleet/mercedes-s550.webp',
+                int: '/img/our-fleet/mercedes-s550-int.webp'
             },
             5: {
-                ext: 'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop',
-                int: 'https://images.unsplash.com/photo-1556505114-3a20e9e7f8bc?w=600&h=500&fit=crop'
+                ext: '/img/our-fleet/chevrolet-suburban.webp',
+                int: '/img/our-fleet/chevrolet-suburban-int.webp'
+            },
+            6: {
+                ext: '/img/our-fleet/cadillac-escalade.webp',
+                int: '/img/our-fleet/cadillac-escalade-int.webp'
+            },
+            7: {
+                ext: '/img/our-fleet/lincoln-town-stretch.webp',
+                int: '/img/our-fleet/lincoln-town-stretch-int.webp'
+            },
+            8: {
+                ext: '/img/our-fleet/lincoln-mkt-stretch.webp',
+                int: '/img/our-fleet/lincoln-mkt-stretch-int.webp'
+            },
+            9: {
+                ext: '/img/our-fleet/mercedes-sprinter.webp',
+                int: '/img/our-fleet/mercedes-sprinter-int.webp'
+            },
+            10: {
+                ext: '/img/our-fleet/escalade-limo.webp',
+                int: '/img/our-fleet/escalade-limo-int.webp'
+            },
+            11: {
+                ext: '/img/our-fleet/black-hummer-limo.webp',
+                int: '/img/our-fleet/black-hummer-limo-int.webp'
+            },
+            12: {
+                ext: '/img/our-fleet/mercedes-sprinter-limo.webp',
+                int: '/img/our-fleet/mercedes-sprinter-limo-int.webp'
+            },
+            13: {
+                ext: '/img/our-fleet/mini-bus-25-passengers.webp',
+                int: '/img/our-fleet/mini-bus-25-passengers-int.webp'
+            },
+            14: {
+                ext: '/img/our-fleet/44-passengers-bus.webp',
+                int: '/img/our-fleet/44-passengers-bus-int.webp'
+            },
+            15: {
+                ext: '/img/our-fleet/55-passengers-bus.webp',
+                int: '/img/our-fleet/55-passengers-bus-int.webp'
             }
         };
 

@@ -6,14 +6,14 @@
                 <!-- Overlay -->
                 <div class="overlay"></div>
                 <img src="{{
-                        asset('img/slider/airport-transfers-made-easy.webp')
+                        asset('img/slider/banner.webp')
                     }}" fetchpriority="high" class="d-block object-fit-cover w-100" rel="preload" as="image"
-                    alt="Airport Transfers Made Easy With ATL Airports Limo" width="1920" height="1080"
+                    alt="Airport Transfers Made Easy With Nashville Airports Limo" width="1920" height="1080"
                     style="height: 100vh" />
                 <div
                     class="text-center carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
                     <h1 class="text-white mb-45 slider-text-1">
-                        Nashville Airports Limo Service – Luxury Limo Rides, 24/7 Pickup | ATL Airports Limo
+                        Nashville International Airport Limo | Premium Chauffeur Service
                     </h1>
                     <p class="text-white mb-45 slider-text" style="
                             font-weight: 700;
@@ -24,9 +24,9 @@
                             }}</a>
                     </p>
                     <p class="lead slider-text-p" style="font-weight: 500 !important">
-                        Book a reliable Atlanta airport limo service with luxury sedans, SUVs, and buses. 24/7
-                        availability, on-time pickup,</br> and service across 40+ miles around Atlanta. Call now for
-                        instant booking.
+                        Experience premier Nashville airport transportation with our luxury fleet of sedans, SUVs, and
+                        executive vans. Available 24/7 <br> for punctual pickups across Nashville and surrounding areas. Book
+                        your professional ride today.
                     </p>
                     <p class="text-white slider-text-p" style="font-weight: 600 !important">
                         Book your ride in just a few clicks – start now!
@@ -49,22 +49,18 @@
                 <div class="col-md-6 order-2 order-md-1">
                     <div class="custom-heading" style="margin-top: 20px">
                         <h2>
-                            ATL Airports Limo | Atlanta’s Premier Airport &
-                            Executive Transportation Service
+                            Nashville Airports Limo | Your Premier Choice for Nashville Executive & Airport Transfers
                         </h2>
                     </div>
 
                     <p class="sub-p-font-size1">
-                        At ATL Airports Limo, we deliver reliable, professional,
-                        and
-                        <a wire:navigate style="color: #e8b46f" href="{{ route('our-fleet') }}"><b>luxurious
+                        At Nashville Airports Limo, we specialize in providing superior, punctual, and
+                        <a wire:navigate style="color: #e8b46f" href="{{ route('our-fleet') }}"><b>luxury ground
                                 transportation</b></a>
-                        for every occasion. Whether you’re heading to or from
-                        the airport, attending a business meeting, or
-                        celebrating a special event, our goal is to make your
-                        journey smooth and stylish. With 24/7 availability and a
-                        fleet of premium vehicles, we’re proud to be Atlanta’s
-                        top choice for dependable airport limo service.
+                        tailored to your precise needs. Whether you are arriving at BNA, attending a high-profile
+                        corporate event, or celebrating a special milestone, we ensure your journey is seamless and
+                        sophisticated. With a modern fleet and professional chauffeurs, we are the leading provider of
+                        dependable limo services throughout the Nashville region.
                     </p>
 
                     <!-- Buttons Section -->
@@ -81,8 +77,8 @@
 
                 <!-- Image Section -->
                 <div class="col-md-6 order-1 order-md-2 zoomIn" data-animate="zoomIn" style="opacity: 1">
-                    <img src="{{ asset('img/pics/about-sec-home.webp') }}"
-                        alt="ATL Airports Limo | Atlanta’s Premier Airport & Executive Transportation Service"
+                    <img src="{{ asset('img/about/about-us.webp') }}"
+                        alt="Nashville Airports Limo | Nashville’s Premier Airport & Executive Transportation Service"
                         loading="lazy" class="img-fluid" style="width: 100%; height: auto" />
                 </div>
                 <!-- .col-md-6 end -->
@@ -103,13 +99,10 @@
                                 Why Choose Us
                             </h2>
                             <p style="color: white">
-                                Our drivers are professionally trained,
-                                punctual, and dedicated to providing a
-                                first-class experience from pickup to drop-off.
-                                We serve Hartsfield-Jackson Atlanta
-                                International Airport (ATL), PDK, and all
-                                surrounding areas with personalized care and
-                                attention to detail.
+                                Our chauffeurs are extensively trained, punctual, and committed to delivering an
+                                exceptional travel experience from start to finish. We proudly serve Nashville
+                                International Airport (BNA), private aviation terminals, and all Greater Nashville
+                                neighborhoods with meticulous attention to every detail.
                             </p>
                         </div>
                     </div>
@@ -120,7 +113,8 @@
                 <!-- Card 1 -->
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <div class="icon-container">🚗</div>
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/premium-fleet.png') }}"
+                                alt="Premium Fleet" loading="lazy"></div>
                         <h3>Premium Fleet</h3>
                         <p>Luxury vehicles meticulously maintained and equipped with the latest amenities for your
                             comfort.
@@ -131,7 +125,8 @@
                 <!-- Card 2 -->
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <div class="icon-container">👨‍💼</div>
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/professional-drivers.png') }}"
+                                alt="Professional Drivers" loading="lazy"></div>
                         <h3>Professional Drivers</h3>
                         <p>Experienced, courteous drivers trained in excellence and dedicated to your safety and
                             satisfaction.</p>
@@ -141,7 +136,8 @@
                 <!-- Card 3 -->
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <div class="icon-container">🛡️</div>
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/safety-first.png') }}"
+                                alt="Safety First" loading="lazy"></div>
                         <h3>Safety First</h3>
                         <p>Comprehensive insurance coverage and strict safety protocols to ensure peace of mind on
                             every
@@ -152,7 +148,8 @@
                 <!-- Card 4 -->
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <div class="icon-container">⏰</div>
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/on-time-guarantee.png') }}"
+                                alt="On-Time Guarantee" loading="lazy"></div>
                         <h3>On-Time Guarantee</h3>
                         <p>Reliable scheduling and real-time tracking so you arrive at your destination right on time.
                         </p>
@@ -169,14 +166,11 @@
                     Our Services
                 </h2>
                 <p style="text-transform: none">
-                    At <b>Atl Airports Limo</b>, we specialize in delivering
-                    exceptional ground transportation services throughout
-                    Georgia. Whether you're traveling for business, attending a
-                    special event, or need reliable airport
-                    transfers, our team is dedicated to providing a smooth, stylish, and
-                    stress-free experience. We proudly serve Atlanta, Savannah,
-                    Augusta, Macon, Athens, and surrounding areas, offering a
-                    full range of transportation options tailored to your needs.
+                    At <b>Nashville Airports Limo</b>, we are experts in luxury ground transportation throughout the
+                    Tennessee region. From executive travel and corporate events to seamless airport transfers, our team
+                    is dedicated to providing a refined and stress-free experience. We proudly serve Nashville,
+                    Franklin, Brentwood, Murfreesboro, Hendersonville, and the surrounding communities, offering bespoke
+                    transportation solutions designed for your lifestyle.
                 </p>
             </div>
             <div class="row pb-50">
@@ -185,7 +179,7 @@
                         <div class="service-media">
                             <img src="{{
                                     asset(
-                                        'img/service-secs/airport-transfers.webp'
+                                        'img/services/airport-transportation.webp'
                                     )
                                 }}" wire:loading.remove alt="Airport Transfer" />
                         </div>
@@ -196,26 +190,24 @@
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
-                                You deserve punctual, stress-free
-                                <b>airport transfer</b> service across Georgia.
-                                Serving Hartsfield-Jackson Atlanta International
-                                (ATL), Savannah, Augusta, Macon and Athens
-                                airports, our chauffeurs track flights and wait
-                                so you don’t worry about delays. Whether you're
-                                traveling for business or leisure, we offer
-                                flat‑rate pricing in Atlanta and beyond.
+                                Travel with peace of mind using our premium <b>Nashville airport transportation</b>. We
+                                specialize in seamless transfers to and from Nashville International Airport (BNA) and
+                                regional private aviation hubs. Our professional chauffeurs maintain a constant vigil on
+                                flight schedules, ensuring they are on-site and ready to assist you the moment you land,
+                                regardless of any arrival adjustments.
                             </p>
                             <p class="sub-p-font-size1">
-                                Expect comfort and confidence from pick‑up to
-                                drop‑off. Our fleet ranges from sedans in Macon
-                                to SUVs in Savannah, all driven by licensed
-                                chauffeurs.
+                                We pride ourselves on offering a fleet that balances luxury with functionality. Whether
+                                you are arriving for a key business engagement or a restful stay in the Music City, our
+                                dedicated team ensures your first and last impressions of Nashville are characterized by
+                                elegance and punctuality.
                             </p>
                             <br />
                             <div class="row">
                                 <div class="col-md-12">
-                                    <a wire:navigate href="#" class="btn btn-bin" style="float: left">
-                                        <span> Read More </span>
+                                    <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin"
+                                        style="float: left">
+                                        <span> Call Now </span>
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
@@ -236,9 +228,9 @@
                         <div class="service-media">
                             <img src="{{
                                     asset(
-                                        'img/service-secs/hourly-service.webp'
+                                        'img/services/corporate-transportation.webp'
                                     )
-                                }}" wire:loading.remove alt="Hourly Service" />
+                                }}" wire:loading.remove alt="corporate transportation" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -247,28 +239,24 @@
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
-                                Need a car at your beck and call in Atlanta,
-                                Augusta, Athens or beyond? Our
-                                <b>hourly service</b> gives you time‑based
-                                flexibility at flat hourly rates with a
-                                chauffeur standing by. Plan town‑to‑town
-                                errands, airport runs, meetings, or shopping
-                                without worrying about extra charges or wait
-                                times.
+                                For those who require the ultimate in flexibility, our <b>hourly chauffeur services</b>
+                                in Nashville, Franklin, and Brentwood are the perfect solution. This service is designed
+                                for travelers with dynamic schedules, multi-stop itineraries, or those who simply prefer
+                                the luxury of a dedicated driver standing by.
                             </p>
 
                             <p class="sub-p-font-size1">
-                                Customize your day: extra stops, extended hours,
-                                or last‑minute schedule shifts, our dispatch
-                                adapts. This professional option is popular with
-                                executives and travelers who value time as much
-                                as comfort.
+                                From executive meetings to tailored city tours, our team adapts to your evolving plans
+                                with ease. Enjoy the freedom of a private vehicle at your disposal, allowing you to
+                                navigate the Middle Tennessee region at your own pace while maintaining a professional
+                                and comfortable environment.
                             </p>
                             <br />
                             <div class="row">
                                 <div class="col-md-12">
-                                    <a wire:navigate href="#" class="btn btn-bin" style="float: left">
-                                        <span> Read More </span>
+                                    <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin"
+                                        style="float: left">
+                                        <span> Call Now </span>
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
@@ -290,9 +278,9 @@
                         <div class="service-media">
                             <img src="{{
                                     asset(
-                                        'img/service-secs/corporate-limo.webp'
+                                        'img/services/wedding-limo.webp'
                                     )
-                                }}" wire:loading.remove alt="Corporate Limo Service" />
+                                }}" wire:loading.remove alt="wedding limo" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -301,28 +289,23 @@
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
-                                For executives traveling to downtown Atlanta,
-                                Savannah business centers, or Augusta
-                                conventions, our
-                                <b>corporate limo service</b> delivers
-                                professionalism and precision. Chauffeurs arrive
-                                early, dress impeccably, and make sure you reach
-                                meetings punctually and comfortably.
+                                Make your big day truly unforgettable with our <b>Nashville wedding limo</b> services.
+                                We provide elegant transportation solutions tailored specifically to the needs of bridal
+                                parties, groomsmen, and esteemed guests, ensuring every detail of your transport is
+                                handled with sophistication and care.
                             </p>
-
                             <p class="sub-p-font-size1">
-                                Whether it’s point‑to‑point rides or all‑day
-                                hourly service, our tailored corporate packages
-                                include receipts, easy billing, and 24/7
-                                dispatch. Your image and comfort is our
-                                priority. Trust us to handle the logistics so
-                                you can focus on what matters—your business.
+                                Our pristine fleet of luxury vehicles provides a stunning backdrop for your wedding
+                                photography while delivering the comfort and reliability you need on such a significant
+                                occasion. From the initial arrival to the final getaway, Nashville Airports Limo is
+                                committed to making your celebration seamless and stylish.
                             </p>
                             <br />
                             <div class="row">
                                 <div class="col-md-12">
-                                    <a wire:navigate href="#" class="btn btn-bin" style="float: left">
-                                        <span> Read More </span>
+                                    <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin"
+                                        style="float: left">
+                                        <span> Call Now </span>
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
@@ -364,8 +347,8 @@
                 <!-- Tesla Model S -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1560958089-b8a46dd52d60?w=600&h=500&fit=crop"
-                            alt="Tesla Model S Exterior" class="card-image" id="img1">
+                        <img src="{{ asset('img/our-fleet/hyundai-genesis.webp') }}"
+                            alt="Hyundai Genesis Exterior" class="card-image" id="img1">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(1, 'ext')">Ext</button>
@@ -393,8 +376,8 @@
                 <!-- BMW i7 -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1600186833058-a4a6b3e48948?w=600&h=500&fit=crop"
-                            alt="BMW i7 Exterior" class="card-image" id="img2">
+                        <img src="{{ asset('img/our-fleet/lincoln-mkt.webp') }}"
+                            alt="Lincoln MKT Exterior" class="card-image" id="img2">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(2, 'ext')">Ext</button>
@@ -422,8 +405,8 @@
                 <!-- Mercedes-AMG C63 -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=600&h=500&fit=crop"
-                            alt="Mercedes-AMG C63 Exterior" class="card-image" id="img3">
+                        <img src="{{ asset('img/our-fleet/cadillac-xts.webp') }}"
+                            alt="Cadillac XTS Exterior" class="card-image" id="img3">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(3, 'ext')">Ext</button>
@@ -451,8 +434,8 @@
                 <!-- Range Rover Velar -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/mercedes-s550.webp') }}"
+                            alt="Mercedes S550 Exterior" class="card-image" id="img4">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(4, 'ext')">Ext</button>
@@ -479,8 +462,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/chevrolet-suburban.webp') }}"
+                            alt="Chevrolet Suburban Exterior" class="card-image" id="img5">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(5, 'ext')">Ext</button>
@@ -507,8 +490,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=600&h=500&fit=crop"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                        <img src="{{ asset('img/our-fleet/cadillac-escalade.webp') }}"
+                            alt="Cadillac Escalade Exterior" class="card-image" id="img6">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(6, 'ext')">Ext</button>
@@ -553,13 +536,11 @@
                         <div class="custom-heading02" style="font-size: 14px; margin: 36px 20px">
                             <h2 style="font-size: 30px">Our Features</h2>
                             <p>
-                                At ATL Airports Limo, we’re committed to
-                                delivering more than just transportation, we
-                                provide a travel experience built around luxury,
-                                reliability, and value. Our service features are
-                                carefully designed to meet the expectations of
-                                clients across Alpharetta, Atlanta, and all of
-                                Georgia. Here’s what sets us apart:
+                                At Nashville Airports Limo, we are dedicated to providing more than just a ride; we
+                                offer an elevated travel experience centered on luxury, punctuality, and exceptional
+                                value. Our service features are meticulously crafted to exceed the expectations of our
+                                clients in Nashville, Franklin, and throughout Tennessee. Discover what defines our
+                                commitment to excellence:
                             </p>
                         </div>
                     </div>

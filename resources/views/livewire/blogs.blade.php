@@ -39,25 +39,22 @@
                         <div class="service-media">
                             <img src="{{
                                     asset('img/blogs/land-relax-and-go.webp')
-                                }}" wire:loading.remove alt="Why Airport Limo Services in Atlanta are
-                                    the Best Choice for Stress-Free Travel" />
+                                }}" wire:loading.remove
+                                alt="Why Nashville Airport Limo Services are the Best Choice for Stress-Free Travel" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
                                 <h4>
-                                    Land, Relax, and Go: Maximize Your Time in
-                                    Atlanta
+                                    Land, Relax, and Go: Maximize Your Time in Nashville
                                 </h4>
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
-                                Arriving in a new city shouldn't be stressful.
-                                Discover how the right airport transportation
-                                service can transform your travel experience,
-                                saving you hours of hassle and starting your
-                                trip, whether for business or the 2026 FIFA
-                                World Cup, on the perfect note.
+                                Arriving in the Music City shouldn't be a source of stress. Discover how a dedicated
+                                Nashville airport transportation service can elevate your travel experience, allowing
+                                you to bypass the crowds and begin your visit—whether for a high-profile business
+                                meeting or an iconic Nashville weekend—on a high note.
                             </p>
                             <br />
                             <div class="row">

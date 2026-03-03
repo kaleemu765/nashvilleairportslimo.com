@@ -9,7 +9,11 @@
                         <div class="text">
                             <h2 style="color: #fff;">Book Your Ride Today!</h2>
                             <p style="color: #fff;">
-                                Whether it’s airport service, a special event, or <a wire:navigate style="color: #e8b46f;" href="{{ route('our-fleet') }}">business travel ATL Airports Limo</a> is here for you. Booking is fast and simple through our website or phone line. Experience Atlanta with comfort, class, and complete peace of mind.
+                                From elite airport transfers at BNA to high-profile corporate events and special
+                                celebrations, <a wire:navigate style="color: #e8b46f;"
+                                    href="{{ route('our-fleet') }}">Nashville Airports Limo</a> is your trusted partner
+                                for refined travel. Our booking process is streamlined and efficient, ensuring you
+                                experience the very best of Nashville with unparalleled comfort and sophistication.
                             </p>
                         </div><!-- .text end -->
 

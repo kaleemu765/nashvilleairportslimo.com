@@ -13,20 +13,20 @@ class Blogs extends Component
     public function mount()
     {
         // Set SEO attributes
-        SEOTools::setTitle('Atlanta Airport Limo Service – Luxury Rides, 24/7 Pickup | ATL Airports Limo');
-        SEOTools::setDescription('Book a luxury Atlanta airport limo with sedans, SUVs, and buses. 24/7 service, on-time pickup, covering 40+ miles. Call now!');
+        SEOTools::setTitle('Nashville Airport Limo Service - Luxury Rides, 24/7 Pickup | Nashville Airports Limo');
+        SEOTools::setDescription('Book a luxury Nashville airport limo with sedans, SUVs, and buses. 24/7 service, on-time pickup, and professional chauffeurs across Middle Tennessee. Call now!');
         SEOMeta::addMeta('robots', 'index, follow', 'name');
         SEOMeta::addKeyword([
-            'Atlanta limo services',
-            'limo services atlanta',
-            'airport transfer atlanta',
-            'limo atlanta',
-            'atlanta limo',
-            'luxury car service atlanta',
+            'Nashville limo services',
+            'limo services nashville',
+            'airport transfer nashville',
+            'limo nashville',
+            'nashville limo',
+            'luxury car service nashville',
             'best limo near me',
             'airport transfer near me',
             'Luxury Airport Limo Service',
-            'Airport Transfers in Atlanta, GA,'
+            'Airport Transfers in Nashville, TN',
         ]);
     }
     public function render()
@@ -34,3 +34,5 @@ class Blogs extends Component
         return view('livewire.blogs')->layout('app');
     }
 }
+
+

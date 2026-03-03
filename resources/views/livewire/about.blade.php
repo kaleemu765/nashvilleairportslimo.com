@@ -32,10 +32,10 @@
                     </div>
 
                     <p class="sub-p-font-size1">
-                        At ATL Airports Limo, we go beyond simply providing rides; we deliver a professional,
-                        comfortable, and reliable transportation experience tailored to your schedule. Founded in
-                        Atlanta, Georgia, our company was built on one core belief: that every traveler deserves more
-                        than just a ride; they deserve excellence.
+                        At Nashville Airports Limo, we pride ourselves on more than just transportation; we provide a
+                        refined, secure, and highly reliable travel experience tailored to your unique schedule. Based
+                        in the heart of Nashville, Tennessee, our company was founded on a simple principle: every
+                        passenger deserves a journey marked by professional excellence and absolute comfort.
                     </p>
 
 
@@ -57,7 +57,7 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('img/pics/about-sec-page.webp') }}" wire:loading.remove alt="About Us"
+                    <img src="{{ asset('img/about/about-us-page.webp') }}" wire:loading.remove alt="About Us"
                         class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
@@ -91,7 +91,7 @@
             <div class="row">
 
                 <div class="col-md-6 ser-marg">
-                    <img src="{{ asset('img/pics/who-we-are.webp') }}" wire:loading.remove alt="Who We Are"
+                    <img src="{{ asset('img/about/who-we-are.webp') }}" wire:loading.remove alt="Who We Are"
                         class="img-fluid">
                 </div>
                 <!-- About Us Section -->
@@ -101,11 +101,11 @@
                     </div>
 
                     <p class="sub-p-font-size1">
-                        We are a team of highly trained chauffeurs, coordinators, and support staff committed to
-                        delivering 5-star ground transportation throughout Atlanta and surrounding areas. With years of
-                        experience in airport transportation, corporate travel, and luxury event services, ATL Airports
-                        Limo has become a trusted name for business travelers, tourists, locals, and special event
-                        organizers.
+                        We are a dedicated team of elite chauffeurs, logistics experts, and support professionals
+                        committed to providing premier 5-star ground transportation across Nashville and the surrounding
+                        Middle Tennessee areas. With extensive expertise in airport logistics, executive travel, and
+                        luxury event transportation, Nashville Airports Limo has earned a reputation for reliability
+                        among business leaders, tourists, and local residents alike.
                     </p>
 
                     <!-- Buttons Section -->
@@ -136,11 +136,12 @@
                     </div>
 
                     <p class="sub-p-font-size1">
-                        We specialize in prompt airport pickups and drop-offs to and from Hartsfield-Jackson Atlanta
-                        International Airport (ATL) and other regional airports. Our services also include
-                        point-to-point transfers, hourly limo rentals, executive travel, group transport, and
-                        wedding/event transportation. Our modern fleet includes luxury sedans, SUVs, limousines, and
-                        vans each meticulously maintained for safety and comfort.
+                        Our specialty lies in providing seamless, on-time airport transfers to and from Nashville
+                        International Airport (BNA) and other regional private aviation hubs. Our diverse range of
+                        services also includes executive point-to-point transfers, flexible hourly rentals, group
+                        transportation solutions, and elegant wedding carriage. Our modern, high-end fleet—featuring
+                        luxury sedans, spacious SUVs, and premium vans—is meticulously maintained to ensure the highest
+                        standards of safety and luxury for every client.
                     </p>
 
 
@@ -162,7 +163,7 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('img/pics/what-we-do.webp') }}" wire:loading.remove alt="What We Do"
+                    <img src="{{ asset('img/about/what-we-do.webp') }}" wire:loading.remove alt="What We Do"
                         class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
@@ -173,7 +174,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
-                    <img src="{{ asset('img/pics/why-choose-us.webp') }}" wire:loading.remove alt="Why Choose Us"
+                    <img src="{{ asset('img/about/why-choose-us.webp') }}" wire:loading.remove alt="Why Choose Us"
                         class="img-fluid">
                 </div>
                 <div class="col-md-6 col-md-offset-2 custom-col-padding-both">
@@ -279,7 +280,7 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('img/pics/our-mission.webp') }}" wire:loading.remove alt="Our Mission"
+                    <img src="{{ asset('img/about/our-mission.webp') }}" wire:loading.remove alt="Our Mission"
                         class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
@@ -291,19 +292,21 @@
             <div class="row">
 
                 <div class="col-md-6 ser-marg">
-                    <img src="{{ asset('img/pics/thousands-who-trust.webp') }}" wire:loading.remove
-                        alt="Join Thousands Who Trust ATL Airports Limo" class="img-fluid">
+                    <img src="{{ asset('img/about/join-the-many-travelers-who-rely-on-nashville-airports-limo.webp') }}"
+                        wire:loading.remove alt="Join the Many Travelers Who Rely on Nashville Airports Limo"
+                        class="img-fluid">
                 </div>
                 <!-- About Us Section -->
                 <div class="col-md-6">
                     <div class="custom-heading" style="margin-top: 20px;">
-                        <h2>Join Thousands Who Trust ATL Airports Limo</h2>
+                        <h2>Join the Many Travelers Who Rely on Nashville Airports Limo</h2>
                     </div>
 
                     <p class="sub-p-font-size1">
-                        We’ve served Fortune 500 companies, bridal parties, international tourists, and everyday
-                        travelers who want peace of mind and a touch of class. At ATL Airports Limo, you’re not just
-                        booking a ride, you're choosing a better way to travel.
+                        From supporting corporate executives to providing elegant solutions for bridal parties and
+                        international visitors, we have earned the trust of thousands who value punctuality and
+                        sophistication. At Nashville Airports Limo, we don't just move you from point A to point B—we
+                        elevate the way you travel.
                     </p>
 
                     <!-- Buttons Section -->
