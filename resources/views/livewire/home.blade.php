@@ -89,14 +89,18 @@
 
                 <!-- Image Section -->
                 <div class="col-md-6 order-1 order-md-2 zoomIn" data-animate="zoomIn" style="opacity: 1">
-                    <img src="{{ asset('img/about/about-us-660.webp') }}"
-                        srcset="{{ asset('img/about/about-us-320.webp') }} 320w,
-                                {{ asset('img/about/about-us-388.webp') }} 388w,
-                                {{ asset('img/about/about-us-660.webp') }} 660w"
-                        sizes="(max-width: 767px) 100vw, 50vw"
-                        alt="Nashville Airports Limo | Nashville’s Premier Airport & Executive Transportation Service"
-                        loading="lazy" decoding="async" width="660" height="283" class="img-fluid"
-                        style="width: 100%; height: auto" />
+                    <picture>
+                        <source media="(max-width: 767px)"
+                            srcset="{{ asset('img/about/about-us-320.webp') }} 320w,
+                                    {{ asset('img/about/about-us-388.webp') }} 388w"
+                            sizes="100vw">
+                        <img src="{{ asset('img/about/about-us-660.webp') }}"
+                            srcset="{{ asset('img/about/about-us-660.webp') }} 660w"
+                            sizes="50vw"
+                            alt="Nashville Airports Limo | Nashville’s Premier Airport & Executive Transportation Service"
+                            loading="lazy" decoding="async" width="660" height="283" class="img-fluid"
+                            style="width: 100%; height: auto" />
+                    </picture>
                 </div>
                 <!-- .col-md-6 end -->
             </div>
