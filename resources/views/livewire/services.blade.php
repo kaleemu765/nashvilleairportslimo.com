@@ -60,7 +60,7 @@
 
                     <div class="row">
                         <!-- Service Card 1 -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/airport-transportation.webp') }}"
@@ -89,7 +89,7 @@
                         </div>
 
                         <!-- Service Card 2 -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/corporate-transportation.webp') }}"
@@ -117,7 +117,7 @@
                         </div>
 
                         <!-- Service Card 3 -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/wedding-limo.webp') }}"
@@ -145,7 +145,7 @@
                         </div>
 
                         <!-- Service Card 4 -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/prom-limo.webp') }}"
@@ -173,7 +173,7 @@
                         </div>
 
                         <!-- Shuttle Services -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/shuttle-services.webp') }}"
@@ -202,7 +202,7 @@
                         </div>
 
                         <!-- Hourly Service -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/hourly-service.webp') }}"
@@ -231,7 +231,7 @@
                         </div>
 
                         <!-- Bachelor Parties -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/bachelor-parties.webp') }}"
@@ -260,7 +260,7 @@
                         </div>
 
                         <!-- Prom Limo -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/prom-limo.webp') }}"
@@ -289,7 +289,7 @@
                         </div>
 
                         <!-- Wine Tours -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/wine-tours.webp') }}"
@@ -318,7 +318,7 @@
                         </div>
 
                         <!-- Funeral Transportation -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/funeral-transportation.webp') }}"
@@ -347,7 +347,7 @@
                         </div>
 
                         <!-- Sports Events -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/sports-events-transortation.webp') }}"
@@ -375,7 +375,7 @@
                         </div>
 
                         <!-- Special Occasions -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/special-occasions.webp') }}"
@@ -404,7 +404,7 @@
                         </div>
 
                         <!-- Tours & Sightseeing -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/tours-and-sightseeing.webp') }}"
@@ -433,7 +433,7 @@
                         </div>
 
                         <!-- Hotel Transportation -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/hotel-transportation.webp') }}"
@@ -462,7 +462,7 @@
                         </div>
 
                         <!-- Chauffeur Service -->
-                        <div class="col-md-6 mb-30">
+                        <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/chauffeur-service.webp') }}"

@@ -39,42 +39,17 @@
     {!! \Artesaos\SEOTools\Facades\SEOTools::generate() !!}
     @livewireStyles
 
-    <link rel="preload"
+    <link
         href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700&display=swap"
-        as="style" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript>
-        <link
-            href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700&display=swap"
-            rel="stylesheet" />
-    </noscript>
-
-    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        as="style" onload="this.onload=null;this.rel='stylesheet'"
+        rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
-    <noscript>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
-    </noscript>
-
-    <link rel="preload" href="{{ asset('css/nprogress.min.css') }}"
-        as="style" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript>
-        <link rel="stylesheet" href="{{ asset('css/nprogress.min.css') }}" />
-    </noscript>
+    <link rel="stylesheet" href="{{ asset('css/nprogress.min.css') }}" />
     <link rel="stylesheet" href="{{ asset('css/style.min.css') }}" />
 
-    {{-- Deferred: icons and theme colours are not needed for above-the-fold render --}}
-    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-        as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin />
-    <noscript>
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
-    </noscript>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" crossorigin />
 
-    <link rel="preload" href="{{ asset('css/color-default.min.css') }}"
-        as="style" onload="this.onload=null;this.rel='stylesheet'" />
-    <noscript>
-        <link rel="stylesheet" href="{{ asset('css/color-default.min.css') }}" />
-    </noscript>
+    <link rel="stylesheet" href="{{ asset('css/color-default.min.css') }}" />
 
     <style>
         #nprogress .bar {
@@ -123,60 +98,54 @@
     {{ $slot }}
     <livewire:components.footer />
 
-    @if (!request()->routeIs('home'))
-        @livewireScripts
-    @endif
+    @livewireScripts
 
 
     <script>
-        if (window.Livewire) {
-            document.addEventListener("livewire:navigated", () => {
-                if (window.dataLayer) {
-                    window.dataLayer.push({
-                        event: "pageview",
-                        page_path: window.location.pathname,
-                        page_title: document.title,
-                    });
-                }
-            });
-        }
+        document.addEventListener("livewire:navigated", () => {
+            if (window.dataLayer) {
+                window.dataLayer.push({
+                    event: "pageview",
+                    page_path: window.location.pathname,
+                    page_title: document.title,
+                });
+            }
+        });
     </script>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"
         crossorigin="anonymous" defer></script>
     <script src="{{ asset('js/nprogress.js') }}" defer></script>
     <script src="{{ asset('js/custom.min.js') }}" defer></script>
-    <script src="{{ asset('js/include.js') }}" defer></script>
+    <script src="{{ asset('js/include.min.js') }}" defer></script>
 
     <script>
         document.getElementById("currentYear").textContent =
             new Date().getFullYear();
     </script>
 
-    @if (!request()->routeIs('home'))
-        <script defer>
-            document.addEventListener("livewire:navigated", () => {
-                let canonical = document.querySelector('link[rel="canonical"]');
+    <script defer>
+        document.addEventListener("livewire:navigated", () => {
+            let canonical = document.querySelector('link[rel="canonical"]');
 
-                // If tag doesn't exist, create it
-                if (!canonical) {
-                    canonical = document.createElement("link");
-                    canonical.setAttribute("rel", "canonical");
-                    document.head.appendChild(canonical);
-                }
+            // If tag doesn't exist, create it
+            if (!canonical) {
+                canonical = document.createElement("link");
+                canonical.setAttribute("rel", "canonical");
+                document.head.appendChild(canonical);
+            }
 
-                // Get current URL and remove trailing slashes from all URLs
-                let url = window.location.href;
+            // Get current URL and remove trailing slashes from all URLs
+            let url = window.location.href;
 
-                // Remove trailing slash if present
-                if (url.endsWith('/')) {
-                    url = url.slice(0, -1);
-                }
+            // Remove trailing slash if present
+            if (url.endsWith('/')) {
+                url = url.slice(0, -1);
+            }
 
-                canonical.setAttribute("href", url);
-            });
-        </script>
-    @endif
+            canonical.setAttribute("href", url);
+        });
+    </script>
 
     @if (request()->routeIs('home') || request()->routeIs('our-fleet'))
         <script defer>
