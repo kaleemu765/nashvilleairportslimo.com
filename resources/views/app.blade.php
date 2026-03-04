@@ -34,16 +34,13 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 
-    <link rel="preload" href="{{ asset('img/slider/airport-transfers-made-easy.webp') }}" as="image" />
-    <link rel="preload" href="{{ asset('img/services/sporting-events/why-choose-sporting-event-service.webp') }}"
-        as="image" />
-    <link rel="preload" href="{{ asset('img/pics/about-sec-home.webp') }}" as="image" />
+    @stack('preloads')
 
     {!! \Artesaos\SEOTools\Facades\SEOTools::generate() !!}
     @livewireStyles
 
     <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:400italic,600italic,700italic,400,800,700,600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700&display=swap"
         rel="stylesheet" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -101,7 +98,7 @@
     <script src="{{ asset('js/custom.js') }}" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
         integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
     <script src="{{ asset('js/jquery.srcipts.min.js') }}" defer></script>
     <script src="{{ asset('js/include.js') }}" defer></script>
 

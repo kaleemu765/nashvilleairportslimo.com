@@ -1,3 +1,7 @@
+@push('preloads')
+    <link rel="preload" href="{{ asset('img/slider/banner.webp') }}" as="image" type="image/webp" />
+@endpush
+
 <div>
     <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
         <div class="carousel-inner">
