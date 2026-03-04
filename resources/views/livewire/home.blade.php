@@ -123,7 +123,7 @@
 
             <div class="row">
                 <!-- Card 1 -->
-                <div class="col-lg-3 col-md-6">
+                <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/premium-fleet.webp') }}"
                                 alt="Premium Fleet" loading="lazy"></div>
@@ -135,7 +135,7 @@
                 </div>
 
                 <!-- Card 2 -->
-                <div class="col-lg-3 col-md-6">
+                <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/professional-drivers.webp') }}"
                                 alt="Professional Drivers" loading="lazy"></div>
@@ -146,7 +146,7 @@
                 </div>
 
                 <!-- Card 3 -->
-                <div class="col-lg-3 col-md-6">
+                <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/safety-first.webp') }}"
                                 alt="Safety First" loading="lazy"></div>
@@ -158,7 +158,7 @@
                 </div>
 
                 <!-- Card 4 -->
-                <div class="col-lg-3 col-md-6">
+                <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/on-time-guarantee.webp') }}"
                                 alt="On-Time Guarantee" loading="lazy"></div>
