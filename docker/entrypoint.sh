@@ -24,6 +24,13 @@ chmod -R 775 \
 # (composer dump-autoload used --no-scripts so this was skipped at build time)
 su -s /bin/sh www-data -c "php /var/www/html/artisan package:discover --ansi" || true
 
+# Build optimized cache now that .env is mounted and all extensions are available.
+# Running here (not in the pipeline) guarantees env vars are present and avoids
+# timing races with the pipeline's sleep-based wait.
+su -s /bin/sh www-data -c "php /var/www/html/artisan optimize:clear --quiet" || true
+su -s /bin/sh www-data -c "php /var/www/html/artisan optimize --quiet" || true
+su -s /bin/sh www-data -c "php /var/www/html/artisan storage:link --quiet" 2>/dev/null || true
+
 # Start php-fpm in the background
 php-fpm -D
 

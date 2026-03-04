@@ -79,18 +79,5 @@ jobs:
             -v /srv/bmride/.env:/var/www/html/.env:ro \
             "${{ needs.build.outputs.image }}:latest"
 
-      - name: Wait for container to start
-        run: sleep 5
-
-      - name: Cache config, routes, views
-        run: |
-          docker exec bmride php artisan config:cache
-          docker exec bmride php artisan route:cache
-          docker exec bmride php artisan view:cache
-          docker exec bmride php artisan event:cache
-
-      - name: Link storage
-        run: docker exec bmride php artisan storage:link 2>/dev/null || true
-
       - name: Prune old images
         run: docker image prune -f
