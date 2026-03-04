@@ -123,19 +123,23 @@
     {{ $slot }}
     <livewire:components.footer />
 
-    @livewireScripts
+    @if (!request()->routeIs('home'))
+        @livewireScripts
+    @endif
 
 
     <script>
-        document.addEventListener("livewire:navigated", () => {
-            if (window.dataLayer) {
-                window.dataLayer.push({
-                    event: "pageview",
-                    page_path: window.location.pathname,
-                    page_title: document.title,
-                });
-            }
-        });
+        if (window.Livewire) {
+            document.addEventListener("livewire:navigated", () => {
+                if (window.dataLayer) {
+                    window.dataLayer.push({
+                        event: "pageview",
+                        page_path: window.location.pathname,
+                        page_title: document.title,
+                    });
+                }
+            });
+        }
     </script>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"
@@ -149,28 +153,30 @@
             new Date().getFullYear();
     </script>
 
-    <script defer>
-        document.addEventListener("livewire:navigated", () => {
-            let canonical = document.querySelector('link[rel="canonical"]');
+    @if (!request()->routeIs('home'))
+        <script defer>
+            document.addEventListener("livewire:navigated", () => {
+                let canonical = document.querySelector('link[rel="canonical"]');
 
-            // If tag doesn't exist, create it
-            if (!canonical) {
-                canonical = document.createElement("link");
-                canonical.setAttribute("rel", "canonical");
-                document.head.appendChild(canonical);
-            }
+                // If tag doesn't exist, create it
+                if (!canonical) {
+                    canonical = document.createElement("link");
+                    canonical.setAttribute("rel", "canonical");
+                    document.head.appendChild(canonical);
+                }
 
-            // Get current URL and remove trailing slashes from all URLs
-            let url = window.location.href;
+                // Get current URL and remove trailing slashes from all URLs
+                let url = window.location.href;
 
-            // Remove trailing slash if present
-            if (url.endsWith('/')) {
-                url = url.slice(0, -1);
-            }
+                // Remove trailing slash if present
+                if (url.endsWith('/')) {
+                    url = url.slice(0, -1);
+                }
 
-            canonical.setAttribute("href", url);
-        });
-    </script>
+                canonical.setAttribute("href", url);
+            });
+        </script>
+    @endif
 
     @if (request()->routeIs('home') || request()->routeIs('our-fleet'))
         <script defer>
