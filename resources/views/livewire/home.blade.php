@@ -1,6 +1,13 @@
 @push('preloads')
     <link rel="preload" href="{{ asset('img/slider/banner.webp') }}" as="image" type="image/webp" />
+    <link rel="preload" href="{{ asset('img/slider/mobile-banner.webp') }}" as="image" type="image/webp" />
 @endpush
+
+@php
+    $heroDesktopImage = asset('img/slider/banner.webp');
+    $heroMobileImagePath = public_path('img/slider/mobile-banner.webp');
+    $heroMobileImage = file_exists($heroMobileImagePath) ? asset('img/slider/mobile-banner.webp') : $heroDesktopImage;
+@endphp
 
 <div>
     <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
@@ -9,11 +16,12 @@
             <div class="carousel-item active" style="height: 100vh">
                 <!-- Overlay -->
                 <div class="overlay"></div>
-                <img src="{{
-                        asset('img/slider/banner.webp')
-                    }}" fetchpriority="high" class="d-block object-fit-cover w-100" rel="preload" as="image"
-                    alt="Airport Transfers Made Easy With Nashville Airports Limo" width="1920" height="1080"
-                    style="height: 100vh" />
+                <picture>
+                    <source media="(max-width: 520px)" srcset="{{ $heroMobileImage }}">
+                    <img src="{{ $heroDesktopImage }}" fetchpriority="high" class="d-block object-fit-cover w-100"
+                        rel="preload" as="image" alt="Airport Transfers Made Easy With Nashville Airports Limo"
+                        width="1920" height="1080" style="height: 100vh" />
+                </picture>
                 <div
                     class="text-center carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
                     <h1 class="text-white mb-45 slider-text-1">
@@ -117,7 +125,7 @@
                 <!-- Card 1 -->
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/premium-fleet.png') }}"
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/premium-fleet.webp') }}"
                                 alt="Premium Fleet" loading="lazy"></div>
                         <h3>Premium Fleet</h3>
                         <p>Luxury vehicles meticulously maintained and equipped with the latest amenities for your
@@ -129,7 +137,7 @@
                 <!-- Card 2 -->
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/professional-drivers.png') }}"
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/professional-drivers.webp') }}"
                                 alt="Professional Drivers" loading="lazy"></div>
                         <h3>Professional Drivers</h3>
                         <p>Experienced, courteous drivers trained in excellence and dedicated to your safety and
@@ -140,7 +148,7 @@
                 <!-- Card 3 -->
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/safety-first.png') }}"
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/safety-first.webp') }}"
                                 alt="Safety First" loading="lazy"></div>
                         <h3>Safety First</h3>
                         <p>Comprehensive insurance coverage and strict safety protocols to ensure peace of mind on
@@ -152,7 +160,7 @@
                 <!-- Card 4 -->
                 <div class="col-lg-3 col-md-6">
                     <div class="feature-card">
-                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/on-time-guarantee.png') }}"
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/on-time-guarantee.webp') }}"
                                 alt="On-Time Guarantee" loading="lazy"></div>
                         <h3>On-Time Guarantee</h3>
                         <p>Reliable scheduling and real-time tracking so you arrive at your destination right on time.
@@ -185,7 +193,7 @@
                                     asset(
                                         'img/services/airport-transportation.webp'
                                     )
-                                }}" wire:loading.remove alt="Airport Transfer" />
+                                }}" wire:loading.remove alt="Airport Transfer" loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -234,7 +242,7 @@
                                     asset(
                                         'img/services/corporate-transportation.webp'
                                     )
-                                }}" wire:loading.remove alt="corporate transportation" />
+                                }}" wire:loading.remove alt="corporate transportation" loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -284,7 +292,7 @@
                                     asset(
                                         'img/services/wedding-limo.webp'
                                     )
-                                }}" wire:loading.remove alt="wedding limo" />
+                                }}" wire:loading.remove alt="wedding limo" loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -352,7 +360,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/hyundai-genesis.webp') }}"
-                            alt="Hyundai Genesis Exterior" class="card-image" id="img1">
+                            alt="Hyundai Genesis Exterior" class="card-image" id="img1" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(1, 'ext')">Ext</button>
@@ -381,7 +389,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/lincoln-mkt.webp') }}"
-                            alt="Lincoln MKT Exterior" class="card-image" id="img2">
+                            alt="Lincoln MKT Exterior" class="card-image" id="img2" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(2, 'ext')">Ext</button>
@@ -410,7 +418,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/cadillac-xts.webp') }}"
-                            alt="Cadillac XTS Exterior" class="card-image" id="img3">
+                            alt="Cadillac XTS Exterior" class="card-image" id="img3" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(3, 'ext')">Ext</button>
@@ -439,7 +447,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/mercedes-s550.webp') }}"
-                            alt="Mercedes S550 Exterior" class="card-image" id="img4">
+                            alt="Mercedes S550 Exterior" class="card-image" id="img4" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(4, 'ext')">Ext</button>
@@ -467,7 +475,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/chevrolet-suburban.webp') }}"
-                            alt="Chevrolet Suburban Exterior" class="card-image" id="img5">
+                            alt="Chevrolet Suburban Exterior" class="card-image" id="img5" loading="lazy">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(5, 'ext')">Ext</button>
@@ -495,7 +503,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/cadillac-escalade.webp') }}"
-                            alt="Cadillac Escalade Exterior" class="card-image" id="img6">
+                            alt="Cadillac Escalade Exterior" class="card-image" id="img6" loading="lazy">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(6, 'ext')">Ext</button>
