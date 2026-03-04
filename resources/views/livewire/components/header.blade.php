@@ -86,7 +86,7 @@
                     height="51" fetchpriority="high" alt="Nashville Airports Limo | Mobile Logo"></a>
             <!-- Menu Button for Offcanvas -->
             <button class="" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
-                style="background: transparent;" aria-controls="offcanvasRight">
+                style="background: #000; border: 1px solid #000;" aria-controls="offcanvasRight">
                 <svg style="color: #fff" xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor"
                     class="bi bi-list" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-11zm0-4a.5.5 0 0 1 0-1h11a.5.5 0 0 1
