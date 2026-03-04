@@ -44,7 +44,7 @@
                 <p class="mb-0 text-wrap">
                     By checking this box, I agree to receive SMS messages from Nashville Airports Limo using the phone
                     number provided above. The SMS frequency may vary. Data rates may apply. Text HELP to {{
-                    env('CONTACT_NUMBER') }} for assistance. Reply STOP to opt out of receiving SMS messages.
+                    config('site.contact_number') }} for assistance. Reply STOP to opt out of receiving SMS messages.
                 </p>
             </div>
         </div>

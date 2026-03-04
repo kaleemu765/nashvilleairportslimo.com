@@ -55,7 +55,7 @@
         }
     </style>
 
-    @if (env('APP_ENV') === 'production')
+    @if (app()->isProduction())
     <script type="text/javascript">
         window.$crisp = [];
         window.CRISP_WEBSITE_ID = "814f8504-23dc-44c4-b98c-87c1ac90f482";

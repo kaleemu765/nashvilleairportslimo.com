@@ -46,7 +46,7 @@
                                 Book Now
                             </span>
                         </a>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470;">
                                 Call Now
                             </span>
@@ -115,7 +115,7 @@
                                 Book Now
                             </span>
                         </a>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470;">
                                 Call Now
                             </span>
@@ -152,7 +152,7 @@
                                 Book Now
                             </span>
                         </a>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470;">
                                 Call Now
                             </span>
@@ -235,7 +235,7 @@
                                 Book Now
                             </span>
                         </a>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470;">
                                 Call Now
                             </span>
@@ -269,7 +269,7 @@
                                 Book Now
                             </span>
                         </a>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470;">
                                 Call Now
                             </span>
@@ -316,7 +316,7 @@
                                 Book Now
                             </span>
                         </a>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470;">
                                 Call Now
                             </span>

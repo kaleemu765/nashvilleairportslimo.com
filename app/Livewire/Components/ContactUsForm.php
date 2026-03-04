@@ -92,9 +92,9 @@ class ContactUsForm extends Component
         } catch (\Exception $e) {
             Log::error('Contact Form Submitting Failed. Error: ', [$e->getMessage()]);
 
-            $webhook = env('APP_ENV') === 'local'
-                ? env('SLACK_LOCAL_WEB_HOOK')
-                : env('SLACK_PRODUCTION_WEB_HOOK');
+            $webhook = app()->isLocal()
+                ? config('services.slack.local_webhook')
+                : config('services.slack.production_webhook');
 
             Notification::route('slack', $webhook)->notify(new SlackNotification($e->getMessage()));
 

@@ -68,7 +68,7 @@
                                 Passengers: 3 | Bags: 3 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -96,7 +96,7 @@
                                 Passengers: 3 | Bags: 3 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -124,7 +124,7 @@
                                 Passengers: 3 | Bags: 3 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -152,7 +152,7 @@
                                 Passengers: 3 | Bags: 3 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -180,7 +180,7 @@
                                 Passengers: 6 | Bags: 6 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -208,7 +208,7 @@
                                 Passengers: 6 | Bags: 6 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -236,7 +236,7 @@
                                 Passengers: 10 | Bags: 6 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -264,7 +264,7 @@
                                 Passengers: 10 | Bags: 6 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -292,7 +292,7 @@
                                 Passengers: 14 | Bags: 14 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -320,7 +320,7 @@
                                 Passengers: 20 | Bags: 5 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -348,7 +348,7 @@
                                 Passengers: 20 | Bags: 5 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -376,7 +376,7 @@
                                 Passengers: 16 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -404,7 +404,7 @@
                                 Passengers: 25 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -432,7 +432,7 @@
                                 Passengers: 44 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -460,7 +460,7 @@
                                 Passengers: 55 | Luxury
                             </p>
                         </div>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
@@ -827,7 +827,7 @@
                         <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin btn-yellow me-2">
                             <span> Book Now </span>
                         </a>
-                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                             <span style="color: #e8b470"> Call Now </span>
                         </a>
                     </div>

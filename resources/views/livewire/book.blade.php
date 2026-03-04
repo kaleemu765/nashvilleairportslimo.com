@@ -23,7 +23,7 @@
     </div>
     <div class="p-10 text-center container-fluid" style="background-color: #e8b470">
         <p style="font-size: 20px; font-weight: 500; padding-top: 15px">Get 10% Off On All Services! Call us at <a
-                style="font-weight: 700;" href="tel:{{ env('CONTACT_NUMBER_TEL') }}">{{ env('CONTACT_NUMBER') }}</a> or
+                style="font-weight: 700;" href="tel:{{ config('site.contact_number_tel') }}">{{ config('site.contact_number') }}</a> or
             use our form below to get a quote now</p>
     </div>
 

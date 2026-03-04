@@ -19,7 +19,7 @@
 
                         <div class="button-group mb-50">
 
-                            <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent ">
+                            <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent ">
                                 <span style="color: #e8b470;">Call Now</span>
                             </a>
                             <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin btn-centered"

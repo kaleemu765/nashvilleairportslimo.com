@@ -60,7 +60,7 @@
                 <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin btn-yellow">
                     <span>Book Online</span>
                 </a>
-                <a wire:navigate href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin-transparent">
+                <a wire:navigate href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                     <span>Call Us</span>
                 </a>
             </div>

@@ -75,7 +75,7 @@
                                         Specializing in Nashville International Airport (BNA) and regional hubs.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}"
+                                        <a href="tel:{{ config('site.contact_number_tel') }}"
                                             class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
@@ -104,7 +104,7 @@
                                         their time and comfort above all else.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -132,7 +132,7 @@
                                         sophistication for all your business travel requirements in Nashville.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -160,7 +160,7 @@
                                         dedicated chauffeur team for your special night.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -189,7 +189,7 @@
                                         across Middle Tennessee.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -218,7 +218,7 @@
                                         or dynamic itineraries.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -247,7 +247,7 @@
                                         entire group.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -276,7 +276,7 @@
                                         glamorous experience.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -305,7 +305,7 @@
                                         countryside.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -334,7 +334,7 @@
                                         professional coordination.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -362,7 +362,7 @@
                                         Arrive at Nissan Stadium or Bridgestone Arena like a VIP and focus on the game.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -391,7 +391,7 @@
                                         your celebration.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -420,7 +420,7 @@
                                         chauffeur.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -449,7 +449,7 @@
                                         resorts.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
@@ -478,7 +478,7 @@
                                         for every passenger.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ env('CONTACT_NUMBER_TEL') }}" class="btn btn-bin">
+                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
                                             <span> Call Now </span>
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
