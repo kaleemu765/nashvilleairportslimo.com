@@ -1,170 +1,162 @@
-jQuery(function($) {
-    function isTouchDevice() {
-        return window.Modernizr && typeof Modernizr.touch !== "undefined" ? Modernizr.touch : false;
-    }
+document.addEventListener("DOMContentLoaded", () => {
+    const isTouchDevice = !!(window.Modernizr && Modernizr.touch);
 
-    $(".nav .dropdown").hover(
-        function() {
-            $(this).find("ul:first").css({ visibility: "visible", display: "none" }).fadeIn(300);
-        },
-        function() {
-            $(this).find("ul:first").css({ display: "none" });
-        }
-    );
-
-    if (!isTouchDevice()) {
-        $(document).ready(function() {
-            var transparentHeaderHeight = $(".header-wrapper.header-transparent").height();
-            var headerStyle02Height = $(".header-style02").height();
-            var topBarHeight = $("#top-bar-wrapper").height();
-            var headerHeight = $(".header-wrapper").height();
-
-            $(".header-wrapper").next(":not(#mobile-header)").css("margin-top", headerHeight);
-
-            $(window).on("scroll", function() {
-                var scrollTop = $(this).scrollTop();
-
-                if (scrollTop > transparentHeaderHeight) {
-                    $(".header-wrapper.header-transparent")
-                        .addClass("solid-color")
-                        .find(".header-style01 .main-nav")
-                        .css("margin-top", "35px");
-                    $(".sticky-logo-wrapper .logo-border").addClass("logo-border-1");
-                } else {
-                    $(".header-wrapper.header-transparent")
-                        .removeClass("solid-color")
-                        .find(".header-style01 .main-nav")
-                        .css("margin-top", "35px");
-                    $(".sticky-logo-wrapper .logo-border").removeClass("logo-border-1");
-                }
-
-                if (scrollTop > headerStyle02Height) {
-                    $(".header-wrapper").css("top", -topBarHeight - 20);
-                } else {
-                    $(".header-wrapper").css("top", 0);
-                }
-            });
-
-            if ($(document).scrollTop() > 0) {
-                $(window).trigger("scroll");
-            }
+    // Dropdown hover
+    document.querySelectorAll(".nav .dropdown").forEach((dropdown) => {
+        const menu = dropdown.querySelector("ul");
+        if (!menu) return;
+        dropdown.addEventListener("mouseenter", () => {
+            menu.style.visibility = "visible";
+            menu.style.display = "block";
         });
+        dropdown.addEventListener("mouseleave", () => {
+            menu.style.display = "none";
+        });
+    });
+
+    // Sticky header behavior
+    if (!isTouchDevice) {
+        const headerWrapper = document.querySelector(".header-wrapper");
+        const transparentHeader = document.querySelector(".header-wrapper.header-transparent");
+        const headerStyle02 = document.querySelector(".header-style02");
+        const topBar = document.getElementById("top-bar-wrapper");
+        const mainNav = document.querySelector(".header-style01 .main-nav");
+        const logoBorder = document.querySelector(".sticky-logo-wrapper .logo-border");
+
+        if (headerWrapper) {
+            const next = headerWrapper.nextElementSibling;
+            if (next && next.id !== "mobile-header") {
+                next.style.marginTop = `${headerWrapper.offsetHeight}px`;
+            }
+        }
+
+        const onScroll = () => {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const transparentHeight = transparentHeader ? transparentHeader.offsetHeight : 0;
+            const headerStyle02Height = headerStyle02 ? headerStyle02.offsetHeight : 0;
+            const topBarHeight = topBar ? topBar.offsetHeight : 0;
+
+            if (scrollTop > transparentHeight) {
+                transparentHeader && transparentHeader.classList.add("solid-color");
+                mainNav && (mainNav.style.marginTop = "35px");
+                logoBorder && logoBorder.classList.add("logo-border-1");
+            } else {
+                transparentHeader && transparentHeader.classList.remove("solid-color");
+                mainNav && (mainNav.style.marginTop = "35px");
+                logoBorder && logoBorder.classList.remove("logo-border-1");
+            }
+
+            if (headerWrapper) {
+                headerWrapper.style.top = scrollTop > headerStyle02Height ? `${-(topBarHeight + 20)}px` : "0";
+            }
+        };
+
+        window.addEventListener("scroll", onScroll, { passive: true });
+        if ((window.scrollY || document.documentElement.scrollTop) > 0) onScroll();
     }
 
-    $(".tabs").each(function() {
-        var tabs = $(this).find("li");
-        var contentPanels = $(this).next(".tab-content-wrap").find(".tab-content");
-        contentPanels.hide();
-        tabs.first().addClass("active").show();
-        contentPanels.first().show();
-    });
+    // Tabs
+    document.querySelectorAll(".tabs").forEach((tabsEl) => {
+        const tabItems = tabsEl.querySelectorAll("li");
+        const contentWrap = tabsEl.nextElementSibling;
+        if (!contentWrap || !contentWrap.classList.contains("tab-content-wrap")) return;
+        const panels = contentWrap.querySelectorAll(".tab-content");
+        panels.forEach((panel) => (panel.style.display = "none"));
+        if (tabItems[0]) tabItems[0].classList.add("active");
+        if (panels[0]) panels[0].style.display = "block";
 
-    $(".tabs").on("click", "li", function(event) {
-        var tab = $(this);
-        var tabList = tab.parent();
-        var contentWrap = tabList.next(".tab-content-wrap");
-        tabList.children().removeClass("active");
-        tab.addClass("active");
-        contentWrap.find(".tab-content").hide();
-        var target = $(tab.find("a").attr("href"));
-        contentWrap.find(target).fadeIn();
-        event.preventDefault();
-    });
-
-    (function() {
-        "use strict";
-        $(".accordion").on("click", ".title", function(event) {
+        tabsEl.addEventListener("click", (event) => {
+            const li = event.target.closest("li");
+            if (!li || !tabsEl.contains(li)) return;
             event.preventDefault();
-            $(this).siblings(".accordion .active").next().slideUp("normal");
-            $(this).siblings(".accordion .title").removeClass("active");
-            if ($(this).next().is(":hidden") === true) {
-                $(this).next().slideDown("normal");
-                $(this).addClass("active");
+
+            tabItems.forEach((item) => item.classList.remove("active"));
+            li.classList.add("active");
+            panels.forEach((panel) => (panel.style.display = "none"));
+
+            const anchor = li.querySelector("a[href^='#']");
+            if (!anchor) return;
+            const target = contentWrap.querySelector(anchor.getAttribute("href"));
+            if (target) target.style.display = "block";
+        });
+    });
+
+    // Accordion
+    document.querySelectorAll(".accordion").forEach((accordion) => {
+        accordion.querySelectorAll(".content").forEach((content) => (content.style.display = "none"));
+        const activeTitle = accordion.querySelector(".title.active");
+        if (activeTitle && activeTitle.nextElementSibling) {
+            activeTitle.nextElementSibling.style.display = "block";
+        }
+
+        accordion.addEventListener("click", (event) => {
+            const title = event.target.closest(".title");
+            if (!title || !accordion.contains(title)) return;
+            event.preventDefault();
+
+            accordion.querySelectorAll(".title").forEach((t) => t.classList.remove("active"));
+            accordion.querySelectorAll(".content").forEach((c) => (c.style.display = "none"));
+
+            const next = title.nextElementSibling;
+            if (next && next.classList.contains("content")) {
+                title.classList.add("active");
+                next.style.display = "block";
             }
         });
-        $(".accordion .content").hide();
-        $(".accordion .active").next().slideDown("normal");
-    })();
-
-    $(window).scroll(function() {
-        if ($(this).scrollTop() > 100) {
-            $(".scroll-up").fadeIn();
-        } else {
-            $(".scroll-up").fadeOut();
-        }
     });
 
-    $(".scroll-up").click(function() {
-        $("html, body").animate({ scrollTop: 0 }, 600);
-        return false;
-    });
-
-    if (!isTouchDevice()) {
-        if (typeof $.fn.stellar === "function") {
-            $.stellar({ horizontalOffset: 0, horizontalScrolling: false });
-        }
-
-        if ($(".animated")[0] && typeof $.fn.waypoint === "function") {
-            jQuery(".animated").css("opacity", "0");
-            var rowIndex = -1;
-            $(".triggerAnimation").waypoint(function() {
-                var currentRow = $(".row").index($(this).closest(".row"));
-                if (currentRow !== rowIndex) {
-                    rowIndex = currentRow;
-                    $(".row")
-                        .eq(currentRow)
-                        .find(".triggerAnimation")
-                        .each(function(index) {
-                            var item = $(this);
-                            setTimeout(function() {
-                                var anim = item.attr("data-animate");
-                                item.css("opacity", "1");
-                                item.addClass("animated " + anim);
-                            }, 250 * index);
-                        });
-                }
-            }, { offset: "70%", triggerOnce: true });
-        } else if ($(".animated")[0]) {
-            $(".animated").css("opacity", "1");
-        }
+    // Scroll-up button
+    const scrollUp = document.querySelector(".scroll-up");
+    if (scrollUp) {
+        const toggleScrollUp = () => {
+            scrollUp.style.display = (window.scrollY || document.documentElement.scrollTop) > 100 ? "block" : "none";
+        };
+        window.addEventListener("scroll", toggleScrollUp, { passive: true });
+        toggleScrollUp();
+        scrollUp.addEventListener("click", (event) => {
+            event.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
     }
 
-    var hoverWidth = $(".hover-details").width() / 2;
-    $(".hover-details").css("margin-left", -hoverWidth);
+    // Ensure animated elements are visible even without waypoint plugin
+    if (document.querySelector(".animated")) {
+        document.querySelectorAll(".animated").forEach((el) => {
+            if (!el.style.opacity || el.style.opacity === "0") {
+                el.style.opacity = "1";
+            }
+        });
+    }
 
-    jQuery("img.svg-white").each(function() {
-        var $img = jQuery(this);
-        var imgID = $img.attr("id");
-        var imgClass = $img.attr("class");
-        var imgURL = $img.attr("src");
-        jQuery.get(imgURL, function(data) {
-            var $svg = jQuery(data).find("svg");
-            if (typeof imgID !== "undefined") {
-                $svg = $svg.attr("id", imgID);
-            }
-            if (typeof imgClass !== "undefined") {
-                $svg = $svg.attr("class", imgClass + " replaced-svg");
-            }
-            $svg = $svg.removeAttr("xmlns:a");
-            $img.replaceWith($svg);
-        }, "xml");
-    });
+    // Hover details center offset
+    const hoverDetails = document.querySelector(".hover-details");
+    if (hoverDetails) {
+        const width = hoverDetails.getBoundingClientRect().width / 2;
+        hoverDetails.style.marginLeft = `-${width}px`;
+    }
 
-    jQuery(".icon-container img").each(function() {
-        var $img = jQuery(this);
-        var imgID = $img.attr("id");
-        var imgClass = $img.attr("class");
-        var imgURL = $img.attr("src");
-        jQuery.get(imgURL, function(data) {
-            var $svg = jQuery(data).find("svg");
-            if (typeof imgID !== "undefined") {
-                $svg = $svg.attr("id", imgID);
-            }
-            if (typeof imgClass !== "undefined") {
-                $svg = $svg.attr("class", imgClass + " replaced-svg");
-            }
-            $svg = $svg.removeAttr("xmlns:a");
-            $img.replaceWith($svg);
-        }, "xml");
+    // Replace SVG images with inline SVG
+    const replaceWithInlineSvg = async (img) => {
+        const src = img.getAttribute("src");
+        if (!src || !src.endsWith(".svg")) return;
+        try {
+            const response = await fetch(src, { cache: "force-cache" });
+            if (!response.ok) return;
+            const text = await response.text();
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(text, "image/svg+xml");
+            const svg = doc.querySelector("svg");
+            if (!svg) return;
+            if (img.id) svg.id = img.id;
+            if (img.className) svg.setAttribute("class", `${img.className} replaced-svg`);
+            svg.removeAttribute("xmlns:a");
+            img.replaceWith(svg);
+        } catch (_) {
+            // Ignore fetch/parser failures to avoid breaking page rendering.
+        }
+    };
+
+    document.querySelectorAll("img.svg-white, .icon-container img").forEach((img) => {
+        replaceWithInlineSvg(img);
     });
 });

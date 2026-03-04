@@ -40,12 +40,28 @@
     {!! \Artesaos\SEOTools\Facades\SEOTools::generate() !!}
     @livewireStyles
 
-    <link
+    <link rel="preload"
         href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700&display=swap"
-        rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700&display=swap"
+            rel="stylesheet" />
+    </noscript>
+
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        as="style" onload="this.onload=null;this.rel='stylesheet'"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
-    <link rel="stylesheet" href="{{ asset('css/nprogress.min.css') }}" />
+    <noscript>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    </noscript>
+
+    <link rel="preload" href="{{ asset('css/nprogress.min.css') }}"
+        as="style" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript>
+        <link rel="stylesheet" href="{{ asset('css/nprogress.min.css') }}" />
+    </noscript>
     <link rel="stylesheet" href="{{ asset('css/style.min.css') }}" />
 
     {{-- Deferred: icons and theme colours are not needed for above-the-fold render --}}
@@ -68,17 +84,36 @@
     </style>
 
     @if (app()->isProduction())
-    <script type="text/javascript">
-        window.$crisp = [];
-        window.CRISP_WEBSITE_ID = "814f8504-23dc-44c4-b98c-87c1ac90f482";
-        (function () {
-            d = document;
-            s = d.createElement("script");
-            s.src = "https://client.crisp.chat/l.js";
-            s.async = 1;
-            d.getElementsByTagName("head")[0].appendChild(s);
-        })();
-    </script>
+        <script type="text/javascript">
+            window.$crisp = [];
+            window.CRISP_WEBSITE_ID = "814f8504-23dc-44c4-b98c-87c1ac90f482";
+
+            (function () {
+                let crispLoaded = false;
+
+                function loadCrisp() {
+                    if (crispLoaded) return;
+                    crispLoaded = true;
+
+                    const s = document.createElement("script");
+                    s.src = "https://client.crisp.chat/l.js";
+                    s.async = true;
+                    document.head.appendChild(s);
+                }
+
+                const triggerEvents = ["pointerdown", "keydown", "touchstart", "scroll"];
+                const loadOnce = () => {
+                    loadCrisp();
+                    triggerEvents.forEach((evt) => window.removeEventListener(evt, loadOnce, listenerOptions));
+                };
+                const listenerOptions = { passive: true, once: true };
+
+                triggerEvents.forEach((evt) => window.addEventListener(evt, loadOnce, listenerOptions));
+
+                // Fallback: load after initial page settle.
+                window.setTimeout(loadCrisp, 8000);
+            })();
+        </script>
     @endif
 
 </head>
@@ -108,9 +143,6 @@
         crossorigin="anonymous" defer></script>
     <script src="{{ asset('js/nprogress.js') }}" defer></script>
     <script src="{{ asset('js/custom.min.js') }}" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
-        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
     <script src="{{ asset('js/include.js') }}" defer></script>
 
     <script>
