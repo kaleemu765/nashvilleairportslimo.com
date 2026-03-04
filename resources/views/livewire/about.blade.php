@@ -57,8 +57,7 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('img/about/about-us-page.webp') }}" wire:loading.remove alt="About Us"
-                        class="img-fluid" />
+                    <img src="{{ asset('\ width="660" height="235" class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
         </div><!-- .container end -->
@@ -91,8 +90,7 @@
             <div class="row">
 
                 <div class="col-md-6 ser-marg">
-                    <img src="{{ asset('img/about/who-we-are.webp') }}" wire:loading.remove alt="Who We Are"
-                        class="img-fluid">
+                    <img src="{{ asset('\ width="660" height="257" class="img-fluid">
                 </div>
                 <!-- About Us Section -->
                 <div class="col-md-6">
@@ -163,8 +161,7 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('img/about/what-we-do.webp') }}" wire:loading.remove alt="What We Do"
-                        class="img-fluid" />
+                    <img src="{{ asset('\ width="660" height="279" class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
         </div><!-- .container end -->
@@ -174,8 +171,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
-                    <img src="{{ asset('img/about/why-choose-us.webp') }}" wire:loading.remove alt="Why Choose Us"
-                        class="img-fluid">
+                    <img src="{{ asset('\ width="660" height="420" class="img-fluid">
                 </div>
                 <div class="col-md-6 col-md-offset-2 custom-col-padding-both">
                     <div class="custom-heading" style="margin-top: 20px;">
@@ -280,8 +276,7 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('img/about/our-mission.webp') }}" wire:loading.remove alt="Our Mission"
-                        class="img-fluid" />
+                    <img src="{{ asset('\ width="660" height="213" class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
         </div><!-- .container end -->
@@ -292,9 +287,7 @@
             <div class="row">
 
                 <div class="col-md-6 ser-marg">
-                    <img src="{{ asset('img/about/join-the-many-travelers-who-rely-on-nashville-airports-limo.webp') }}"
-                        wire:loading.remove alt="Join the Many Travelers Who Rely on Nashville Airports Limo"
-                        class="img-fluid">
+                    <img src="{{ asset('\ width="660" height="261" class="img-fluid">
                 </div>
                 <!-- About Us Section -->
                 <div class="col-md-6">

@@ -90,8 +90,7 @@
                 <!-- Image Section -->
                 <div class="col-md-6 order-1 order-md-2 zoomIn" data-animate="zoomIn" style="opacity: 1">
                     <img src="{{ asset('img/about/about-us.webp') }}"
-                        alt="Nashville Airports Limo | Nashville’s Premier Airport & Executive Transportation Service"
-                        loading="lazy" class="img-fluid" style="width: 100%; height: auto" />
+                        alt="Nashville Airports Limo | Nashville’s Premier Airport & Executive Transportation Service" width="660" height="283" loading="lazy" class="img-fluid" style="width: 100%; height: auto" />
                 </div>
                 <!-- .col-md-6 end -->
             </div>
@@ -126,7 +125,7 @@
                 <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/premium-fleet.webp') }}"
-                                alt="Premium Fleet" loading="lazy"></div>
+                                alt="Premium Fleet" width="70" height="70" loading="lazy"></div>
                         <h3>Premium Fleet</h3>
                         <p>Luxury vehicles meticulously maintained and equipped with the latest amenities for your
                             comfort.
@@ -138,7 +137,7 @@
                 <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/professional-drivers.webp') }}"
-                                alt="Professional Drivers" loading="lazy"></div>
+                                alt="Professional Drivers" width="70" height="70" loading="lazy"></div>
                         <h3>Professional Drivers</h3>
                         <p>Experienced, courteous drivers trained in excellence and dedicated to your safety and
                             satisfaction.</p>
@@ -149,7 +148,7 @@
                 <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/safety-first.webp') }}"
-                                alt="Safety First" loading="lazy"></div>
+                                alt="Safety First" width="70" height="70" loading="lazy"></div>
                         <h3>Safety First</h3>
                         <p>Comprehensive insurance coverage and strict safety protocols to ensure peace of mind on
                             every
@@ -161,7 +160,7 @@
                 <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/on-time-guarantee.webp') }}"
-                                alt="On-Time Guarantee" loading="lazy"></div>
+                                alt="On-Time Guarantee" width="70" height="70" loading="lazy"></div>
                         <h3>On-Time Guarantee</h3>
                         <p>Reliable scheduling and real-time tracking so you arrive at your destination right on time.
                         </p>
@@ -193,7 +192,7 @@
                                     asset(
                                         'img/services/airport-transportation.webp'
                                     )
-                                }}" wire:loading.remove alt="Airport Transfer" loading="lazy" />
+                                }}" wire:loading.remove alt="Airport Transfer" width="414" height="248" loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -242,7 +241,7 @@
                                     asset(
                                         'img/services/corporate-transportation.webp'
                                     )
-                                }}" wire:loading.remove alt="corporate transportation" loading="lazy" />
+                                }}" wire:loading.remove alt="corporate transportation" width="414" height="248" loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -292,7 +291,7 @@
                                     asset(
                                         'img/services/wedding-limo.webp'
                                     )
-                                }}" wire:loading.remove alt="wedding limo" loading="lazy" />
+                                }}" wire:loading.remove alt="wedding limo" width="414" height="248" loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -360,7 +359,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/hyundai-genesis.webp') }}"
-                            alt="Hyundai Genesis Exterior" class="card-image" id="img1" loading="lazy">
+                            alt="Hyundai Genesis Exterior" width="403" height="260" class="card-image" id="img1" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(1, 'ext')">Ext</button>
@@ -389,7 +388,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/lincoln-mkt.webp') }}"
-                            alt="Lincoln MKT Exterior" class="card-image" id="img2" loading="lazy">
+                            alt="Lincoln MKT Exterior" width="403" height="260" class="card-image" id="img2" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(2, 'ext')">Ext</button>
@@ -418,7 +417,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/cadillac-xts.webp') }}"
-                            alt="Cadillac XTS Exterior" class="card-image" id="img3" loading="lazy">
+                            alt="Cadillac XTS Exterior" width="403" height="260" class="card-image" id="img3" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(3, 'ext')">Ext</button>
@@ -447,7 +446,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/mercedes-s550.webp') }}"
-                            alt="Mercedes S550 Exterior" class="card-image" id="img4" loading="lazy">
+                            alt="Mercedes S550 Exterior" width="403" height="260" class="card-image" id="img4" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(4, 'ext')">Ext</button>
@@ -475,7 +474,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/chevrolet-suburban.webp') }}"
-                            alt="Chevrolet Suburban Exterior" class="card-image" id="img5" loading="lazy">
+                            alt="Chevrolet Suburban Exterior" width="403" height="260" class="card-image" id="img5" loading="lazy">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(5, 'ext')">Ext</button>
@@ -503,7 +502,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/cadillac-escalade.webp') }}"
-                            alt="Cadillac Escalade Exterior" class="card-image" id="img6" loading="lazy">
+                            alt="Cadillac Escalade Exterior" width="403" height="260" class="card-image" id="img6" loading="lazy">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(6, 'ext')">Ext</button>
@@ -568,7 +567,7 @@
                                             asset(
                                                 'img/features/luxury-vehicles.webp'
                                             )
-                                        }}" alt="Luxury Vehicles" loading="lazy" />
+                                        }}" alt="Luxury Vehicles" width="313" height="313" loading="lazy" />
                                 </div>
                                 <h3 class="feature-title">
                                     Luxury Vehicles for Transportation
@@ -588,7 +587,7 @@
                                             asset(
                                                 'img/features/professional-chauffeurs.webp'
                                             )
-                                        }}" alt="Professional Chauffeurs" loading="lazy" />
+                                        }}" alt="Professional Chauffeurs" width="313" height="313" loading="lazy" />
                                 </div>
                                 <h3 class="feature-title">
                                     Professional Chauffeurs
@@ -608,7 +607,7 @@
                                             asset(
                                                 'img/features/on-time-arrival.webp'
                                             )
-                                        }}" alt="On-Time Arrival" loading="lazy" />
+                                        }}" alt="On-Time Arrival" width="313" height="313" loading="lazy" />
                                 </div>
                                 <h3 class="feature-title">On-Time Arrival</h3>
                                 <p class="feature-description">
@@ -626,7 +625,7 @@
                                             asset(
                                                 'img/features/affordable-rates.webp'
                                             )
-                                        }}" alt="Affordable Rates" loading="lazy" />
+                                        }}" alt="Affordable Rates" width="313" height="313" loading="lazy" />
                                 </div>
                                 <h3 class="feature-title">Affordable Rates</h3>
                                 <p class="feature-description">

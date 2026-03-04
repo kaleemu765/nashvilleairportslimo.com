@@ -58,7 +58,7 @@
                             <div class="col-md-6 mb-30">
                                 <div class="sid-service-detail-image">
                                     <img src="{{ asset('img/service-secs/airport-transfers.webp') }}"
-                                        alt="Airport Transportation" class="img-fluid">
+                                        alt="Airport Transportation" width="660" height="440" class="img-fluid">
                                 </div>
                             </div>
                         </div>
@@ -83,7 +83,7 @@
                             <div class="col-md-6 order-md-1 mb-30">
                                 <div class="sid-service-detail-image">
                                     <img src="{{ asset('img/pics/about-sec-page.webp') }}" alt="Punctual Service"
-                                        class="img-fluid">
+                                        width="660" height="440" class="img-fluid">
                                 </div>
                             </div>
                         </div>

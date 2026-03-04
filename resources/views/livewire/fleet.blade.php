@@ -52,7 +52,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/hyundai-genesis.webp') }}"
-                            alt="Tesla Model S Exterior" class="card-image" id="img1">
+                            alt="Tesla Model S Exterior" width="403" height="260" class="card-image" id="img1">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(1, 'ext')">Ext</button>
@@ -80,7 +80,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/lincoln-mkt.webp') }}"
-                            alt="BMW i7 Exterior" class="card-image" id="img2">
+                            alt="BMW i7 Exterior" width="403" height="260" class="card-image" id="img2">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(2, 'ext')">Ext</button>
@@ -108,7 +108,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/cadillac-xts.webp') }}"
-                            alt="Mercedes-AMG C63 Exterior" class="card-image" id="img3">
+                            alt="Mercedes-AMG C63 Exterior" width="403" height="260" class="card-image" id="img3">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(3, 'ext')">Ext</button>
@@ -136,7 +136,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/mercedes-s550.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img4">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img4">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(4, 'ext')">Ext</button>
@@ -164,7 +164,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/chevrolet-suburban.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img5">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img5">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(5, 'ext')">Ext</button>
@@ -192,7 +192,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/cadillac-escalade.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img6">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img6">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(6, 'ext')">Ext</button>
@@ -220,7 +220,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/lincoln-town-stretch.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img7">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img7">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(7, 'ext')">Ext</button>
@@ -248,7 +248,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/lincoln-mkt-stretch.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img8">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img8">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(8, 'ext')">Ext</button>
@@ -276,7 +276,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/mercedes-sprinter.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img9">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img9">
                         <div class="card-label">Luxury Sprinter</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(9, 'ext')">Ext</button>
@@ -304,7 +304,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/escalade-limo.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img10">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img10">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(10, 'ext')">Ext</button>
@@ -332,7 +332,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/black-hummer-limo.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img11">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img11">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(11, 'ext')">Ext</button>
@@ -360,7 +360,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/mercedes-sprinter-limo.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img12">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img12">
                         <div class="card-label">Luxury Limousine</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(12, 'ext')">Ext</button>
@@ -388,7 +388,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/mini-bus-25-passengers.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img13">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img13">
                         <div class="card-label">Luxury Bus</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(13, 'ext')">Ext</button>
@@ -416,7 +416,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/44-passengers-bus.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img14">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img14">
                         <div class="card-label">Luxury Bus</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(14, 'ext')">Ext</button>
@@ -444,7 +444,7 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/55-passengers-bus.webp') }}"
-                            alt="Range Rover Velar Exterior" class="card-image" id="img15">
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img15">
                         <div class="card-label">Luxury Bus</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(15, 'ext')">Ext</button>
@@ -682,7 +682,7 @@
                     style="opacity: 1">
                     <img src="{{
                             asset('img/our-fleet/explore-our-luxury-fleet.webp')
-                        }}" wire:loading.remove alt="Explore Our Luxury Fleet" class="img-fluid" />
+                        }}" wire:loading.remove alt="Explore Our Luxury Fleet" width="660" height="1169" class="img-fluid" />
                 </div>
                 <!-- .col-md-6 end -->
             </div>
@@ -698,7 +698,7 @@
                 <div class="col-md-6 animated triggerAnimation zoomIn" data-animate="zoomIn" style="opacity: 1">
                     <img src="{{
                             asset('img/our-fleet/why-choose-our-fleet.webp')
-                        }}" wire:loading.remove alt="Why Choose Our Fleet?" class="img-fluid" />
+                        }}" wire:loading.remove alt="Why Choose Our Fleet?" width="660" height="449" class="img-fluid" />
                 </div>
                 <!-- .col-md-6 end -->
                 <!-- Why Choose Our Fleet Section -->
@@ -839,7 +839,7 @@
                     style="opacity: 1">
                     <img src="{{
                             asset('img/our-fleet/book-your-ride-today.webp')
-                        }}" wire:loading.remove alt="Book Your Ride Today!" class="img-fluid" />
+                        }}" wire:loading.remove alt="Book Your Ride Today!" width="660" height="449" class="img-fluid" />
                 </div>
                 <!-- .col-md-6 end -->
             </div>

@@ -39,7 +39,7 @@
                         <div class="service-media">
                             <img src="{{
                                     asset('img/blogs/land-relax-and-go.webp')
-                                }}" wire:loading.remove
+                                }}" wire:loading.remove width="414" height="248"
                                 alt="Why Nashville Airport Limo Services are the Best Choice for Stress-Free Travel" />
                         </div>
                         <!-- .service-media end -->

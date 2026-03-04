@@ -64,7 +64,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/airport-transportation.webp') }}"
-                                        alt="Airport Transfer" />
+                                        alt="Airport Transfer" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -93,7 +93,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/corporate-transportation.webp') }}"
-                                        alt="Hourly Service" />
+                                        alt="Hourly Service" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -121,7 +121,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/wedding-limo.webp') }}"
-                                        alt="Corporate Limo Service" />
+                                        alt="Corporate Limo Service" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -149,7 +149,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/prom-limo.webp') }}"
-                                        alt="Cruise Port Transfers" />
+                                        alt="Cruise Port Transfers" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -177,7 +177,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/shuttle-services.webp') }}"
-                                        alt="Nashville Shuttle Services" />
+                                        alt="Nashville Shuttle Services" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -206,7 +206,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/hourly-service.webp') }}"
-                                        alt="Nashville Hourly Chauffeur Service" />
+                                        alt="Nashville Hourly Chauffeur Service" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -235,7 +235,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/bachelor-parties.webp') }}"
-                                        alt="Nashville Bachelor Parties Limo" />
+                                        alt="Nashville Bachelor Parties Limo" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -264,7 +264,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/prom-limo.webp') }}"
-                                        alt="Nashville Prom Limo" />
+                                        alt="Nashville Prom Limo" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -293,7 +293,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/wine-tours.webp') }}"
-                                        alt="Nashville Wine Tours Limo" />
+                                        alt="Nashville Wine Tours Limo" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -322,7 +322,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/funeral-transportation.webp') }}"
-                                        alt="Nashville Funeral Transportation" />
+                                        alt="Nashville Funeral Transportation" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -351,7 +351,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/sports-events-transortation.webp') }}"
-                                        alt="Nashville Sports Events Transportation" />
+                                        alt="Nashville Sports Events Transportation" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -379,7 +379,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/special-occasions.webp') }}"
-                                        alt="Nashville Special Occasions Limo" />
+                                        alt="Nashville Special Occasions Limo" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -408,7 +408,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/tours-and-sightseeing.webp') }}"
-                                        alt="Nashville Tours & Sightseeing" />
+                                        alt="Nashville Tours & Sightseeing" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -437,7 +437,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/hotel-transportation.webp') }}"
-                                        alt="Nashville Hotel Transportation" />
+                                        alt="Nashville Hotel Transportation" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -466,7 +466,7 @@
                             <div class="service-feature-box">
                                 <div class="service-media">
                                     <img src="{{ asset('img/services/chauffeur-service.webp') }}"
-                                        alt="Nashville Premium Chauffeur Service" />
+                                        alt="Nashville Premium Chauffeur Service" width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">

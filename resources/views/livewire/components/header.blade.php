@@ -2,7 +2,7 @@
     <div id="preloader">
         <div class="loader-content">
             <div class="loader-circle"></div><img src="{{ asset('img/web-logo.svg') }}" alt="Loading..."
-                class="loader-logo">
+                width="80" height="51" class="loader-logo">
         </div>
     </div>
 
@@ -37,8 +37,7 @@
                                         <div class="logo-border">
                                             <a wire:navigate href="{{ route('home') }}" class="navbar-brand">
                                                 <img src="{{ asset('img/web-logo.svg') }}" fetchpriority="high"
-                                                    width="130px" alt="Nashville Airports Limo | Logo"
-                                                    style="height: auto; width: 150px;">
+                                                    width="150" height="95" alt="Nashville Airports Limo | Logo">
                                             </a>
                                         </div>
                                     </div>
@@ -83,8 +82,8 @@
         style="background-color: #000; color: white; padding: 15px; border-bottom: 1px solid #333; position: fixed; top: 0; left: 0; right: 0; z-index: 1001; margin-top: 0px !important;">
         <div class="container d-flex justify-content-between align-items-center">
             <!-- Logo -->
-            <a wire:navigate href="{{ route('home') }}"><img src="{{ asset('img/web-logo.svg') }}" width="80px"
-                    fetchpriority=high alt="Nashville Airports Limo | Mobile Logo"></a>
+            <a wire:navigate href="{{ route('home') }}"><img src="{{ asset('img/web-logo.svg') }}" width="80"
+                    height="51" fetchpriority="high" alt="Nashville Airports Limo | Mobile Logo"></a>
             <!-- Menu Button for Offcanvas -->
             <button class="" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
                 style="background: transparent;" aria-controls="offcanvasRight">
@@ -106,7 +105,7 @@
         <div class="offcanvas-header">
             <!-- Logo -->
             <a wire:navigate href="/"><img src="{{ asset('img/web-logo.svg') }}" alt="Nashville Logo"
-                    class="mt-10 ml-15" style="width: 110px; height: auto;"></a>
+                    width="110" height="70" class="mt-10 ml-15"></a>
             <!-- Close Button -->
             <button type="button" class="text-white btn-close text-reset"
                 style="font-size: 25px; background: transparent;" data-bs-dismiss="offcanvas" aria-label="Close">
