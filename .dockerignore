@@ -1,0 +1,29 @@
+# Dependencies (rebuilt in image)
+/vendor
+/node_modules
+
+# Local environment — never bake into image (mounted at runtime)
+.env
+.env.*
+!.env.example
+
+# Generated cache files — must NOT be baked in; entrypoint rebuilds them
+/bootstrap/cache/*.php
+
+# Frontend build output (rebuilt in assets-builder stage)
+/public/build
+/public/hot
+/public/storage
+
+# Storage runtime data
+/storage/*.key
+/storage/logs
+/storage/framework/sessions
+/storage/framework/cache
+/storage/framework/views
+
+# Dev/test artifacts
+.phpunit.result.cache
+/.phpunit.cache
+Thumbs.db
+.DS_Store
