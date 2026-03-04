@@ -45,8 +45,8 @@
         rel="stylesheet" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
-    <link rel="stylesheet" href="{{ asset('css/nprogress.css') }}" />
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/nprogress.min.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/style.min.css') }}" />
 
     {{-- Deferred: icons and theme colours are not needed for above-the-fold render --}}
     <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
@@ -55,10 +55,10 @@
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
     </noscript>
 
-    <link rel="preload" href="{{ asset('css/color-default.css') }}"
+    <link rel="preload" href="{{ asset('css/color-default.min.css') }}"
         as="style" onload="this.onload=null;this.rel='stylesheet'" />
     <noscript>
-        <link rel="stylesheet" href="{{ asset('css/color-default.css') }}" />
+        <link rel="stylesheet" href="{{ asset('css/color-default.min.css') }}" />
     </noscript>
 
     <style>
@@ -107,19 +107,19 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"
         crossorigin="anonymous" defer></script>
     <script src="{{ asset('js/nprogress.js') }}" defer></script>
-    <script src="{{ asset('js/custom.js') }}" defer></script>
+    <script src="{{ asset('js/custom.min.js') }}" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
         integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
         crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
     <script src="{{ asset('js/jquery.srcipts.min.js') }}" defer></script>
-    <script src="{{ asset('js/include.js') }}" defer></script>
+    <script src="{{ asset('js/include.min.js') }}" defer></script>
 
     <script>
         document.getElementById("currentYear").textContent =
             new Date().getFullYear();
     </script>
 
-    <script>
+    <script defer>
         document.addEventListener("livewire:navigated", () => {
             let canonical = document.querySelector('link[rel="canonical"]');
 
@@ -142,7 +142,7 @@
         });
     </script>
 
-    <script>
+    <script defer>
         const vehicleImages = {
             1: {
                 ext: '/img/our-fleet/hyundai-genesis.webp',

@@ -79,7 +79,7 @@
 
     <!-- Mobile Header (Visible only on sm and md screens) -->
     <header id="mobile-header" class="d-lg-none mob-header"
-        style="background-color: #000; color: white; padding: 15px; border-bottom: 1px solid #333; position: fixed; top: 0; left: 0; right: 0; z-index: 1001; margin-top: 0px !important;">
+        style="background-color: #000; color: white; padding: 15px; border-bottom: 1px solid #333; position: fixed; top: 0; left: 0; right: 0; z-index: 1001;">
         <div class="container d-flex justify-content-between align-items-center">
             <!-- Logo -->
             <a wire:navigate href="{{ route('home') }}"><img src="{{ asset('img/web-logo.svg') }}" width="80"
@@ -95,7 +95,7 @@
                 </svg>
             </button>
         </div>
-    </header>
+    </header><!--  -->
 
 
     <!-- Offcanvas Navigation for Mobile and Tablet (Visible only on sm and md screens) -->
