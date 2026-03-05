@@ -207,11 +207,7 @@
     </div>
 
     <script>window.addEventListener('load', function () {
-            setTimeout(() => {
-                document.body.classList.add('loaded');
-            }
-
-                , 800);
+            document.body.classList.add('loaded');
         });
     </script>
 

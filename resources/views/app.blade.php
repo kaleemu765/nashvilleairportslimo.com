@@ -40,12 +40,30 @@
     {!! \Artesaos\SEOTools\Facades\SEOTools::generate() !!}
     @livewireStyles
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700&display=swap"
-        rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    {{-- Inline critical CSS to prevent FOUC before Bootstrap loads --}}
+    <style>
+        /* Bootstrap critical: prevent carousel flash + nav collapse on mobile */
+        .collapse:not(.show){display:none}
+        .carousel-item{display:none}.carousel-item.active,.carousel-item-next,.carousel-item-prev{display:block}
+        @media(min-width:992px){.d-lg-none{display:none!important}}
+    </style>
+
+    {{-- Google Fonts: non-blocking --}}
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin />
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700&display=swap" rel="stylesheet" />
+    </noscript>
+
+    {{-- Bootstrap CSS: non-blocking (preloader hides FOUC while it downloads) --}}
+    <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        as="style" onload="this.onload=null;this.rel='stylesheet'"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
-    <link rel="stylesheet" href="{{ asset('css/nprogress.css') }}" />
+    <noscript>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    </noscript>
+
     <link rel="stylesheet" href="{{ asset('css/style.css') }}" />
 
     {{-- Deferred: icons and theme colours are not needed for above-the-fold render --}}
@@ -62,9 +80,8 @@
     </noscript>
 
     <style>
-        #nprogress .bar {
-            background: linear-gradient(45deg, #b69148, #e8b470) !important;
-        }
+        /* NProgress bar – inlined to avoid a render-blocking request */
+        #nprogress{pointer-events:none}#nprogress .bar{background:linear-gradient(45deg,#b69148,#e8b470)!important;position:fixed;z-index:1031;top:0;left:0;width:100%;height:2px}#nprogress .peg{display:block;position:absolute;right:0;width:100px;height:100%;box-shadow:0 0 10px #b69148,0 0 5px #b69148;opacity:1;transform:rotate(3deg) translate(0,-4px)}#nprogress .spinner{display:block;position:fixed;z-index:1031;top:15px;right:15px}#nprogress .spinner-icon{width:18px;height:18px;box-sizing:border-box;border:2px solid transparent;border-top-color:#b69148;border-left-color:#b69148;border-radius:50%;animation:nprogress-spinner .4s linear infinite}.nprogress-custom-parent{overflow:hidden;position:relative}.nprogress-custom-parent #nprogress .bar,.nprogress-custom-parent #nprogress .spinner{position:absolute}@keyframes nprogress-spinner{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
     </style>
 
     @if (app()->isProduction())
