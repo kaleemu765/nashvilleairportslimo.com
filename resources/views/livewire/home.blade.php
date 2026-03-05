@@ -1,6 +1,6 @@
 @push('preloads')
-    <link rel="preload" href="{{ asset('img/slider/banner.webp') }}" as="image" type="image/webp" media="(min-width: 521px)" />
-    <link rel="preload" href="{{ asset('img/slider/mobile-banner.webp') }}" as="image" type="image/webp" media="(max-width: 520px)" />
+    <link rel="preload" href="{{ asset('img/slider/banner.webp') }}" as="image" type="image/webp" media="(min-width: 521px)" fetchpriority="high" />
+    <link rel="preload" href="{{ asset('img/slider/mobile-banner.webp') }}" as="image" type="image/webp" media="(max-width: 520px)" fetchpriority="high" />
 @endpush
 
 @php

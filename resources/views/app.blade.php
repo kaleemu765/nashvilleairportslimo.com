@@ -34,6 +34,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 
+    {{-- Preload the logo used in the preloader so it renders immediately on first paint --}}
+    <link rel="preload" href="{{ asset('img/web-logo.svg') }}" as="image" type="image/svg+xml" fetchpriority="high" />
+
     @stack('preloads')
 
     {!! \Artesaos\SEOTools\Facades\SEOTools::generate() !!}

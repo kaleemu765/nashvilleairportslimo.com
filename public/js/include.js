@@ -23,14 +23,16 @@ document.addEventListener("DOMContentLoaded", () => {
         const mainNav = document.querySelector(".header-style01 .main-nav");
         const logoBorder = document.querySelector(".sticky-logo-wrapper .logo-border");
 
-        // marginTop deferred to window.load so Bootstrap CSS is applied before reading offsetHeight
+        // marginTop: defer to after load + rAF so all CSS is settled before reading offsetHeight (avoids forced reflow)
         window.addEventListener("load", () => {
-            if (headerWrapper) {
-                const next = headerWrapper.nextElementSibling;
-                if (next && next.id !== "mobile-header") {
-                    next.style.marginTop = `${headerWrapper.offsetHeight}px`;
+            requestAnimationFrame(() => {
+                if (headerWrapper) {
+                    const next = headerWrapper.nextElementSibling;
+                    if (next && next.id !== "mobile-header") {
+                        next.style.marginTop = `${headerWrapper.offsetHeight}px`;
+                    }
                 }
-            }
+            });
         }, { once: true });
 
         const onScroll = () => {
@@ -134,12 +136,14 @@ document.addEventListener("DOMContentLoaded", () => {
     // Geometry reads + SVG replacement deferred to window.load to avoid forced reflow
     // during DOMContentLoaded while async CSS (Bootstrap) may still be applying.
     window.addEventListener("load", () => {
-        // Hover details center offset
-        const hoverDetails = document.querySelector(".hover-details");
-        if (hoverDetails) {
-            const width = hoverDetails.getBoundingClientRect().width / 2;
-            hoverDetails.style.marginLeft = `-${width}px`;
-        }
+        // Hover details center offset — rAF avoids forced reflow after CSS application
+        requestAnimationFrame(() => {
+            const hoverDetails = document.querySelector(".hover-details");
+            if (hoverDetails) {
+                const width = hoverDetails.getBoundingClientRect().width / 2;
+                hoverDetails.style.marginLeft = `-${width}px`;
+            }
+        });
 
         // Replace SVG images with inline SVG — run idle so it doesn't block load metrics
         const replaceWithInlineSvg = async (img) => {
