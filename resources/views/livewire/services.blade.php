@@ -68,7 +68,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Airport Transportation</h4>
+                                        <h3>Airport Transportation</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Punctual, stress-free <b>airport transportation</b> across Tennessee.
@@ -81,7 +81,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -97,7 +97,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Corporate transportation</h4>
+                                        <h3>Corporate transportation</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Flexible <b>hourly chauffeur services</b> for VIPs and travelers who prioritize
@@ -109,7 +109,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -125,7 +125,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Wedding limo</h4>
+                                        <h3>Wedding limo</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Professional <b>corporate transportation</b> providing precision and
@@ -137,7 +137,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -153,7 +153,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Prom Limo</h4>
+                                        <h3>Prom Limo</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Premium <b>Nashville prom limo</b> services. Arrive in style and safety with our
@@ -165,7 +165,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -181,7 +181,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Shuttle Services</h4>
+                                        <h3>Shuttle Services</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Efficient and reliable <b>Nashville shuttle services</b> for groups of any size.
@@ -194,7 +194,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -210,7 +210,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Hourly Service</h4>
+                                        <h3>Hourly Service</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Enjoy the ultimate flexibility with our <b>Nashville hourly service</b>. Keep a
@@ -223,7 +223,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -239,7 +239,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Bachelor Parties</h4>
+                                        <h3>Bachelor Parties</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Celebrate in style with our <b>Nashville bachelor party transportation</b>. From
@@ -252,7 +252,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -268,7 +268,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Prom Limo</h4>
+                                        <h3>Prom Limo</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Make your night extraordinary with our <b>Nashville prom limo</b> services.
@@ -281,7 +281,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -297,7 +297,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Wine Tours</h4>
+                                        <h3>Wine Tours</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Explore Middle Tennessee's vineyards with our luxury <b>Nashville wine
@@ -310,7 +310,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -326,7 +326,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Funeral Transportation</h4>
+                                        <h3>Funeral Transportation</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Dignified and respectful <b>Nashville funeral transportation</b>. We provide
@@ -339,7 +339,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -355,7 +355,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Sports Events Transortation</h4>
+                                        <h3>Sports Events Transortation</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Skip the parking hassle with our <b>Nashville sports events transportation</b>.
@@ -367,7 +367,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -383,7 +383,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Special Occasions</h4>
+                                        <h3>Special Occasions</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Make milestones memorable with our <b>Nashville special occasion limo</b>
@@ -396,7 +396,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -412,7 +412,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Tours & Sightseeing</h4>
+                                        <h3>Tours & Sightseeing</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Discover the Music City with our <b>Nashville tours & sightseeing</b> services.
@@ -425,7 +425,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -441,7 +441,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Hotel Transportation</h4>
+                                        <h3>Hotel Transportation</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Seamless <b>Nashville hotel transportation</b> for travelers. We provide prompt
@@ -454,7 +454,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>
@@ -470,7 +470,7 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h4>Chauffeur Service</h4>
+                                        <h3>Chauffeur Service</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
                                         Experience excellence with our <b>Nashville chauffeur service</b>. Professional,
@@ -483,7 +483,7 @@
                                         </a>
                                         <a wire:navigate href="{{ route('book-online') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #e8b470"> Book Now </span>
+                                            <span style="color: #8b6914"> Book Now </span>
                                         </a>
                                     </div>
                                 </div>

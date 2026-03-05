@@ -47,7 +47,7 @@
                             </span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470;">
+                            <span style="color: #8b6914;">
                                 Call Now
                             </span>
                         </a>
@@ -116,7 +116,7 @@
                             </span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470;">
+                            <span style="color: #8b6914;">
                                 Call Now
                             </span>
                         </a>
@@ -153,7 +153,7 @@
                             </span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470;">
+                            <span style="color: #8b6914;">
                                 Call Now
                             </span>
                         </a>
@@ -236,7 +236,7 @@
                             </span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470;">
+                            <span style="color: #8b6914;">
                                 Call Now
                             </span>
                         </a>
@@ -270,7 +270,7 @@
                             </span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470;">
+                            <span style="color: #8b6914;">
                                 Call Now
                             </span>
                         </a>
@@ -317,7 +317,7 @@
                             </span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470;">
+                            <span style="color: #8b6914;">
                                 Call Now
                             </span>
                         </a>

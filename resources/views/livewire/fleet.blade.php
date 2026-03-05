@@ -69,7 +69,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -97,7 +97,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -125,7 +125,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -153,7 +153,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -181,7 +181,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -209,7 +209,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -237,7 +237,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -265,7 +265,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -293,7 +293,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -321,7 +321,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -349,7 +349,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -377,7 +377,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -405,7 +405,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -433,7 +433,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -461,7 +461,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -828,7 +828,7 @@
                             <span> Book Now </span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                     </div>
                 </div>

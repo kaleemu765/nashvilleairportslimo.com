@@ -61,7 +61,7 @@
                                 <div class="col-md-12">
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
-                                        <span style="color: #e8b470">
+                                        <span style="color: #8b6914">
                                             Book Now
                                         </span>
                                     </a>

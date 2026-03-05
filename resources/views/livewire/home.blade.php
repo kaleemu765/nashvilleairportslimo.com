@@ -67,7 +67,7 @@
 
                     <p class="sub-p-font-size1">
                         At Nashville Airports Limo, we specialize in providing superior, punctual, and
-                        <a wire:navigate style="color: #e8b46f" href="{{ route('our-fleet') }}"><b>luxury ground
+                        <a wire:navigate style="color: #8b6914" href="{{ route('our-fleet') }}"><b>luxury ground
                                 transportation</b></a>
                         tailored to your precise needs. Whether you are arriving at BNA, attending a high-profile
                         corporate event, or celebrating a special milestone, we ensure your journey is seamless and
@@ -82,7 +82,7 @@
                             <span class="visually-hidden">Read More About Nashville Airports Limo</span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                     </div>
                 </div>
@@ -226,7 +226,7 @@
                         <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
-                                <h4>Airport Transportation</h4>
+                                <h3>Airport Transportation</h3>
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
@@ -251,9 +251,9 @@
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
-                                        <span style="color: #e8b470">
-                                            Book Now
-                                        </span>
+<span style="color: #8b6914">
+                                        Book Now
+                                    </span>
                                     </a>
                                 </div>
                             </div>
@@ -293,7 +293,7 @@
                         <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
-                                <h4>Corporate transportation</h4>
+                                <h3>Corporate transportation</h3>
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
@@ -318,9 +318,9 @@
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
-                                        <span style="color: #e8b470">
-                                            Book Now
-                                        </span>
+<span style="color: #8b6914">
+                                        Book Now
+                                    </span>
                                     </a>
                                 </div>
                             </div>
@@ -361,7 +361,7 @@
                         <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
-                                <h4>Wedding limo</h4>
+                                <h3>Wedding limo</h3>
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
@@ -385,9 +385,9 @@
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
-                                        <span style="color: #e8b470">
-                                            Book Now
-                                        </span>
+<span style="color: #8b6914">
+                                        Book Now
+                                    </span>
                                     </a>
                                 </div>
                             </div>
@@ -441,7 +441,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -470,7 +470,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -499,7 +499,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -528,7 +528,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -556,7 +556,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>
@@ -584,7 +584,7 @@
                             </p>
                         </div>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
-                            <span style="color: #e8b470"> Call Now </span>
+                            <span style="color: #8b6914"> Call Now </span>
                         </a>
                         <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
                             <span> Book Now </span>

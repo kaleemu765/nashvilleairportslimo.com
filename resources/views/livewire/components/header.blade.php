@@ -33,14 +33,16 @@
                                             href="{{ route('about-us') }}">About Us</a>
                                     </li>
 
-                                    <div class="sticky-logo-wrapper">
-                                        <div class="logo-border">
-                                            <a wire:navigate href="{{ route('home') }}" class="navbar-brand">
-                                                <img src="{{ asset('img/web-logo.svg') }}" fetchpriority="high"
-                                                    width="150" height="95" alt="Nashville Airports Limo | Logo">
-                                            </a>
+                                    <li class="nav-item">
+                                        <div class="sticky-logo-wrapper">
+                                            <div class="logo-border">
+                                                <a wire:navigate href="{{ route('home') }}" class="navbar-brand">
+                                                    <img src="{{ asset('img/web-logo.svg') }}" fetchpriority="high"
+                                                        width="150" height="95" alt="Nashville Airports Limo | Logo">
+                                                </a>
+                                            </div>
                                         </div>
-                                    </div>
+                                    </li>
 
                                     <li class="nav-item">
                                         <a wire:navigate
@@ -86,7 +88,7 @@
                     height="51" fetchpriority="high" alt="Nashville Airports Limo | Mobile Logo"></a>
             <!-- Menu Button for Offcanvas -->
             <button class="" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
-                style="background: #000; border: 1px solid #000;" aria-controls="offcanvasRight">
+                style="background: #000; border: 1px solid #000;" aria-controls="offcanvasRight" aria-label="Open menu">
                 <svg style="color: #fff" xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor"
                     class="bi bi-list" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-11zm0-4a.5.5 0 0 1 0-1h11a.5.5 0 0 1
@@ -150,7 +152,7 @@
 
                     <!-- Phone Number -->
                     <p>
-                        <svg style="color: #e8b46f; margin-right: 5px" xmlns="http://www.w3.org/2000/svg" width="13"
+                        <svg style="color: #8b6914; margin-right: 5px" xmlns="http://www.w3.org/2000/svg" width="13"
                             height="13" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
                             <path fill-rule="evenodd"
                                 d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
@@ -161,7 +163,7 @@
 
                     <!-- Email -->
                     <p>
-                        <svg style="color: #e8b46f; margin-right: 5px" xmlns="http://www.w3.org/2000/svg" width="16"
+                        <svg style="color: #8b6914; margin-right: 5px" xmlns="http://www.w3.org/2000/svg" width="16"
                             height="16" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
                             <path
                                 d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z" />
@@ -172,7 +174,7 @@
 
                     <!-- Address -->
                     <p class="text-white">
-                        <svg style="color: #e8b46f; margin-right: 5px" xmlns="http://www.w3.org/2000/svg" width="16"
+                        <svg style="color: #8b6914; margin-right: 5px" xmlns="http://www.w3.org/2000/svg" width="16"
                             height="16" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
                             <path
                                 d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6" />
@@ -183,19 +185,19 @@
 
                 <!-- Social Media Icons (Left Aligned with Spacing) -->
                 <div class="d-flex">
-                    <a href="https://www.facebook.com/nashvilleairportslimo" target="_blank"
+                    <a href="https://www.facebook.com/nashvilleairportslimo" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Facebook"
                         class="text-yellow me-3"><svg style="margin-bottom: 3px" xmlns="http://www.w3.org/2000/svg"
                             width="13" height="13" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
                             <path
                                 d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951" />
                         </svg></a>
-                    <a href="https://x.com/nashvillelimo" target="_blank" class="text-yellow me-3"><svg
+                    <a href="https://x.com/nashvillelimo" target="_blank" rel="noopener noreferrer" aria-label="Follow us on X (Twitter)" class="text-yellow me-3"><svg
                             style="margin-bottom: 3px" xmlns="http://www.w3.org/2000/svg" width="13" height="13"
                             fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
                             <path
                                 d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
                         </svg></a>
-                    <a href="https://www.instagram.com/nashvilleairportslimo/" target="_blank"
+                    <a href="https://www.instagram.com/nashvilleairportslimo/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"
                         class="text-yellow me-3"><svg style="margin-bottom: 3px" xmlns="http://www.w3.org/2000/svg"
                             width="13" height="13" fill="currentColor" class="bi bi-instagram" viewBox="0 0 16 16">
                             <path
