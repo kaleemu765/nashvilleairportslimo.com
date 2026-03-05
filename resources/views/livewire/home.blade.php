@@ -77,7 +77,7 @@
 
                     <!-- Buttons Section -->
                     <div class="mt-15 d-flex justify-content-start">
-                        <a wire:navigate href="{{ route('about-us') }}" class="btn btn-bin btn-yellow me-2">
+                        <a wire:navigate href="{{ route('about-us') }}" class="btn btn-bin btn-yellow me-2" aria-label="Read more about Nashville Airports Limo services">
                             <span> Read More </span>
                         </a>
                         <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
