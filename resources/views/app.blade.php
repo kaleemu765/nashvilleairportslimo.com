@@ -32,7 +32,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
 
     {{-- Preload the logo used in the preloader so it renders immediately on first paint --}}
     <link rel="preload" href="{{ asset('img/web-logo.svg') }}" as="image" type="image/svg+xml" fetchpriority="high" />
@@ -40,6 +41,9 @@
     @stack('preloads')
 
     {!! \Artesaos\SEOTools\Facades\SEOTools::generate() !!}
+    {{-- Inline minimal Bootstrap grid CSS for hero section --}}
+    <style>.container{width:100%;padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}@media(min-width:576px){.container{max-width:540px}}@media(min-width:768px){.container{max-width:720px}}@media(min-width:992px){.container{max-width:960px}}@media(min-width:1200px){.container{max-width:1140px}}.row{display:flex;flex-wrap:wrap;margin-right:-15px;margin-left:-15px}.col-md-6{position:relative;width:100%;padding-right:15px;padding-left:15px}@media(min-width:768px){.col-md-6{flex:0 0 50%;max-width:50%}}.order-1{order:1}.order-2{order:2}@media(min-width:768px){.order-md-1{order:1}.order-md-2{order:2}}.mt-50{margin-top:50px}.mb-50{margin-bottom:50px}</style>
+    
     @livewireStyles
 
     {{-- Inline critical CSS: Bootstrap resets + above-the-fold site styles (preloader, header, hero) --}}
@@ -127,8 +131,11 @@
     {{ $slot }}
     <livewire:components.footer />
 
+    {{-- Defer Livewire to avoid blocking FCP/LCP --}}
+    <script data-navigate-once>
+        window.deferLivewire = true;
+    </script>
     @livewireScripts
-
 
     <script>
         document.addEventListener("livewire:navigated", () => {
