@@ -1,1 +1,162 @@
-jQuery(function(t){function e(){return Modernizr.touch}if(t(".nav .dropdown").hover(function(){t(this).find("ul:first").css({visibility:"visible",display:"none"}).fadeIn(300)},function(){t(this).find("ul:first").css({display:"none"})}),e()||t(document).ready(function(){var e=t(".header-wrapper.header-transparent").height(),r=t(".header-style02").height(),a=t("#top-bar-wrapper").height(),i=t(".header-wrapper").height();t(".header-wrapper").next().css("margin-top",i),t(window).on("scroll",function(){var i=t(this).scrollTop();i>e?(t(".header-wrapper.header-transparent").addClass("solid-color").find(".header-style01 .main-nav").css("margin-top","35px"),t(".sticky-logo-wrapper .logo-border").addClass("logo-border-1")):(t(".header-wrapper.header-transparent").removeClass("solid-color").find(".header-style01 .main-nav").css("margin-top","35px"),t(".sticky-logo-wrapper .logo-border").removeClass("logo-border-1")),i>r?t(".header-wrapper").css("top",-a-20):t(".header-wrapper").css("top",0)}),t(document).scrollTop()>0&&t(window).trigger("scroll")}),t(".tabs").each(function(){var e=t(this).find("li"),r=t(this).next(".tab-content-wrap").find(".tab-content");r.hide(),e.first().addClass("active").show(),r.first().show()}),t(".tabs").on("click","li",function(e){var r=t(this),a=r.parent(),i=a.next(".tab-content-wrap");a.children().removeClass("active"),r.addClass("active"),i.find(".tab-content").hide();var n=t(r.find("a").attr("href"));i.find(n).fadeIn(),e.preventDefault()}),function(){"use strict";t(".accordion").on("click",".title",function(e){e.preventDefault(),t(this).siblings(".accordion .active").next().slideUp("normal"),t(this).siblings(".accordion .title").removeClass("active"),!0===t(this).next().is(":hidden")&&(t(this).next().slideDown("normal"),t(this).addClass("active"))}),t(".accordion .content").hide(),t(".accordion .active").next().slideDown("normal")}(),t(window).scroll(function(){t(this).scrollTop()>100?t(".scroll-up").fadeIn():t(".scroll-up").fadeOut()}),t(".scroll-up").click(function(){return t("html, body").animate({scrollTop:0},600),!1}),!e()){t.stellar({horizontalOffset:0,horizontalScrolling:!1}),t(".animated")[0]&&jQuery(".animated").css("opacity","0");var r=-1;t(".triggerAnimation").waypoint(function(){t(this);var e=t(".row").index(t(this).closest(".row"));e!==r&&(r=e,t(".row").eq(e).find(".triggerAnimation").each(function(e,r){var a=t(this);setTimeout(function(){var t=a.attr("data-animate");a.css("opacity","1"),a.addClass("animated "+t)},250*e)}))},{offset:"70%",triggerOnce:!0})}var a=t(".hover-details").width()/2;t(".hover-details").css("margin-left",-a),jQuery("img.svg-white").each(function(){var t=jQuery(this),e=t.attr("id"),r=t.attr("class"),a=t.attr("src");jQuery.get(a,function(a){var i=jQuery(a).find("svg");void 0!==e&&(i=i.attr("id",e)),void 0!==r&&(i=i.attr("class",r+" replaced-svg")),i=i.removeAttr("xmlns:a"),t.replaceWith(i)},"xml")}),jQuery(".icon-container img").each(function(){var t=jQuery(this),e=t.attr("id"),r=t.attr("class"),a=t.attr("src");jQuery.get(a,function(a){var i=jQuery(a).find("svg");void 0!==e&&(i=i.attr("id",e)),void 0!==r&&(i=i.attr("class",r+" replaced-svg")),i=i.removeAttr("xmlns:a"),t.replaceWith(i)},"xml")})});
+document.addEventListener("DOMContentLoaded", () => {
+    const isTouchDevice = !!(window.Modernizr && Modernizr.touch);
+
+    // Dropdown hover
+    document.querySelectorAll(".nav .dropdown").forEach((dropdown) => {
+        const menu = dropdown.querySelector("ul");
+        if (!menu) return;
+        dropdown.addEventListener("mouseenter", () => {
+            menu.style.visibility = "visible";
+            menu.style.display = "block";
+        });
+        dropdown.addEventListener("mouseleave", () => {
+            menu.style.display = "none";
+        });
+    });
+
+    // Sticky header behavior
+    if (!isTouchDevice) {
+        const headerWrapper = document.querySelector(".header-wrapper");
+        const transparentHeader = document.querySelector(".header-wrapper.header-transparent");
+        const headerStyle02 = document.querySelector(".header-style02");
+        const topBar = document.getElementById("top-bar-wrapper");
+        const mainNav = document.querySelector(".header-style01 .main-nav");
+        const logoBorder = document.querySelector(".sticky-logo-wrapper .logo-border");
+
+        if (headerWrapper) {
+            const next = headerWrapper.nextElementSibling;
+            if (next && next.id !== "mobile-header") {
+                next.style.marginTop = `${headerWrapper.offsetHeight}px`;
+            }
+        }
+
+        const onScroll = () => {
+            const scrollTop = window.scrollY || document.documentElement.scrollTop;
+            const transparentHeight = transparentHeader ? transparentHeader.offsetHeight : 0;
+            const headerStyle02Height = headerStyle02 ? headerStyle02.offsetHeight : 0;
+            const topBarHeight = topBar ? topBar.offsetHeight : 0;
+
+            if (scrollTop > transparentHeight) {
+                transparentHeader && transparentHeader.classList.add("solid-color");
+                mainNav && (mainNav.style.marginTop = "35px");
+                logoBorder && logoBorder.classList.add("logo-border-1");
+            } else {
+                transparentHeader && transparentHeader.classList.remove("solid-color");
+                mainNav && (mainNav.style.marginTop = "35px");
+                logoBorder && logoBorder.classList.remove("logo-border-1");
+            }
+
+            if (headerWrapper) {
+                headerWrapper.style.top = scrollTop > headerStyle02Height ? `${-(topBarHeight + 20)}px` : "0";
+            }
+        };
+
+        window.addEventListener("scroll", onScroll, { passive: true });
+        if ((window.scrollY || document.documentElement.scrollTop) > 0) onScroll();
+    }
+
+    // Tabs
+    document.querySelectorAll(".tabs").forEach((tabsEl) => {
+        const tabItems = tabsEl.querySelectorAll("li");
+        const contentWrap = tabsEl.nextElementSibling;
+        if (!contentWrap || !contentWrap.classList.contains("tab-content-wrap")) return;
+        const panels = contentWrap.querySelectorAll(".tab-content");
+        panels.forEach((panel) => (panel.style.display = "none"));
+        if (tabItems[0]) tabItems[0].classList.add("active");
+        if (panels[0]) panels[0].style.display = "block";
+
+        tabsEl.addEventListener("click", (event) => {
+            const li = event.target.closest("li");
+            if (!li || !tabsEl.contains(li)) return;
+            event.preventDefault();
+
+            tabItems.forEach((item) => item.classList.remove("active"));
+            li.classList.add("active");
+            panels.forEach((panel) => (panel.style.display = "none"));
+
+            const anchor = li.querySelector("a[href^='#']");
+            if (!anchor) return;
+            const target = contentWrap.querySelector(anchor.getAttribute("href"));
+            if (target) target.style.display = "block";
+        });
+    });
+
+    // Accordion
+    document.querySelectorAll(".accordion").forEach((accordion) => {
+        accordion.querySelectorAll(".content").forEach((content) => (content.style.display = "none"));
+        const activeTitle = accordion.querySelector(".title.active");
+        if (activeTitle && activeTitle.nextElementSibling) {
+            activeTitle.nextElementSibling.style.display = "block";
+        }
+
+        accordion.addEventListener("click", (event) => {
+            const title = event.target.closest(".title");
+            if (!title || !accordion.contains(title)) return;
+            event.preventDefault();
+
+            accordion.querySelectorAll(".title").forEach((t) => t.classList.remove("active"));
+            accordion.querySelectorAll(".content").forEach((c) => (c.style.display = "none"));
+
+            const next = title.nextElementSibling;
+            if (next && next.classList.contains("content")) {
+                title.classList.add("active");
+                next.style.display = "block";
+            }
+        });
+    });
+
+    // Scroll-up button
+    const scrollUp = document.querySelector(".scroll-up");
+    if (scrollUp) {
+        const toggleScrollUp = () => {
+            scrollUp.style.display = (window.scrollY || document.documentElement.scrollTop) > 100 ? "block" : "none";
+        };
+        window.addEventListener("scroll", toggleScrollUp, { passive: true });
+        toggleScrollUp();
+        scrollUp.addEventListener("click", (event) => {
+            event.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    }
+
+    // Ensure animated elements are visible even without waypoint plugin
+    if (document.querySelector(".animated")) {
+        document.querySelectorAll(".animated").forEach((el) => {
+            if (!el.style.opacity || el.style.opacity === "0") {
+                el.style.opacity = "1";
+            }
+        });
+    }
+
+    // Hover details center offset
+    const hoverDetails = document.querySelector(".hover-details");
+    if (hoverDetails) {
+        const width = hoverDetails.getBoundingClientRect().width / 2;
+        hoverDetails.style.marginLeft = `-${width}px`;
+    }
+
+    // Replace SVG images with inline SVG
+    const replaceWithInlineSvg = async (img) => {
+        const src = img.getAttribute("src");
+        if (!src || !src.endsWith(".svg")) return;
+        try {
+            const response = await fetch(src, { cache: "force-cache" });
+            if (!response.ok) return;
+            const text = await response.text();
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(text, "image/svg+xml");
+            const svg = doc.querySelector("svg");
+            if (!svg) return;
+            if (img.id) svg.id = img.id;
+            if (img.className) svg.setAttribute("class", `${img.className} replaced-svg`);
+            svg.removeAttribute("xmlns:a");
+            img.replaceWith(svg);
+        } catch (_) {
+            // Ignore fetch/parser failures to avoid breaking page rendering.
+        }
+    };
+
+    document.querySelectorAll("img.svg-white, .icon-container img").forEach((img) => {
+        replaceWithInlineSvg(img);
+    });
+});

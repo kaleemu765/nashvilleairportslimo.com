@@ -57,7 +57,8 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('\ width="660" height="235" class="img-fluid" />
+                    <img src="{{ asset('img/about/about-us.webp') }}" width="660" height="283"
+                        alt="About Nashville Airports Limo" loading="lazy" class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
         </div><!-- .container end -->
@@ -90,7 +91,8 @@
             <div class="row">
 
                 <div class="col-md-6 ser-marg">
-                    <img src="{{ asset('\ width="660" height="257" class="img-fluid">
+                    <img src="{{ asset('img/about/who-we-are.webp') }}" width="660" height="257"
+                        alt="Who We Are at Nashville Airports Limo" loading="lazy" class="img-fluid">
                 </div>
                 <!-- About Us Section -->
                 <div class="col-md-6">
@@ -161,7 +163,8 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('\ width="660" height="279" class="img-fluid" />
+                    <img src="{{ asset('img/about/what-we-do.webp') }}" width="660" height="279"
+                        alt="What We Do at Nashville Airports Limo" loading="lazy" class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
         </div><!-- .container end -->
@@ -171,7 +174,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6">
-                    <img src="{{ asset('\ width="660" height="420" class="img-fluid">
+                    <img src="{{ asset('img/about/why-choose-us.webp') }}" width="660" height="420"
+                        alt="Why Choose Nashville Airports Limo" loading="lazy" class="img-fluid">
                 </div>
                 <div class="col-md-6 col-md-offset-2 custom-col-padding-both">
                     <div class="custom-heading" style="margin-top: 20px;">
@@ -276,7 +280,8 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('\ width="660" height="213" class="img-fluid" />
+                    <img src="{{ asset('img/about/our-mission.webp') }}" width="660" height="213"
+                        alt="Our Mission at Nashville Airports Limo" loading="lazy" class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
         </div><!-- .container end -->
@@ -287,7 +292,9 @@
             <div class="row">
 
                 <div class="col-md-6 ser-marg">
-                    <img src="{{ asset('\ width="660" height="261" class="img-fluid">
+                    <img src="{{ asset('img/about/join-the-many-travelers-who-rely-on-nashville-airports-limo.webp') }}"
+                        width="660" height="261" alt="Travelers who rely on Nashville Airports Limo" loading="lazy"
+                        class="img-fluid">
                 </div>
                 <!-- About Us Section -->
                 <div class="col-md-6">

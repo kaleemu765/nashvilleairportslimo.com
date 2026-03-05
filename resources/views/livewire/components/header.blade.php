@@ -79,14 +79,14 @@
 
     <!-- Mobile Header (Visible only on sm and md screens) -->
     <header id="mobile-header" class="d-lg-none mob-header"
-        style="background-color: #000; color: white; padding: 15px; border-bottom: 1px solid #333; position: fixed; top: 0; left: 0; right: 0; z-index: 1001; margin-top: 0px !important;">
+        style="background-color: #000; color: white; padding: 15px; border-bottom: 1px solid #333; position: fixed; top: 0; left: 0; right: 0; z-index: 1001;">
         <div class="container d-flex justify-content-between align-items-center">
             <!-- Logo -->
             <a wire:navigate href="{{ route('home') }}"><img src="{{ asset('img/web-logo.svg') }}" width="80"
                     height="51" fetchpriority="high" alt="Nashville Airports Limo | Mobile Logo"></a>
             <!-- Menu Button for Offcanvas -->
             <button class="" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
-                style="background: transparent;" aria-controls="offcanvasRight">
+                style="background: #000; border: 1px solid #000;" aria-controls="offcanvasRight">
                 <svg style="color: #fff" xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor"
                     class="bi bi-list" viewBox="0 0 16 16">
                     <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 0-1h11a.5.5 0 0 1 0 1h-11zm0-4a.5.5 0 0 1 0-1h11a.5.5 0 0 1
@@ -95,7 +95,7 @@
                 </svg>
             </button>
         </div>
-    </header>
+    </header><!--  -->
 
 
     <!-- Offcanvas Navigation for Mobile and Tablet (Visible only on sm and md screens) -->

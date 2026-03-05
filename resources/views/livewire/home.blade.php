@@ -89,8 +89,18 @@
 
                 <!-- Image Section -->
                 <div class="col-md-6 order-1 order-md-2 zoomIn" data-animate="zoomIn" style="opacity: 1">
-                    <img src="{{ asset('img/about/about-us.webp') }}"
-                        alt="Nashville Airports Limo | Nashville’s Premier Airport & Executive Transportation Service" width="660" height="283" loading="lazy" class="img-fluid" style="width: 100%; height: auto" />
+                    <picture>
+                        <source media="(max-width: 767px)"
+                            srcset="{{ asset('img/about/about-us-320.webp') }} 320w,
+                                    {{ asset('img/about/about-us-388.webp') }} 388w"
+                            sizes="100vw">
+                        <img src="{{ asset('img/about/about-us-660.webp') }}"
+                            srcset="{{ asset('img/about/about-us-660.webp') }} 660w"
+                            sizes="50vw"
+                            alt="Nashville Airports Limo | Nashville’s Premier Airport & Executive Transportation Service"
+                            loading="lazy" decoding="async" width="660" height="283" class="img-fluid"
+                            style="width: 100%; height: auto" />
+                    </picture>
                 </div>
                 <!-- .col-md-6 end -->
             </div>
@@ -190,9 +200,27 @@
                         <div class="service-media">
                             <img src="{{
                                     asset(
-                                        'img/services/airport-transportation.webp'
+                                        'img/services/airport-transportation-414.webp'
                                     )
-                                }}" wire:loading.remove alt="Airport Transfer" width="414" height="248" loading="lazy" />
+                                }}"
+                                srcset="{{
+                                    asset(
+                                        'img/services/airport-transportation-220.webp'
+                                    )
+                                }} 220w,
+                                {{
+                                    asset(
+                                        'img/services/airport-transportation-300.webp'
+                                    )
+                                }} 300w,
+                                {{
+                                    asset(
+                                        'img/services/airport-transportation-414.webp'
+                                    )
+                                }} 414w"
+                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw"
+                                width="414" height="248" decoding="async" wire:loading.remove alt="Airport Transfer"
+                                loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -239,9 +267,27 @@
                         <div class="service-media">
                             <img src="{{
                                     asset(
-                                        'img/services/corporate-transportation.webp'
+                                        'img/services/corporate-transportation-414.webp'
                                     )
-                                }}" wire:loading.remove alt="corporate transportation" width="414" height="248" loading="lazy" />
+                                }}"
+                                srcset="{{
+                                    asset(
+                                        'img/services/corporate-transportation-220.webp'
+                                    )
+                                }} 220w,
+                                {{
+                                    asset(
+                                        'img/services/corporate-transportation-300.webp'
+                                    )
+                                }} 300w,
+                                {{
+                                    asset(
+                                        'img/services/corporate-transportation-414.webp'
+                                    )
+                                }} 414w"
+                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw"
+                                width="414" height="248" decoding="async" wire:loading.remove
+                                alt="corporate transportation" loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -289,9 +335,27 @@
                         <div class="service-media">
                             <img src="{{
                                     asset(
-                                        'img/services/wedding-limo.webp'
+                                        'img/services/wedding-limo-414.webp'
                                     )
-                                }}" wire:loading.remove alt="wedding limo" width="414" height="248" loading="lazy" />
+                                }}"
+                                srcset="{{
+                                    asset(
+                                        'img/services/wedding-limo-220.webp'
+                                    )
+                                }} 220w,
+                                {{
+                                    asset(
+                                        'img/services/wedding-limo-300.webp'
+                                    )
+                                }} 300w,
+                                {{
+                                    asset(
+                                        'img/services/wedding-limo-414.webp'
+                                    )
+                                }} 414w"
+                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw"
+                                width="414" height="248" decoding="async" wire:loading.remove alt="wedding limo"
+                                loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">

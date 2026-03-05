@@ -33,7 +33,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
 
     @stack('preloads')
 
@@ -64,19 +63,19 @@
             integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
     </noscript>
 
-    <link rel="stylesheet" href="{{ asset('css/style.css') }}" />
+    <link rel="stylesheet" href="{{ asset('css/style.min.css') }}" />
 
-    {{-- Deferred: icons and theme colours are not needed for above-the-fold render --}}
+    {{-- Deferred: icons and theme colours not needed for above-the-fold render --}}
     <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
         as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin />
     <noscript>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
     </noscript>
 
-    <link rel="preload" href="{{ asset('css/color-default.css') }}"
+    <link rel="preload" href="{{ asset('css/color-default.min.css') }}"
         as="style" onload="this.onload=null;this.rel='stylesheet'" />
     <noscript>
-        <link rel="stylesheet" href="{{ asset('css/color-default.css') }}" />
+        <link rel="stylesheet" href="{{ asset('css/color-default.min.css') }}" />
     </noscript>
 
     <style>
@@ -85,17 +84,36 @@
     </style>
 
     @if (app()->isProduction())
-    <script type="text/javascript">
-        window.$crisp = [];
-        window.CRISP_WEBSITE_ID = "814f8504-23dc-44c4-b98c-87c1ac90f482";
-        (function () {
-            d = document;
-            s = d.createElement("script");
-            s.src = "https://client.crisp.chat/l.js";
-            s.async = 1;
-            d.getElementsByTagName("head")[0].appendChild(s);
-        })();
-    </script>
+        <script type="text/javascript">
+            window.$crisp = [];
+            window.CRISP_WEBSITE_ID = "814f8504-23dc-44c4-b98c-87c1ac90f482";
+
+            (function () {
+                let crispLoaded = false;
+
+                function loadCrisp() {
+                    if (crispLoaded) return;
+                    crispLoaded = true;
+
+                    const s = document.createElement("script");
+                    s.src = "https://client.crisp.chat/l.js";
+                    s.async = true;
+                    document.head.appendChild(s);
+                }
+
+                const triggerEvents = ["pointerdown", "keydown", "touchstart", "scroll"];
+                const loadOnce = () => {
+                    loadCrisp();
+                    triggerEvents.forEach((evt) => window.removeEventListener(evt, loadOnce, listenerOptions));
+                };
+                const listenerOptions = { passive: true, once: true };
+
+                triggerEvents.forEach((evt) => window.addEventListener(evt, loadOnce, listenerOptions));
+
+                // Fallback: load after initial page settle.
+                window.setTimeout(loadCrisp, 8000);
+            })();
+        </script>
     @endif
 
 </head>
@@ -124,19 +142,15 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"
         crossorigin="anonymous" defer></script>
     <script src="{{ asset('js/nprogress.js') }}" defer></script>
-    <script src="{{ asset('js/custom.js') }}" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
-        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-    <script src="{{ asset('js/jquery.srcipts.min.js') }}" defer></script>
-    <script src="{{ asset('js/include.js') }}" defer></script>
+    <script src="{{ asset('js/custom.min.js') }}" defer></script>
+    <script src="{{ asset('js/include.min.js') }}" defer></script>
 
     <script>
         document.getElementById("currentYear").textContent =
             new Date().getFullYear();
     </script>
 
-    <script>
+    <script defer>
         document.addEventListener("livewire:navigated", () => {
             let canonical = document.querySelector('link[rel="canonical"]');
 
@@ -159,79 +173,84 @@
         });
     </script>
 
-    <script>
-        const vehicleImages = {
-            1: {
-                ext: '/img/our-fleet/hyundai-genesis.webp',
-                int: '/img/our-fleet/hyundai-genesis-int.webp'
-            },
-            2: {
-                ext: '/img/our-fleet/lincoln-mkt.webp',
-                int: '/img/our-fleet/lincoln-mkt-int.webp'
-            },
-            3: {
-                ext: '/img/our-fleet/cadillac-xts.webp',
-                int: '/img/our-fleet/cadillac-xts-int.webp'
-            },
-            4: {
-                ext: '/img/our-fleet/mercedes-s550.webp',
-                int: '/img/our-fleet/mercedes-s550-int.webp'
-            },
-            5: {
-                ext: '/img/our-fleet/chevrolet-suburban.webp',
-                int: '/img/our-fleet/chevrolet-suburban-int.webp'
-            },
-            6: {
-                ext: '/img/our-fleet/cadillac-escalade.webp',
-                int: '/img/our-fleet/cadillac-escalade-int.webp'
-            },
-            7: {
-                ext: '/img/our-fleet/lincoln-town-stretch.webp',
-                int: '/img/our-fleet/lincoln-town-stretch-int.webp'
-            },
-            8: {
-                ext: '/img/our-fleet/lincoln-mkt-stretch.webp',
-                int: '/img/our-fleet/lincoln-mkt-stretch-int.webp'
-            },
-            9: {
-                ext: '/img/our-fleet/mercedes-sprinter.webp',
-                int: '/img/our-fleet/mercedes-sprinter-int.webp'
-            },
-            10: {
-                ext: '/img/our-fleet/escalade-limo.webp',
-                int: '/img/our-fleet/escalade-limo-int.webp'
-            },
-            11: {
-                ext: '/img/our-fleet/black-hummer-limo.webp',
-                int: '/img/our-fleet/black-hummer-limo-int.webp'
-            },
-            12: {
-                ext: '/img/our-fleet/mercedes-sprinter-limo.webp',
-                int: '/img/our-fleet/mercedes-sprinter-limo-int.webp'
-            },
-            13: {
-                ext: '/img/our-fleet/mini-bus-25-passengers.webp',
-                int: '/img/our-fleet/mini-bus-25-passengers-int.webp'
-            },
-            14: {
-                ext: '/img/our-fleet/44-passengers-bus.webp',
-                int: '/img/our-fleet/44-passengers-bus-int.webp'
-            },
-            15: {
-                ext: '/img/our-fleet/55-passengers-bus.webp',
-                int: '/img/our-fleet/55-passengers-bus-int.webp'
+    @if (request()->routeIs('home') || request()->routeIs('our-fleet'))
+        <script defer>
+            const vehicleImages = {
+                1: {
+                    ext: '/img/our-fleet/hyundai-genesis.webp',
+                    int: '/img/our-fleet/hyundai-genesis-int.webp'
+                },
+                2: {
+                    ext: '/img/our-fleet/lincoln-mkt.webp',
+                    int: '/img/our-fleet/lincoln-mkt-int.webp'
+                },
+                3: {
+                    ext: '/img/our-fleet/cadillac-xts.webp',
+                    int: '/img/our-fleet/cadillac-xts-int.webp'
+                },
+                4: {
+                    ext: '/img/our-fleet/mercedes-s550.webp',
+                    int: '/img/our-fleet/mercedes-s550-int.webp'
+                },
+                5: {
+                    ext: '/img/our-fleet/chevrolet-suburban.webp',
+                    int: '/img/our-fleet/chevrolet-suburban-int.webp'
+                },
+                6: {
+                    ext: '/img/our-fleet/cadillac-escalade.webp',
+                    int: '/img/our-fleet/cadillac-escalade-int.webp'
+                },
+                7: {
+                    ext: '/img/our-fleet/lincoln-town-stretch.webp',
+                    int: '/img/our-fleet/lincoln-town-stretch-int.webp'
+                },
+                8: {
+                    ext: '/img/our-fleet/lincoln-mkt-stretch.webp',
+                    int: '/img/our-fleet/lincoln-mkt-stretch-int.webp'
+                },
+                9: {
+                    ext: '/img/our-fleet/mercedes-sprinter.webp',
+                    int: '/img/our-fleet/mercedes-sprinter-int.webp'
+                },
+                10: {
+                    ext: '/img/our-fleet/escalade-limo.webp',
+                    int: '/img/our-fleet/escalade-limo-int.webp'
+                },
+                11: {
+                    ext: '/img/our-fleet/black-hummer-limo.webp',
+                    int: '/img/our-fleet/black-hummer-limo-int.webp'
+                },
+                12: {
+                    ext: '/img/our-fleet/mercedes-sprinter-limo.webp',
+                    int: '/img/our-fleet/mercedes-sprinter-limo-int.webp'
+                },
+                13: {
+                    ext: '/img/our-fleet/mini-bus-25-passengers.webp',
+                    int: '/img/our-fleet/mini-bus-25-passengers-int.webp'
+                },
+                14: {
+                    ext: '/img/our-fleet/44-passengers-bus.webp',
+                    int: '/img/our-fleet/44-passengers-bus-int.webp'
+                },
+                15: {
+                    ext: '/img/our-fleet/55-passengers-bus.webp',
+                    int: '/img/our-fleet/55-passengers-bus-int.webp'
+                }
+            };
+
+            function switchImage(cardNum, type) {
+                const img = document.getElementById(`img${cardNum}`);
+                if (!img || !vehicleImages[cardNum]) return;
+                const buttons = img.closest('.card-image-section').querySelectorAll('.toggle-btn');
+
+                img.src = vehicleImages[cardNum][type];
+                buttons.forEach(btn => btn.classList.remove('active'));
+                if (window.event && window.event.target) {
+                    window.event.target.classList.add('active');
+                }
             }
-        };
-
-        function switchImage(cardNum, type) {
-            const img = document.getElementById(`img${cardNum}`);
-            const buttons = img.closest('.card-image-section').querySelectorAll('.toggle-btn');
-
-            img.src = vehicleImages[cardNum][type];
-            buttons.forEach(btn => btn.classList.remove('active'));
-            event.target.classList.add('active');
-        }
-    </script>
+        </script>
+    @endif
 
 </body>
 
