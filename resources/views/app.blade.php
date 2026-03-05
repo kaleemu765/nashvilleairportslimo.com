@@ -35,12 +35,15 @@
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
     <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
 
-    {{-- Preload the logo used in the preloader so it renders immediately on first paint --}}
+    {{-- Preload hero images with higher priority on mobile --}}
     <link rel="preload" href="{{ asset('img/web-logo.svg') }}" as="image" type="image/svg+xml" fetchpriority="high" />
 
     @stack('preloads')
 
     {!! \Artesaos\SEOTools\Facades\SEOTools::generate() !!}
+    {{-- Mobile-optimized critical CSS: hide desktop nav, optimize mobile header --}}
+    <style>@media(max-width:991px){.navbar-collapse{display:none!important}.sticky-logo-wrapper{margin-top:0!important}.mob-header{height:auto!important}}@media(max-width:520px){.carousel-item{height:100vh!important}.carousel-caption{padding:15px!important}.slider-text-1{font-size:18px!important;line-height:24px!important;margin-bottom:15px!important}.slider-text-p{font-size:14px!important;line-height:20px!important}.btn-hover{width:180px!important;height:45px!important;font-size:16px!important}}</style>
+    
     {{-- Inline minimal Bootstrap grid CSS for hero section --}}
     <style>.container{width:100%;padding-right:15px;padding-left:15px;margin-right:auto;margin-left:auto}@media(min-width:576px){.container{max-width:540px}}@media(min-width:768px){.container{max-width:720px}}@media(min-width:992px){.container{max-width:960px}}@media(min-width:1200px){.container{max-width:1140px}}.row{display:flex;flex-wrap:wrap;margin-right:-15px;margin-left:-15px}.col-md-6{position:relative;width:100%;padding-right:15px;padding-left:15px}@media(min-width:768px){.col-md-6{flex:0 0 50%;max-width:50%}}.order-1{order:1}.order-2{order:2}@media(min-width:768px){.order-md-1{order:1}.order-md-2{order:2}}.mt-50{margin-top:50px}.mb-50{margin-bottom:50px}</style>
     
@@ -132,8 +135,12 @@
     <livewire:components.footer />
 
     {{-- Defer Livewire to avoid blocking FCP/LCP --}}
-    <script data-navigate-once>
+    <script>
+        // Mobile optimization: defer Livewire until after LCP
         window.deferLivewire = true;
+        if ('connection' in navigator && navigator.connection.effectiveType === '4g') {
+            window.deferLivewire = false; // Fast connection, load normally
+        }
     </script>
     @livewireScripts
 
@@ -151,9 +158,37 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"
         crossorigin="anonymous" defer></script>
-    <script src="{{ asset('js/nprogress.js') }}" defer></script>
-    <script src="{{ asset('js/custom.min.js') }}" defer></script>
-    <script src="{{ asset('js/include.min.js') }}" defer></script>
+    <script>
+        // Load scripts after LCP for mobile
+        (function() {
+            const isMobile = window.innerWidth <= 768;
+            const loadScripts = function() {
+                const scripts = [
+                    { src: '{{ asset('js/nprogress.js') }}', defer: true },
+                    { src: '{{ asset('js/custom.min.js') }}', defer: true },
+                    { src: '{{ asset('js/include.min.js') }}', defer: true }
+                ];
+                scripts.forEach(function(config) {
+                    const script = document.createElement('script');
+                    script.src = config.src;
+                    script.defer = config.defer;
+                    document.body.appendChild(script);
+                });
+            };
+            
+            if (isMobile) {
+                // On mobile: wait for LCP or 2s max
+                if ('requestIdleCallback' in window) {
+                    requestIdleCallback(loadScripts, { timeout: 2000 });
+                } else {
+                    setTimeout(loadScripts, 1500);
+                }
+            } else {
+                // Desktop: load immediately
+                loadScripts();
+            }
+        })();
+    </script>
 
     <script>
         document.getElementById("currentYear").textContent =

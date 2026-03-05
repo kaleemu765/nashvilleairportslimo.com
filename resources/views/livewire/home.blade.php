@@ -1,6 +1,6 @@
 @push('preloads')
+    <link rel="preload" href="{{ asset('img/slider/mobile-banner.webp') }}" as="image" type="image/webp" media="(max-width: 520px)" fetchpriority="high" imagesrcset="{{ asset('img/slider/mobile-banner.webp') }} 520w" imagesizes="100vw" />
     <link rel="preload" href="{{ asset('img/slider/banner.webp') }}" as="image" type="image/webp" media="(min-width: 521px)" fetchpriority="high" />
-    <link rel="preload" href="{{ asset('img/slider/mobile-banner.webp') }}" as="image" type="image/webp" media="(max-width: 520px)" fetchpriority="high" />
 @endpush
 
 @php
@@ -17,7 +17,7 @@
                 <!-- Overlay -->
                 <div class="overlay"></div>
                 <picture>
-                    <source media="(max-width: 520px)" srcset="{{ $heroMobileImage }}">
+                    <source media="(max-width: 520px)" srcset="{{ $heroMobileImage }}" width="520" height="924">
                     <img src="{{ $heroDesktopImage }}" fetchpriority="high" class="d-block object-fit-cover w-100"
                         alt="Airport Transfers Made Easy With Nashville Airports Limo"
                         width="1655" height="899" style="height: 100vh" />
