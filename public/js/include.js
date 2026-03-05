@@ -23,12 +23,15 @@ document.addEventListener("DOMContentLoaded", () => {
         const mainNav = document.querySelector(".header-style01 .main-nav");
         const logoBorder = document.querySelector(".sticky-logo-wrapper .logo-border");
 
-        if (headerWrapper) {
-            const next = headerWrapper.nextElementSibling;
-            if (next && next.id !== "mobile-header") {
-                next.style.marginTop = `${headerWrapper.offsetHeight}px`;
+        // marginTop deferred to window.load so Bootstrap CSS is applied before reading offsetHeight
+        window.addEventListener("load", () => {
+            if (headerWrapper) {
+                const next = headerWrapper.nextElementSibling;
+                if (next && next.id !== "mobile-header") {
+                    next.style.marginTop = `${headerWrapper.offsetHeight}px`;
+                }
             }
-        }
+        }, { once: true });
 
         const onScroll = () => {
             const scrollTop = window.scrollY || document.documentElement.scrollTop;
@@ -128,35 +131,47 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // Hover details center offset
-    const hoverDetails = document.querySelector(".hover-details");
-    if (hoverDetails) {
-        const width = hoverDetails.getBoundingClientRect().width / 2;
-        hoverDetails.style.marginLeft = `-${width}px`;
-    }
-
-    // Replace SVG images with inline SVG
-    const replaceWithInlineSvg = async (img) => {
-        const src = img.getAttribute("src");
-        if (!src || !src.endsWith(".svg")) return;
-        try {
-            const response = await fetch(src, { cache: "force-cache" });
-            if (!response.ok) return;
-            const text = await response.text();
-            const parser = new DOMParser();
-            const doc = parser.parseFromString(text, "image/svg+xml");
-            const svg = doc.querySelector("svg");
-            if (!svg) return;
-            if (img.id) svg.id = img.id;
-            if (img.className) svg.setAttribute("class", `${img.className} replaced-svg`);
-            svg.removeAttribute("xmlns:a");
-            img.replaceWith(svg);
-        } catch (_) {
-            // Ignore fetch/parser failures to avoid breaking page rendering.
+    // Geometry reads + SVG replacement deferred to window.load to avoid forced reflow
+    // during DOMContentLoaded while async CSS (Bootstrap) may still be applying.
+    window.addEventListener("load", () => {
+        // Hover details center offset
+        const hoverDetails = document.querySelector(".hover-details");
+        if (hoverDetails) {
+            const width = hoverDetails.getBoundingClientRect().width / 2;
+            hoverDetails.style.marginLeft = `-${width}px`;
         }
-    };
 
-    document.querySelectorAll("img.svg-white, .icon-container img").forEach((img) => {
-        replaceWithInlineSvg(img);
-    });
+        // Replace SVG images with inline SVG — run idle so it doesn't block load metrics
+        const replaceWithInlineSvg = async (img) => {
+            const src = img.getAttribute("src");
+            if (!src || !src.endsWith(".svg")) return;
+            try {
+                const response = await fetch(src, { cache: "force-cache" });
+                if (!response.ok) return;
+                const text = await response.text();
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(text, "image/svg+xml");
+                const svg = doc.querySelector("svg");
+                if (!svg) return;
+                if (img.id) svg.id = img.id;
+                if (img.className) svg.setAttribute("class", `${img.className} replaced-svg`);
+                svg.removeAttribute("xmlns:a");
+                img.replaceWith(svg);
+            } catch (_) {
+                // Ignore fetch/parser failures to avoid breaking page rendering.
+            }
+        };
+
+        const runSvgReplacement = () => {
+            document.querySelectorAll("img.svg-white, .icon-container img").forEach((img) => {
+                replaceWithInlineSvg(img);
+            });
+        };
+
+        if ("requestIdleCallback" in window) {
+            requestIdleCallback(runSvgReplacement, { timeout: 2000 });
+        } else {
+            setTimeout(runSvgReplacement, 200);
+        }
+    }, { once: true });
 });
