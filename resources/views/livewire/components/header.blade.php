@@ -206,9 +206,6 @@
         </div>
     </div>
 
-    <script>window.addEventListener('load', function () {
-            document.body.classList.add('loaded');
-        });
-    </script>
+    <script>(function(){var done=false;function reveal(){if(done)return;done=true;document.body.classList.add('loaded');}function attachHero(){var img=document.querySelector('.carousel-item.active img');if(img){if(img.complete&&img.naturalWidth>0){reveal();return;}img.addEventListener('load',reveal,{once:true});img.addEventListener('error',reveal,{once:true});}}if(document.readyState!=='loading'){attachHero();}else{document.addEventListener('DOMContentLoaded',attachHero);}window.addEventListener('load',reveal,{once:true});})();</script>
 
 </div>
