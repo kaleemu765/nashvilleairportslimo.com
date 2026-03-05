@@ -1,7 +1,5 @@
 User-agent: *
 Allow: /
-Allow: /wp-admin/admin-ajax.php
-Allow: /wp-content/uploads/
 
 # Block Admin and System Areas
 Disallow: /wp-admin/
@@ -23,8 +21,8 @@ Disallow: /*?*replytocom
 # =========================
 # Sitemap Locations
 # =========================
-Sitemap: https://atlairportslimo.com/sitemap-main.xml
-Sitemap: https://atlairportslimo.com/sitemap-our-services.xml
-Sitemap: https://atlairportslimo.com/sitemap-fleet.xml
-Sitemap: https://atlairportslimo.com/sitemap-cities.xml
-Sitemap: https://atlairportslimo.com/sitemap-blogs.xml
+Sitemap: https://bmride.com/sitemap-main.xml
+Sitemap: https://bmride.com/sitemap-our-services.xml
+Sitemap: https://bmride.com/sitemap-fleet.xml
+Sitemap: https://bmride.com/sitemap-cities.xml
+Sitemap: https://bmride.com/sitemap-blogs.xml
