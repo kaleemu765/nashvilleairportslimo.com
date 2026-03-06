@@ -19,7 +19,7 @@
             <table align="center" border="0" cellpadding="0" cellspacing="0" width="600"    style="border-collapse: collapse; border: 1px solid #cccccc;">
                 <tr>
                     <td align="center" bgcolor="#000" style="padding: 40px 0 30px 0;">
-                        <img src="{{ asset('img/web-logo.svg') }}" height="100px" width="150px" alt="logo-footer-atlairportslimo">
+                        <img src="{{ asset('img/logo.png') }}" height="100px" width="150px" alt="logo-footer-atlairportslimo">
                     </td>
 
                 </tr>
