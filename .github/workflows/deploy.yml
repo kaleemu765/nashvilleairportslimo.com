@@ -2,7 +2,7 @@ name: Build and Deploy
 
 on:
   push:
-    branches: [dockerization]
+    branches: [master]
   workflow_dispatch:
 
 env:
@@ -65,18 +65,18 @@ jobs:
 
       - name: Stop and remove existing container
         run: |
-          docker stop bmride 2>/dev/null || true
-          docker rm bmride 2>/dev/null || true
+          docker stop nashvilleairportslimo.com 2>/dev/null || true
+          docker rm nashvilleairportslimo.com 2>/dev/null || true
 
       - name: Start new container
         run: |
           docker run -d \
-            --name bmride \
+            --name nashvilleairportslimo.com \
             --restart unless-stopped \
             -p 8000:80 \
             --add-host=host.docker.internal:host-gateway \
-            -v /srv/bmride/storage:/var/www/html/storage \
-            -v /srv/bmride/.env:/var/www/html/.env:ro \
+            -v /srv/nashvilleairportslimo.com/storage:/var/www/html/storage \
+            -v /srv/nashvilleairportslimo.com/.env:/var/www/html/.env:ro \
             "${{ needs.build.outputs.image }}:latest"
 
       - name: Prune old images
