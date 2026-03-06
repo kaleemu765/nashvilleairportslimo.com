@@ -1,25 +1,160 @@
+# --------------------------
+# HARDENING / GLOBAL
+# --------------------------
+# Note: In Docker this project uses nginx; this file applies when deployed on Apache.
+Options -Indexes +SymLinksIfOwnerMatch
+FileETag None
+ServerSignature Off
+
+# ========================================
+# BLOCK WEBSITE COPIERS / SCRAPER BOTS
+# ========================================
+<IfModule mod_setenvif.c>
+  SetEnvIfNoCase User-Agent "HTTrack" block_bot
+  SetEnvIfNoCase User-Agent "wget" block_bot
+  SetEnvIfNoCase User-Agent "WebCopier" block_bot
+  SetEnvIfNoCase User-Agent "WebZIP" block_bot
+  SetEnvIfNoCase User-Agent "SiteSnagger" block_bot
+  SetEnvIfNoCase User-Agent "Teleport" block_bot
+  SetEnvIfNoCase User-Agent "WebReaper" block_bot
+  SetEnvIfNoCase User-Agent "Offline Explorer" block_bot
+  SetEnvIfNoCase User-Agent "WebSauger" block_bot
+  SetEnvIfNoCase User-Agent "Website Quester" block_bot
+  SetEnvIfNoCase User-Agent "libwww" block_bot
+  SetEnvIfNoCase User-Agent "curl" block_bot
+</IfModule>
+
+<RequireAll>
+  Require all granted
+  Require not env block_bot
+</RequireAll>
+# ========================================
+
+# --------------------------
+# REDIRECTS / ROUTING
+# --------------------------
 <IfModule mod_rewrite.c>
-    <IfModule mod_negotiation.c>
-        Options -MultiViews -Indexes
-    </IfModule>
+  RewriteEngine On
+  RewriteBase /
 
-    RewriteEngine On
+  # 0) Strip /index.php from URLs (SEO: avoid duplicate content)
+  RewriteCond %{THE_REQUEST} \s/+index\.php[?\s] [NC]
+  RewriteRule ^index\.php(.*)$ $1 [R=301,L]
 
-    # Handle Authorization Header
-    RewriteCond %{HTTP:Authorization} .
-    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+  # 1) Canonical host: one URL only for SEO (no subdomains in GSC)
+  #    Redirect any host that is not exactly nashvilleairportslimo.com (www, api, staging, etc.)
+  #    or any non-HTTPS request, to https://nashvilleairportslimo.com
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} !^nashvilleairportslimo\.com$ [NC]
+  RewriteRule ^ https://nashvilleairportslimo.com%{REQUEST_URI} [R=301,L]
 
-    # Handle X-XSRF-Token Header
-    RewriteCond %{HTTP:x-xsrf-token} .
-    RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
+  # 2) Pass Authorization header to PHP (Laravel)
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
 
-    # Redirect Trailing Slashes If Not A Folder...
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_URI} (.+)/$
-    RewriteRule ^ %1 [L,R=301]
+  # 3) Pass X-XSRF-Token header (Laravel)
+  RewriteCond %{HTTP:x-xsrf-token} .
+  RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
 
-    # Send Requests To Front Controller...
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_FILENAME} !-f
-    RewriteRule ^ index.php [L]
+  # 4) Trailing slash redirect (SEO: single URL form)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} (.+)/$
+  RewriteRule ^ %1 [R=301,L]
+
+  # 5) Laravel front controller (only when not a real file/dir)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^ index.php [L]
+</IfModule>
+
+# --------------------------
+# BLOCK HOTLINKING (prevent other sites from using our images/assets)
+# --------------------------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Allow empty referrer (direct access, bookmarks)
+  RewriteCond %{HTTP_REFERER} !^$
+
+  # Allow our own domain
+  RewriteCond %{HTTP_REFERER} !^https?://(www\.)?nashvilleairportslimo\.com [NC]
+
+  # Block image/asset requests from other domains
+  RewriteRule \.(jpg|jpeg|png|gif|webp|svg|css|js|woff|woff2|ttf|otf|eot)$ - [F,L]
+</IfModule>
+
+# --------------------------
+# CACHING & SECURITY HEADERS
+# --------------------------
+<IfModule mod_headers.c>
+  # Long cache for versioned assets (Vite hashed filenames) – immutable
+  <FilesMatch "\.(?:css|js|mjs|map|woff2?|ttf|otf|eot|svg)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # Short cache for JSON
+  <FilesMatch "\.(?:json)$">
+    Header set Cache-Control "public, max-age=3600, stale-while-revalidate=300"
+  </FilesMatch>
+
+  # Security headers
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+  # HSTS: enforce HTTPS for 1 year (only sent over HTTPS; safe to set here)
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" env=HTTPS
+  # Cache correctness when compression is used (CDN/proxy)
+  Header append Vary Accept-Encoding
+
+  # Brand / legal (optional)
+  Header set X-Copyright "Nashville Airport Limo - All Rights Reserved"
+  Header set X-Designer "Original Design - Unauthorized Reproduction Prohibited"
+</IfModule>
+
+# --------------------------
+# BLOCK SENSITIVE FILES
+# --------------------------
+<FilesMatch "^(\.env|\.env\.*|\.git|composer\.(json|lock)|artisan|server\.php|phpunit\.xml|readme\.md|\.htaccess)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 ^/(?!vendor/livewire/)(vendor|storage|bootstrap|config|database|resources|routes)/
+
+# --------------------------
+# EXPIRES (browser caching by type)
+# --------------------------
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType application/x-javascript "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType application/font-woff2 "access plus 1 year"
+  ExpiresByType application/font-woff "access plus 1 year"
+  ExpiresByType application/vnd.ms-fontobject "access plus 1 year"
+  ExpiresByType font/ttf "access plus 1 year"
+  ExpiresByType font/otf "access plus 1 year"
+  ExpiresByType application/json "access plus 1 hour"
+  ExpiresDefault "access plus 2 days"
+</IfModule>
+
+# --------------------------
+# COMPRESSION (Brotli + Gzip)
+# --------------------------
+<IfModule mod_brotli.c>
+  BrotliCompressionQuality 5
+  AddOutputFilterByType BROTLI_COMPRESS text/plain text/html text/xml text/css
+  AddOutputFilterByType BROTLI_COMPRESS application/xml application/xhtml+xml application/rss+xml application/javascript application/x-javascript application/json
+  AddOutputFilterByType BROTLI_COMPRESS image/svg+xml
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/plain text/html text/xml text/css
+  AddOutputFilterByType DEFLATE application/xml application/xhtml+xml application/rss+xml application/javascript application/x-javascript application/json
+  AddOutputFilterByType DEFLATE image/svg+xml
 </IfModule>
