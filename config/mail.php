@@ -115,4 +115,16 @@ return [
         'name' => env('MAIL_FROM_NAME', 'Example'),
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Global "To" Address
+    |--------------------------------------------------------------------------
+    |
+    | The email address that all outgoing emails will be sent to.
+    | This is typically the business inbox that receives form submissions.
+    |
+    */
+
+    'to' => env('MAIL_TO'),
+
 ];

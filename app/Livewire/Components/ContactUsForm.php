@@ -84,7 +84,7 @@ class ContactUsForm extends Component
                 'sms_consent' => $this->sms_consent,
             ];
 
-            Mail::to(config('mail.from.address'))->send(new ContactUsMail($data));
+            Mail::to(config('mail.to'))->send(new ContactUsMail($data));
 
             $this->reset();
 
