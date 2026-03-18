@@ -384,6 +384,34 @@
                         </a>
                     </div>
                 </div>
+                <!-- Party Bus -->
+                <div class="fleet-card">
+                    <div class="card-image-section">
+                        <img src="{{ asset('img/our-fleet/party-bus.webp') }}"
+                            alt="Range Rover Velar Exterior" width="403" height="260" class="card-image" id="img16">
+                        <div class="card-label">Luxury Bus</div>
+                        <div class="toggle-buttons">
+                            <button class="toggle-btn active" onclick="switchImage(16, 'ext')">Ext</button>
+                            <button class="toggle-btn" onclick="switchImage(16, 'int')">Int</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <div>
+                            <div class="card-header">
+                                <div class="card-title">Party Bus</div>
+                            </div>
+                            <p class="card-description">
+                                Passengers: 40 | Luxury
+                            </p>
+                        </div>
+                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
+                            <span style="color: #8b6914"> Call Now </span>
+                        </a>
+                        <a href="{{ route('book-online') }}" class="btn btn-bin btn-yellow mt-2">
+                            <span> Book Now </span>
+                        </a>
+                    </div>
+                </div>
 
                 <div class="fleet-card">
                     <div class="card-image-section">

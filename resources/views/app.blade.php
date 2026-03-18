@@ -1123,6 +1123,10 @@
             15: {
                 ext: '/img/our-fleet/55-passengers-bus.webp',
                 int: '/img/our-fleet/55-passengers-bus-int.webp'
+            },
+            16: {
+                ext: '/img/our-fleet/party-bus.webp',
+                int: '/img/our-fleet/party-bus-int.webp'
             }
         };
 
