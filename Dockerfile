@@ -79,6 +79,14 @@ COPY docker/php/php.ini /usr/local/etc/php/conf.d/app.ini
 COPY docker/php/www.conf /usr/local/etc/php-fpm.d/www.conf
 COPY docker/entrypoint.sh /entrypoint.sh
 
+# Tune php-fpm pool settings for low-memory multi-site hosts
+RUN sed -i 's|^pm = .*|pm = dynamic|' /usr/local/etc/php-fpm.d/www.conf \
+    && sed -i 's|^pm\.start_servers = .*|pm.start_servers = 1|' /usr/local/etc/php-fpm.d/www.conf \
+    && sed -i 's|^pm\.min_spare_servers = .*|pm.min_spare_servers = 1|' /usr/local/etc/php-fpm.d/www.conf \
+    && sed -i 's|^pm\.max_spare_servers = .*|pm.max_spare_servers = 2|' /usr/local/etc/php-fpm.d/www.conf \
+    && sed -i 's|^pm\.max_children = .*|pm.max_children = 5|' /usr/local/etc/php-fpm.d/www.conf \
+    && sed -i 's|^pm\.max_requests = .*|pm.max_requests = 500|' /usr/local/etc/php-fpm.d/www.conf
+
 # Create required storage directories and set permissions
 RUN mkdir -p \
         storage/logs \
