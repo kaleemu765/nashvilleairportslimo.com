@@ -4,7 +4,6 @@
             <div class="row">
                 <div class="col-md-12">
                     <h1>Contact Us</h1>
-
                     <div class="breadcrumb-container">
                         <ul class="breadcrumb clearfix">
                             <li class="breadcrum-list">
@@ -33,24 +32,24 @@
                         <h3>Get In Touch</h3>
                         <div class="row">
                             @if (session()->has('message'))
-                            <div class="alert alert-success alert-dismissible fade show" role="alert">
-                                <strong>{{ session()->get('message') }}:</strong>
-                                Thank you for submitting your request! We have
-                                received it successfully and will respond to you
-                                promptly.
-                                <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-                                    <span aria-hidden="true">&times;</span>
-                                </button>
-                            </div>
+                                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                                    <strong>{{ session()->get('message') }}:</strong>
+                                    Thank you for submitting your request! We have
+                                    received it successfully and will respond to you
+                                    promptly.
+                                    <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                                        <span aria-hidden="true">&times;</span>
+                                    </button>
+                                </div>
                             @endif @if (session()->has('error'))
-                            <div class="alert alert-danger alert-dismissible fade show" role="alert">
-                                <strong>{{ session()->get('message') }}</strong>
-                                Oops! Something went wrong and your request was
-                                not submitted. Please try again.
-                                <button type="button" class="close" data-dismiss="alert" aria-label="Close">
-                                    <span aria-hidden="true">&times;</span>
-                                </button>
-                            </div>
+                                <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                                    <strong>{{ session()->get('message') }}</strong>
+                                    Oops! Something went wrong and your request was
+                                    not submitted. Please try again.
+                                    <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+                                        <span aria-hidden="true">&times;</span>
+                                    </button>
+                                </div>
                             @endif
                         </div>
                     </div>
@@ -91,7 +90,7 @@
                         </svg>
                         <span class="text-big">
                             <a href="tel:{{ config('site.contact_number_tel') }}">{{
-                                config('site.contact_number')
+    config('site.contact_number')
                                 }}</a>
                         </span>
                     </div>
@@ -103,7 +102,7 @@
                         </svg>
                         <span class="text-big">
                             <a href="mailto:{{ config('site.email_address') }}">{{
-                                config('site.email_address')
+    config('site.email_address')
                                 }}</a>
                         </span>
                     </div>
@@ -121,5 +120,4 @@
             </div>
         </div>
     </div>
-
 </div>

@@ -28,14 +28,17 @@
                 <!-- About Us Section -->
                 <div class="col-md-6">
                     <div class="custom-heading" style="margin-top: 20px;">
-                        <h2>about us</h2>
+                        <h2>About Florida Airport Limo</h2>
+                        <h3>Nashville’s Trusted Limo & Chauffeur Service</h3>
                     </div>
 
                     <p class="sub-p-font-size1">
-                        At Nashville Airports Limo, we pride ourselves on more than just transportation; we provide a
-                        refined, secure, and highly reliable travel experience tailored to your unique schedule. Based
-                        in the heart of Nashville, Tennessee, our company was founded on a simple principle: every
-                        passenger deserves a journey marked by professional excellence and absolute comfort.
+                        At Florida Airport Limo, we are proud to provide reliable, professional, and premium limo
+                        service in Nashville, TN. Our mission is simple: to deliver luxury transportation with comfort,
+                        punctuality, and exceptional customer care.
+                    </p>
+                    <p>Whether you need an airport transfer, executive car service, or 24/7 chauffeur service, we ensure
+                        every ride is smooth, safe, and stress-free.
                     </p>
 
 
@@ -57,13 +60,12 @@
                 <!-- Image Section -->
                 <div class="col-md-6 animated triggerAnimation zoomIn order-first order-md-1" data-animate="zoomIn"
                     style="opacity: 1;">
-                    <img src="{{ asset('img/about/about-us.webp') }}" width="660" height="283"
+                    <img src="{{ asset('img/about/about-florida.webp') }}" width="660" height="283"
                         alt="About Nashville Airports Limo" loading="lazy" class="img-fluid" />
                 </div><!-- .col-md-6 end -->
             </div><!-- .row end -->
         </div><!-- .container end -->
     </div>
-
 
     <section class="stats-section">
         <div class="stats-container">
@@ -90,22 +92,23 @@
         <div class="container">
             <div class="row">
 
-                <div class="col-md-6 ser-marg">
+                <div class="col-md-6 ser-marg mt-4">
                     <img src="{{ asset('img/about/who-we-are.webp') }}" width="660" height="257"
                         alt="Who We Are at Nashville Airports Limo" loading="lazy" class="img-fluid">
                 </div>
                 <!-- About Us Section -->
                 <div class="col-md-6">
                     <div class="custom-heading" style="margin-top: 20px;">
-                        <h2>Who We Are</h2>
+                        <h2>Our Story</h2>
                     </div>
 
                     <p class="sub-p-font-size1">
-                        We are a dedicated team of elite chauffeurs, logistics experts, and support professionals
-                        committed to providing premier 5-star ground transportation across Nashville and the surrounding
-                        Middle Tennessee areas. With extensive expertise in airport logistics, executive travel, and
-                        luxury event transportation, Nashville Airports Limo has earned a reputation for reliability
-                        among business leaders, tourists, and local residents alike.
+                        Florida Airport Limo was built on a commitment to professionalism and reliability. We understand
+                        that transportation is more than just getting from one place to another; it’s about arriving on
+                        time, feeling comfortable, and experiencing service you can trust.
+                    </p>
+                    <p>Serving Nashville and the surrounding areas, we’ve earned a reputation as a top-rated limo
+                        service in Nashville by consistently exceeding expectations.
                     </p>
 
                     <!-- Buttons Section -->
@@ -173,13 +176,14 @@
     <div class="page-content pt-50 pb-50" style="background-color: #f5f5f5;">
         <div class="container">
             <div class="row">
-                <div class="col-md-6">
-                    <img src="{{ asset('img/about/why-choose-us.webp') }}" width="660" height="420"
+                <div class="col-md-6 mt-3">
+                    <img src="{{ asset('img/about/our-services.webp') }}" width="660" height="420"
                         alt="Why Choose Nashville Airports Limo" loading="lazy" class="img-fluid">
                 </div>
                 <div class="col-md-6 col-md-offset-2 custom-col-padding-both">
                     <div class="custom-heading" style="margin-top: 20px;">
-                        <h3>Why Choose Us</h3>
+                        <h3>Our Services in Nashville, TN</h3>
+                        <p>We proudly offer:</p>
                     </div>
                     <ul class="fa-ul large-icons">
                         <li>
@@ -188,7 +192,7 @@
                                 <i class="bi bi-check-lg"></i>
                             </div>
                             <div class="li-content">
-                                <p>On-time guarantee backed by real-time flight tracking and dispatch</p>
+                                <p>Limo Service Nashville, TN</p>
                             </div>
                         </li>
                         <li>
@@ -197,7 +201,7 @@
                                 <i class="bi bi-check-lg"></i>
                             </div>
                             <div class="li-content">
-                                <p>Courteous, uniformed chauffeurs with clean driving records</p>
+                                <p>Chauffeur Service Nashville</p>
                             </div>
                         </li>
                         <li>
@@ -206,7 +210,7 @@
                                 <i class="bi bi-check-lg"></i>
                             </div>
                             <div class="li-content">
-                                <p>24/7 customer service and flexible booking options</p>
+                                <p>Top Rated Limo Service Nashville</p>
                             </div>
                         </li>
                         <li>
@@ -215,7 +219,7 @@
                                 <i class="bi bi-check-lg"></i>
                             </div>
                             <div class="li-content">
-                                <p>Competitive pricing with no hidden fees</p>
+                                <p>Executive Car Service Nashville</p>
                             </div>
                         </li>
                         <li>
@@ -224,7 +228,16 @@
                                 <i class="bi bi-check-lg"></i>
                             </div>
                             <div class="li-content">
-                                <p>Safety-first policies including vehicle sanitization after every trip</p>
+                                <p>24/7 Limo Service Nashville</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-container animated triggerAnimation zoomIn" data-animate="zoomIn"
+                                style="opacity: 1;">
+                                <i class="bi bi-check-lg"></i>
+                            </div>
+                            <div class="li-content">
+                                <p>Premium Nashville Limo Service</p>
                             </div>
                         </li>
                     </ul>
@@ -246,7 +259,83 @@
         </div>
     </div>
 
-    <div class="page-content pb-50 pt-50">
+    <div class="page-content pt-50 pb-50" style="background-color: whi">
+        <div class="container">
+            <div class="row text-center mb-50">
+                <div class="col-md-12">
+                    <div class="custom-heading02" style="font-size: 14px; margin-bottom: 20px">
+                        <h2 style="font-size: 36px; margin-bottom: 0 !important;">What Makes Us Different?</h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Feature 1 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card h-100 p-4"
+                        style="background: #fdfdfd; border: 1px solid #eee; border-radius: 12px; transition: all 0.3s ease;">
+                        <div class="mb-3" style="font-size: 32px; color: #e8b470;"><i class="bi bi-car-front-fill"></i>
+                        </div>
+                        <h4 style="font-weight: 700; margin-bottom: 15px;">Luxury Fleet</h4>
+                        <p style="font-size: 14px; color: #555; line-height: 1.6;">Our vehicles are modern, clean, and
+                            fully maintained to provide the highest level of comfort. From executive sedans to spacious
+                            SUVs and premium limousines, we offer transportation options for every occasion.
+                        </p>
+                    </div>
+                </div>
+                <!-- Feature 2 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card h-100 p-4"
+                        style="background: #fdfdfd; border: 1px solid #eee; border-radius: 12px; transition: all 0.3s ease;">
+                        <div class="mb-3" style="font-size: 32px; color: #e8b470;"><i
+                                class="bi bi-person-badge-fill"></i></div>
+                        <h4 style="font-weight: 700; margin-bottom: 15px;">Professional Chauffeurs</h4>
+                        <p style="font-size: 14px; color: #555; line-height: 1.6;">Our licensed and trained chauffeurs
+                            prioritize safety, discretion, and courtesy. We value professionalism in every interaction,
+                            from pickup to drop-off.</p>
+                    </div>
+                </div>
+                <!-- Feature 3 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card h-100 p-4"
+                        style="background: #fdfdfd; border: 1px solid #eee; border-radius: 12px; transition: all 0.3s ease;">
+                        <div class="mb-3" style="font-size: 32px; color: #e8b470;"><i class="bi bi-clock-fill"></i>
+                        </div>
+                        <h4 style="font-weight: 700; margin-bottom: 15px;">24/7 Availability</h4>
+                        <p style="font-size: 14px; color: #555; line-height: 1.6;">Travel plans don’t always follow a
+                            schedule, and neither do we. Our 24/7 limo service in Nashville ensures we’re available
+                            whenever you need reliable transportation.</p>
+                    </div>
+                </div>
+                <!-- Feature 4 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card h-100 p-4"
+                        style="background: #fdfdfd; border: 1px solid #eee; border-radius: 12px; transition: all 0.3s ease;">
+                        <div class="mb-3" style="font-size: 32px; color: #e8b470;"><i class="bi bi-briefcase-fill"></i>
+                        </div>
+                        <h4 style="font-weight: 700; margin-bottom: 15px;">Executive & Corporate Focus</h4>
+                        <p style="font-size: 14px; color: #555; line-height: 1.6;">We specialize in executive car
+                            service for business professionals, corporate travelers, and VIP clients who expect
+                            punctual, seamless service.</p>
+                    </div>
+                </div>
+                <!-- Feature 5 -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="feature-card h-100 p-4"
+                        style="background: #fdfdfd; border: 1px solid #eee; border-radius: 12px; transition: all 0.3s ease;">
+                        <div class="mb-3" style="font-size: 32px; color: #e8b470;"><i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4 style="font-weight: 700; margin-bottom: 15px;">Commitment to Excellence</h4>
+                        <p style="font-size: 14px; color: #555; line-height: 1.6;">Customer satisfaction drives
+                            everything we do. Our goal is to deliver consistent, high-quality service that keeps clients
+                            returning again and again.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-content pb-50 pt-50" style="background-color: #f5f5f5;">
         <div class="container">
             <div class="row">
                 <!-- About Us Section -->
@@ -287,7 +376,7 @@
         </div><!-- .container end -->
     </div>
 
-    <div class="page-content pb-50 pt-50" style="background-color: #f5f5f5;">
+    <div class="page-content pb-50 pt-50">
         <div class="container">
             <div class="row">
 

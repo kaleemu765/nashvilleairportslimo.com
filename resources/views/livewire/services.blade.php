@@ -43,19 +43,19 @@
                             <h2 style="font-size: 40px; margin-bottom: 7px !important">
                                 Premium Transportation Services
                             </h2>
+                            <p>
+                                At <b>Nashville Airports Limo</b>, we specialize in providing elite ground transportation
+                                results across the Middle Tennessee region. Whether you are traveling for business,
+                                coordinating a special event, or simply need a refined airport transfer, our team is
+                                dedicated to delivering a seamless, elegant, and worry-free experience.
+                            </p>
+                            <p>
+                                We proudly serve Nashville, Franklin, Brentwood, Murfreesboro, Hendersonville, and the
+                                surrounding areas. Our fleet of contemporary, well-appointed vehicles and professional
+                                chauffeurs stands ready to accommodate the diverse needs of families, business groups, and
+                                solo travelers alike.
+                            </p>
                         </div>
-                        <p>
-                            At <b>Nashville Airports Limo</b>, we specialize in providing elite ground transportation
-                            results across the Middle Tennessee region. Whether you are traveling for business,
-                            coordinating a special event, or simply need a refined airport transfer, our team is
-                            dedicated to delivering a seamless, elegant, and worry-free experience.
-                        </p>
-                        <p>
-                            We proudly serve Nashville, Franklin, Brentwood, Murfreesboro, Hendersonville, and the
-                            surrounding areas. Our fleet of contemporary, well-appointed vehicles and professional
-                            chauffeurs stands ready to accommodate the diverse needs of families, business groups, and
-                            solo travelers alike.
-                        </p>
                     </div>
 
                     <div class="row">

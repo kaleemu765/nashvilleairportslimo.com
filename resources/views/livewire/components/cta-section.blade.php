@@ -7,13 +7,11 @@
                 <div class="col-md-12">
                     <div class="call-to-action clearfix">
                         <div class="text">
-                            <h2 style="color: #fff;">Book Your Ride Today!</h2>
+                            <h2 style="color: #fff;">Easy Booking + Reliable Rides</h2>
                             <p style="color: #fff;">
-                                From elite airport transfers at BNA to high-profile corporate events and special
-                                celebrations, <a wire:navigate style="color: #8b6914;"
-                                    href="{{ route('our-fleet') }}">Nashville Airports Limo</a> is your trusted partner
-                                for refined travel. Our booking process is streamlined and efficient, ensuring you
-                                experience the very best of Nashville with unparalleled comfort and sophistication.
+                                Booking with Florida Airport Limo is simple. Choose your vehicle, pickup location, and
+                                time, and leave the rest to us. Our fleet includes luxury sedans, SUVs, stretch
+                                limousines, and executive cars equipped for comfort and style.
                             </p>
                         </div><!-- .text end -->
 

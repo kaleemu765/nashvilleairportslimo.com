@@ -11,8 +11,8 @@ class Home extends Component
     public function mount()
     {
         // Set SEO attributes
-        SEOTools::setTitle('Nashville Airport Limo Service - Luxury Rides, 24/7 Pickup | Nashville Airports Limo');
-        SEOTools::setDescription('Book a luxury Nashville airport limo with sedans, SUVs, and buses. 24/7 service, on-time pickup, and professional chauffeurs across Middle Tennessee. Call now!');
+        SEOTools::setTitle('Limo Service Nashville TN | 24/7 Chauffeur & Executive Car Service');
+        SEOTools::setDescription('Top rated limo service in Nashville, TN offering 24/7 chauffeur and executive car service. Luxury vehicles, professional drivers, airport transfers & corporate travel.');
         SEOMeta::addMeta('robots', 'index, follow', 'name');
         SEOMeta::addKeyword([
             'Nashville limo services',
