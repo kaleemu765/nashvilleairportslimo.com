@@ -38,9 +38,9 @@
                             href="tel:{{ config('site.contact_number_tel') }}">{{ config('site.contact_number')
                             }}</a>
                     </p>
-                    <h3 class="text-white">Florida Airport Limo: Nashville’s Leading Luxury Car & Limo Service</h3>
+                    <p class="text-white">Nashville Airport Limo: Nashville’s Leading Luxury Car & Limo Service</p>
                     <p class="lead slider-text-p" style="font-weight: 500 !important">
-                        At Florida Airport Limo, we provide premium transportation tailored for comfort, reliability,
+                        At Nashville Airport Limo, we provide premium transportation tailored for comfort, reliability,
                         and style. Whether you’re heading to the airport, attending a corporate event, exploring
                         downtown Nashville, or need a professional chauffeur on call, we’re here 24/7 with excellence
                         you can trust.
