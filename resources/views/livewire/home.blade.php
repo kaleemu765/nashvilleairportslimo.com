@@ -1,6 +1,9 @@
 @push('preloads')
-    <link rel="preload" href="{{ asset('img/slider/mobile-banner.webp') }}" as="image" type="image/webp" media="(max-width: 520px)" fetchpriority="high" imagesrcset="{{ asset('img/slider/mobile-banner.webp') }} 520w" imagesizes="100vw" />
-    <link rel="preload" href="{{ asset('img/slider/banner.webp') }}" as="image" type="image/webp" media="(min-width: 521px)" fetchpriority="high" />
+    <link rel="preload" href="{{ asset('img/slider/mobile-banner.webp') }}" as="image" type="image/webp"
+        media="(max-width: 520px)" fetchpriority="high" imagesrcset="{{ asset('img/slider/mobile-banner.webp') }} 520w"
+        imagesizes="100vw" />
+    <link rel="preload" href="{{ asset('img/slider/banner.webp') }}" as="image" type="image/webp" media="(min-width: 521px)"
+        fetchpriority="high" />
 @endpush
 
 @php
@@ -19,13 +22,13 @@
                 <picture>
                     <source media="(max-width: 520px)" srcset="{{ $heroMobileImage }}" width="520" height="924">
                     <img src="{{ $heroDesktopImage }}" fetchpriority="high" class="d-block object-fit-cover w-100"
-                        alt="Airport Transfers Made Easy With Nashville Airports Limo"
-                        width="1655" height="899" style="height: 100vh" />
+                        alt="Airport Transfers Made Easy With Nashville Airports Limo" width="1655" height="899"
+                        style="height: 100vh" />
                 </picture>
                 <div
                     class="text-center carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
                     <h1 class="text-white mb-45 slider-text-1">
-                        Nashville International Airport Limo | Premium Chauffeur Service
+                        Nashville’s Top Rated Limo & Chauffeur Service
                     </h1>
                     <p class="text-white mb-45 slider-text" style="
                             font-weight: 700;
@@ -35,13 +38,12 @@
                             href="tel:{{ config('site.contact_number_tel') }}">{{ config('site.contact_number')
                             }}</a>
                     </p>
+                    <h3 class="text-white">Florida Airport Limo: Nashville’s Leading Luxury Car & Limo Service</h3>
                     <p class="lead slider-text-p" style="font-weight: 500 !important">
-                        Experience premier Nashville airport transportation with our luxury fleet of sedans, SUVs, and
-                        executive vans. Available 24/7 <br> for punctual pickups across Nashville and surrounding areas. Book
-                        your professional ride today.
-                    </p>
-                    <p class="text-white slider-text-p" style="font-weight: 600 !important">
-                        Book your ride in just a few clicks – start now!
+                        At Florida Airport Limo, we provide premium transportation tailored for comfort, reliability,
+                        and style. Whether you’re heading to the airport, attending a corporate event, exploring
+                        downtown Nashville, or need a professional chauffeur on call, we’re here 24/7 with excellence
+                        you can trust.
                     </p>
                     <div class="slider-btn d-flex justify-content-center">
                         <a wire:navigate href="{{ route('book-online') }}" class="btn-hover color-1"
@@ -91,13 +93,10 @@
                 <!-- Image Section -->
                 <div class="col-md-6 order-1 order-md-2 zoomIn" data-animate="zoomIn" style="opacity: 1">
                     <picture>
-                        <source media="(max-width: 767px)"
-                            srcset="{{ asset('img/about/about-us-320.webp') }} 320w,
-                                    {{ asset('img/about/about-us-388.webp') }} 388w"
-                            sizes="100vw">
+                        <source media="(max-width: 767px)" srcset="{{ asset('img/about/about-us-320.webp') }} 320w,
+                                    {{ asset('img/about/about-us-388.webp') }} 388w" sizes="100vw">
                         <img src="{{ asset('img/about/about-us-660.webp') }}"
-                            srcset="{{ asset('img/about/about-us-660.webp') }} 660w"
-                            sizes="50vw"
+                            srcset="{{ asset('img/about/about-us-660.webp') }} 660w" sizes="50vw"
                             alt="Nashville Airports Limo | Nashville’s Premier Airport & Executive Transportation Service"
                             loading="lazy" decoding="async" width="660" height="283" class="img-fluid"
                             style="width: 100%; height: auto" />
@@ -118,7 +117,7 @@
                     <div class="mb-5 text-center">
                         <div class="custom-heading02" style="font-size: 14px; margin: 36px 20px">
                             <h2 style="font-size: 30px; color: white">
-                                Why Choose Us
+                                Why Choose Our Nashville Limo & Chauffeur Services?
                             </h2>
                             <p style="color: white">
                                 Our chauffeurs are extensively trained, punctual, and committed to delivering an
@@ -137,9 +136,9 @@
                     <div class="feature-card">
                         <div class="icon-container"><img src="{{ asset('img/why-choose-icons/premium-fleet.webp') }}"
                                 alt="Premium Fleet" width="70" height="70" loading="lazy"></div>
-                        <h3>Premium Fleet</h3>
-                        <p>Luxury vehicles meticulously maintained and equipped with the latest amenities for your
-                            comfort.
+                        <h3>Top-Rated Limo Service in Nashville, TN</h3>
+                        <p>We are recognized as one of Nashville’s most trusted limo services, with a reputation built
+                            on punctuality, professionalism, and five-star customer experiences.
                         </p>
                     </div>
                 </div>
@@ -147,33 +146,35 @@
                 <!-- Card 2 -->
                 <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
-                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/professional-drivers.webp') }}"
+                        <div class="icon-container"><img
+                                src="{{ asset('img/why-choose-icons/professional-drivers.webp') }}"
                                 alt="Professional Drivers" width="70" height="70" loading="lazy"></div>
-                        <h3>Professional Drivers</h3>
-                        <p>Experienced, courteous drivers trained in excellence and dedicated to your safety and
-                            satisfaction.</p>
+                        <h3>Professional Chauffeur Service: Ride in Style</h3>
+                        <p>Our expert chauffeurs are well-trained, courteous, and committed to your safety. Whether it’s
+                            a business meeting or a night out, enjoy a seamless ride with dedicated service.</p>
                     </div>
                 </div>
 
                 <!-- Card 3 -->
                 <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
-                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/safety-first.webp') }}"
-                                alt="Safety First" width="70" height="70" loading="lazy"></div>
-                        <h3>Safety First</h3>
-                        <p>Comprehensive insurance coverage and strict safety protocols to ensure peace of mind on
-                            every
-                            journey.</p>
+                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/247-availability.webp') }}"
+                                alt="Safety First" width="60" height="70" loading="lazy"></div>
+                        <h3>24/7 Availability: Always at Your Service</h3>
+                        <p>Need a ride at 3 AM or on a holiday? We’re available around the clock, delivering premium
+                            limo transportation whenever and wherever you need it.</p>
                     </div>
                 </div>
 
                 <!-- Card 4 -->
                 <div class="col-lg-3 col-md-6 mb-2">
                     <div class="feature-card">
-                        <div class="icon-container"><img src="{{ asset('img/why-choose-icons/on-time-guarantee.webp') }}"
-                                alt="On-Time Guarantee" width="70" height="70" loading="lazy"></div>
-                        <h3>On-Time Guarantee</h3>
-                        <p>Reliable scheduling and real-time tracking so you arrive at your destination right on time.
+                        <div class="icon-container"><img
+                                src="{{ asset('img/why-choose-icons/executive-premium.webp') }}"
+                                alt="Executive & Premium Car Services" width="60" height="70" loading="lazy"></div>
+                        <h3>Executive & Premium Car Services</h3>
+                        <p>Arrive in sophistication with our executive car options. Ideal for business travelers,
+                            corporate VIPs, and those seeking a refined travel experience.
                         </p>
                     </div>
                 </div>
@@ -200,27 +201,25 @@
                     <div class="service-feature-box">
                         <div class="service-media">
                             <img src="{{
-                                    asset(
-                                        'img/services/airport-transportation-414.webp'
-                                    )
-                                }}"
-                                srcset="{{
-                                    asset(
-                                        'img/services/airport-transportation-220.webp'
-                                    )
+    asset(
+        'img/services/airport-transportation-414.webp'
+    )
+                                }}" srcset="{{
+    asset(
+        'img/services/airport-transportation-220.webp'
+    )
                                 }} 220w,
                                 {{
-                                    asset(
-                                        'img/services/airport-transportation-300.webp'
-                                    )
+    asset(
+        'img/services/airport-transportation-300.webp'
+    )
                                 }} 300w,
                                 {{
-                                    asset(
-                                        'img/services/airport-transportation-414.webp'
-                                    )
-                                }} 414w"
-                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw"
-                                width="414" height="248" decoding="async" wire:loading.remove alt="Airport Transfer"
+    asset(
+        'img/services/airport-transportation-414.webp'
+    )
+                                }} 414w" sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414"
+                                height="248" decoding="async" wire:loading.remove alt="Airport Transfer"
                                 loading="lazy" />
                         </div>
                         <!-- .service-media end -->
@@ -251,9 +250,9 @@
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
-<span style="color: #8b6914">
-                                        Book Now
-                                    </span>
+                                        <span style="color: #8b6914">
+                                            Book Now
+                                        </span>
                                     </a>
                                 </div>
                             </div>
@@ -267,28 +266,26 @@
                     <div class="service-feature-box">
                         <div class="service-media">
                             <img src="{{
-                                    asset(
-                                        'img/services/corporate-transportation-414.webp'
-                                    )
-                                }}"
-                                srcset="{{
-                                    asset(
-                                        'img/services/corporate-transportation-220.webp'
-                                    )
+    asset(
+        'img/services/corporate-transportation-414.webp'
+    )
+                                }}" srcset="{{
+    asset(
+        'img/services/corporate-transportation-220.webp'
+    )
                                 }} 220w,
                                 {{
-                                    asset(
-                                        'img/services/corporate-transportation-300.webp'
-                                    )
+    asset(
+        'img/services/corporate-transportation-300.webp'
+    )
                                 }} 300w,
                                 {{
-                                    asset(
-                                        'img/services/corporate-transportation-414.webp'
-                                    )
-                                }} 414w"
-                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw"
-                                width="414" height="248" decoding="async" wire:loading.remove
-                                alt="corporate transportation" loading="lazy" />
+    asset(
+        'img/services/corporate-transportation-414.webp'
+    )
+                                }} 414w" sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414"
+                                height="248" decoding="async" wire:loading.remove alt="corporate transportation"
+                                loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -318,9 +315,9 @@
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
-<span style="color: #8b6914">
-                                        Book Now
-                                    </span>
+                                        <span style="color: #8b6914">
+                                            Book Now
+                                        </span>
                                     </a>
                                 </div>
                             </div>
@@ -335,28 +332,25 @@
                     <div class="service-feature-box">
                         <div class="service-media">
                             <img src="{{
-                                    asset(
-                                        'img/services/wedding-limo-414.webp'
-                                    )
-                                }}"
-                                srcset="{{
-                                    asset(
-                                        'img/services/wedding-limo-220.webp'
-                                    )
+    asset(
+        'img/services/wedding-limo-414.webp'
+    )
+                                }}" srcset="{{
+    asset(
+        'img/services/wedding-limo-220.webp'
+    )
                                 }} 220w,
                                 {{
-                                    asset(
-                                        'img/services/wedding-limo-300.webp'
-                                    )
+    asset(
+        'img/services/wedding-limo-300.webp'
+    )
                                 }} 300w,
                                 {{
-                                    asset(
-                                        'img/services/wedding-limo-414.webp'
-                                    )
-                                }} 414w"
-                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw"
-                                width="414" height="248" decoding="async" wire:loading.remove alt="wedding limo"
-                                loading="lazy" />
+    asset(
+        'img/services/wedding-limo-414.webp'
+    )
+                                }} 414w" sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414"
+                                height="248" decoding="async" wire:loading.remove alt="wedding limo" loading="lazy" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
@@ -385,9 +379,9 @@
                                     </a>
                                     <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
                                         style="float: left; margin-left: 5px">
-<span style="color: #8b6914">
-                                        Book Now
-                                    </span>
+                                        <span style="color: #8b6914">
+                                            Book Now
+                                        </span>
                                     </a>
                                 </div>
                             </div>
@@ -423,8 +417,8 @@
                 <!-- Tesla Model S -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="{{ asset('img/our-fleet/hyundai-genesis.webp') }}"
-                            alt="Hyundai Genesis Exterior" width="403" height="260" class="card-image" id="img1" loading="lazy">
+                        <img src="{{ asset('img/our-fleet/hyundai-genesis.webp') }}" alt="Hyundai Genesis Exterior"
+                            width="403" height="260" class="card-image" id="img1" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(1, 'ext')">Ext</button>
@@ -452,8 +446,8 @@
                 <!-- BMW i7 -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="{{ asset('img/our-fleet/lincoln-mkt.webp') }}"
-                            alt="Lincoln MKT Exterior" width="403" height="260" class="card-image" id="img2" loading="lazy">
+                        <img src="{{ asset('img/our-fleet/lincoln-mkt.webp') }}" alt="Lincoln MKT Exterior" width="403"
+                            height="260" class="card-image" id="img2" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(2, 'ext')">Ext</button>
@@ -481,8 +475,8 @@
                 <!-- Mercedes-AMG C63 -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="{{ asset('img/our-fleet/cadillac-xts.webp') }}"
-                            alt="Cadillac XTS Exterior" width="403" height="260" class="card-image" id="img3" loading="lazy">
+                        <img src="{{ asset('img/our-fleet/cadillac-xts.webp') }}" alt="Cadillac XTS Exterior"
+                            width="403" height="260" class="card-image" id="img3" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(3, 'ext')">Ext</button>
@@ -510,8 +504,8 @@
                 <!-- Range Rover Velar -->
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="{{ asset('img/our-fleet/mercedes-s550.webp') }}"
-                            alt="Mercedes S550 Exterior" width="403" height="260" class="card-image" id="img4" loading="lazy">
+                        <img src="{{ asset('img/our-fleet/mercedes-s550.webp') }}" alt="Mercedes S550 Exterior"
+                            width="403" height="260" class="card-image" id="img4" loading="lazy">
                         <div class="card-label">Premium Sedan</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(4, 'ext')">Ext</button>
@@ -539,7 +533,8 @@
                 <div class="fleet-card">
                     <div class="card-image-section">
                         <img src="{{ asset('img/our-fleet/chevrolet-suburban.webp') }}"
-                            alt="Chevrolet Suburban Exterior" width="403" height="260" class="card-image" id="img5" loading="lazy">
+                            alt="Chevrolet Suburban Exterior" width="403" height="260" class="card-image" id="img5"
+                            loading="lazy">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(5, 'ext')">Ext</button>
@@ -566,8 +561,8 @@
 
                 <div class="fleet-card">
                     <div class="card-image-section">
-                        <img src="{{ asset('img/our-fleet/cadillac-escalade.webp') }}"
-                            alt="Cadillac Escalade Exterior" width="403" height="260" class="card-image" id="img6" loading="lazy">
+                        <img src="{{ asset('img/our-fleet/cadillac-escalade.webp') }}" alt="Cadillac Escalade Exterior"
+                            width="403" height="260" class="card-image" id="img6" loading="lazy">
                         <div class="card-label">Luxury SUV</div>
                         <div class="toggle-buttons">
                             <button class="toggle-btn active" onclick="switchImage(6, 'ext')">Ext</button>
@@ -629,9 +624,9 @@
                             <div class="feature-card">
                                 <div class="feature-icon">
                                     <img src="{{
-                                            asset(
-                                                'img/features/luxury-vehicles.webp'
-                                            )
+    asset(
+        'img/features/luxury-vehicles.webp'
+    )
                                         }}" alt="Luxury Vehicles" width="313" height="313" loading="lazy" />
                                 </div>
                                 <h3 class="feature-title">
@@ -649,9 +644,9 @@
                             <div class="feature-card">
                                 <div class="feature-icon">
                                     <img src="{{
-                                            asset(
-                                                'img/features/professional-chauffeurs.webp'
-                                            )
+    asset(
+        'img/features/professional-chauffeurs.webp'
+    )
                                         }}" alt="Professional Chauffeurs" width="313" height="313" loading="lazy" />
                                 </div>
                                 <h3 class="feature-title">
@@ -669,9 +664,9 @@
                             <div class="feature-card">
                                 <div class="feature-icon">
                                     <img src="{{
-                                            asset(
-                                                'img/features/on-time-arrival.webp'
-                                            )
+    asset(
+        'img/features/on-time-arrival.webp'
+    )
                                         }}" alt="On-Time Arrival" width="313" height="313" loading="lazy" />
                                 </div>
                                 <h3 class="feature-title">On-Time Arrival</h3>
@@ -687,9 +682,9 @@
                             <div class="feature-card">
                                 <div class="feature-icon">
                                     <img src="{{
-                                            asset(
-                                                'img/features/affordable-rates.webp'
-                                            )
+    asset(
+        'img/features/affordable-rates.webp'
+    )
                                         }}" alt="Affordable Rates" width="313" height="313" loading="lazy" />
                                 </div>
                                 <h3 class="feature-title">Affordable Rates</h3>
@@ -707,6 +702,87 @@
             </div>
         </div>
     </section>
+
+    <div class="page-content pb-50 pt-50" style="background-color: #f5f5f5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="custom-heading02" style="font-size: 14px; margin-bottom: 30px">
+                        <h2 style="font-size: 30px; margin-bottom: 0 !important;">Our Most Popular Services in Nashville
+                        </h2>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row pt-30">
+                <div class="col-md-6">
+                    <div class="service-media">
+                        <img src="{{ asset('img/home/our-most-popular.webp') }}" width="660" height="420"
+                            alt="Why Choose Nashville Airports Limo" loading="lazy" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <ul class="fa-ul large-icons">
+                        <li>
+                            <div class="icon-container animated triggerAnimation zoomIn" data-animate="zoomIn"
+                                style="opacity: 1">
+                                <i class="bi bi-check-lg" style="color: white"></i>
+                            </div>
+                            <div class="li-content">
+                                <h4>Executive Car Service Nashville</h4>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-container animated triggerAnimation zoomIn" data-animate="zoomIn"
+                                style="opacity: 1">
+                                <i class="bi bi-check-lg" style="color: white"></i>
+                            </div>
+                            <div class="li-content">
+                                <h4>24/7 Limo Service Nashville</h4>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-container animated triggerAnimation zoomIn" data-animate="zoomIn"
+                                style="opacity: 1">
+                                <i class="bi bi-check-lg" style="color: white"></i>
+                            </div>
+                            <div class="li-content">
+                                <h4>Premium Nashville Limo Service</h4>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="icon-container animated triggerAnimation zoomIn" data-animate="zoomIn"
+                                style="opacity: 1">
+                                <i class="bi bi-check-lg" style="color: white"></i>
+                            </div>
+                            <div class="li-content">
+                                <h4>Limo Service Nashville, TN</h4>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-container animated triggerAnimation zoomIn" data-animate="zoomIn"
+                                style="opacity: 1">
+                                <i class="bi bi-check-lg" style="color: white"></i>
+                            </div>
+                            <div class="li-content">
+                                <h4>Chauffeur Service Nashville</h4>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-container animated triggerAnimation zoomIn" data-animate="zoomIn"
+                                style="opacity: 1">
+                                <i class="bi bi-check-lg" style="color: white"></i>
+                            </div>
+                            <div class="li-content">
+                                <h4>Top Rated Limo Service Nashville</h4>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <livewire:components.cta-section />
 
