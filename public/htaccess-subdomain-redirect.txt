@@ -1,0 +1,15 @@
+# SUBDOMAIN REDIRECT - Use on HOSTING only
+# ==========================================
+# Copy this ENTIRE file to the DOCUMENT ROOT of the subdomain on your hosting
+# (e.g. the folder for mail.nashvilleairportslimo.com in cPanel).
+# Rename it to:  .htaccess
+# This redirects all traffic from that subdomain to the main site (SEO).
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^ https://nashvilleairportslimo.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+  RedirectMatch 301 ^/(.*)$ https://nashvilleairportslimo.com/$1
+</IfModule>
