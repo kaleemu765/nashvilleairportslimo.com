@@ -1,5 +1,5 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top pt-bkg-funeral">
+    <div class="page-title-style01 page-title-negative-top pt-bkg09">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -47,11 +47,8 @@
 
                                         <p>
                                             Losing a loved one is one of life’s most difficult moments, and during such
-                                            times, transportation should be the least of your concerns. <a
-                                                href="{{ route('home') }}" wire:navigate class="internal-link">Our
-                                                Nashville
-                                                funeral transportation limo service</a> is designed to provide families
-                                            with
+                                            times, transportation should be the least of your concerns. Our Nashville
+                                            funeral transportation limo service is designed to provide families with
                                             peace of mind by offering dependable, respectful, and well-coordinated
                                             travel solutions. We understand the emotional weight of the occasion, which
                                             is why our chauffeurs are trained to deliver services with compassion,
@@ -59,9 +56,7 @@
                                             ensure a smooth and dignified experience.
                                         </p>
                                         <p>
-                                            <a href="{{ route('our-fleet') }}" wire:navigate class="internal-link">Our
-                                                luxury fleet</a> is carefully maintained to
-                                            provide comfort and serenity for
+                                            Our luxury fleet is carefully maintained to provide comfort and serenity for
                                             grieving families and close relatives. Whether you need transportation from
                                             home to the funeral home, church, or cemetery, we ensure timely arrivals and
                                             coordinated movements. Our services are tailored to meet your specific
@@ -94,9 +89,7 @@
                                             <h2>Book Funeral Limousine Nashville TN</h2>
                                         </div>
                                         <p>
-                                            When you need to book a <a href="{{ route('home') }}" wire:navigate
-                                                class="internal-link">funeral limousine in Nashville, TN</a>
-                                            we make the
+                                            When you need to book a funeral limousine in Nashville, TN, we make the
                                             process simple, efficient, and stress-free. Our reservation system is
                                             designed to accommodate both pre-planned and urgent requests, ensuring that
                                             families can secure transportation without additional burden. Our support
@@ -155,9 +148,9 @@
                                             Unexpected situations often require immediate arrangements, and our same day
                                             funeral transportation in Nashville is designed to meet those urgent needs.
                                             We offer flexible scheduling and rapid response services to ensure that
-                                            transportation is available when you need it most. Our group transportation
-                                            service where organising vehicles and drivers on short
-                                            notice without compromising quality or professionalism.
+                                            transportation is available when you need it most. Our team works
+                                            efficiently to organize vehicles and drivers on short notice without
+                                            compromising quality or professionalism.
 
                                         </p>
                                         <p>
@@ -192,18 +185,10 @@
                                 </p>
                                 <p>
                                     Our commitment to affordability does not affect the level of care and
-                                    professionalism we deliver. Each vehicle in our <a href="{{ route('our-fleet') }}"
-                                        wire:navigate class="internal-link">funeral transport fleet</a>,
-                                    including our luxury hearses and family limousines, is maintained to the highest
-                                    standards. Our <a href="{{ route('chauffeur-service') }}" wire:navigate
-                                        class="internal-link"> professional chauffeurs</a> are trained to
-                                    provide courteous and respectful service at all times. By combining <a
-                                        href="{{ route('book-online') }}" wire:navigate class="internal-link">
-                                        cost-effective
-                                        funeral transport solutions</a> with exceptional service, we ensure that
-                                    families receive the support they need without added financial stress. You can also
-                                    explore our private hire vehicles and premium fleet options to find the most
-                                    suitable choice for your needs.
+                                    professionalism we deliver. Each vehicle is maintained to the highest standards, and
+                                    our chauffeurs are trained to provide courteous and respectful service at all times.
+                                    By combining cost-effective solutions with exceptional service, we ensure that
+                                    families receive the support they need without added financial stress.
 
                                 </p>
                             </div>
@@ -218,9 +203,7 @@
                                     <p>
                                         Choosing the right transportation provider during a difficult time is essential.
                                         Our team is dedicated to delivering compassionate service, ensuring that every
-                                        aspect of transportation is handled with care. From the moment you <a
-                                            href="{{ route('contact-us') }}" wire:navigate class="internal-link">contact
-                                            us</a>,
+                                        aspect of transportation is handled with care. From the moment you contact us,
                                         we focus on understanding your needs and providing personalized solutions that
                                         reflect your expectations and preferences.
 

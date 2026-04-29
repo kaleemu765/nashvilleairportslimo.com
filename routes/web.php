@@ -31,7 +31,6 @@ Route::get('our-fleet', Fleet::class)->name('our-fleet');
 Route::get('blogs', Blogs::class)->name('blogs');
 Route::get('contact-us', Contact::class)->name('contact-us');
 
-
 // Services
 Route::get('services/nashville-airport-transportation', AirportTransportation::class)->name('airport-transportation');
 Route::get('services/shuttle-services', ShuttleServices::class)->name('shuttle-services');

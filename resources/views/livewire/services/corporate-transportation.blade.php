@@ -1,5 +1,5 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top pt-bkg-corporate">
+    <div class="page-title-style01 page-title-negative-top pt-bkg09">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -67,18 +67,15 @@
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('img/services-details/corporate-transportation/corporate-transportation.webp') }}"
-                                    alt="Corporate Transportation Service Nashville"
-                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Corporate Transportation Service Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                         </div>
 
                         <!-- Executive Transportation Section -->
-                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
-                            style="background-color: #f5f5f5; ">
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
                                 <img src="{{ asset('img/services-details/corporate-transportation/executive-transportation.webp') }}"
-                                    alt="Executive Transportation Nashville"
-                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Executive Transportation Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                             <div class="col-md-6 order-1 order-md-2">
                                 <div class="sid-service-detail-content">
@@ -133,8 +130,7 @@
                             </div>
 
                             <!-- Corporate Event Transportation Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
-                                style="background-color: #f5f5f5;">
+                             <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -162,8 +158,7 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/corporate-transportation/corporate-event.webp') }}"
-                                        alt="Corporate Event Transportation Nashville"
-                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Corporate Event Transportation Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -191,8 +186,7 @@
                             </div>
 
                             <!-- Luxury Fleet Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
-                                style="background-color: #f5f5f5;">
+                             <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -219,8 +213,7 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/corporate-transportation/luxury-fleet.webp') }}"
-                                        alt="Luxury Corporate Fleet Nashville"
-                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Luxury Corporate Fleet Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -251,12 +244,10 @@
                             </div>
 
                             <!-- Why Choose Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
-                                style="background-color: #f5f5f5; ">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
                                 <div class="col-md-6 order-2 order-md-1">
                                     <img src="{{ asset('img/services-details/corporate-transportation/why-choose.webp') }}"
-                                        alt="Why Choose Our Corporate Transportation"
-                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Why Choose Our Corporate Transportation" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                                 <div class="col-md-6 order-1 order-md-2">
                                     <div class="sid-service-detail-content">
@@ -266,8 +257,7 @@
                                             </div>
                                             <p>
                                                 Choosing the right transportation provider can make a significant
-                                                difference in your travel experience. Our corporate transportation
-                                                service
+                                                difference in your travel experience. Our corporate transportation service
                                                 in Nashville[BOOK NOW] stands out because of our dedication to
                                                 reliability, comfort, and customer satisfaction. We aim to provide a
                                                 seamless journey that meets the needs of every traveler.
