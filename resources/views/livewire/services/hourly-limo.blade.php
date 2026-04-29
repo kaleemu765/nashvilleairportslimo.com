@@ -1,5 +1,5 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top pt-bkg09">
+    <div class="page-title-style01 page-title-negative-top pt-bkg-hourly">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -58,8 +58,8 @@
                                         </p>
                                         <p>
                                             We focus on delivering a seamless experience through our <a
-                                                class="internal-link" href="{{ route('home') }}"
-                                                wire:navigate>hourly service in Nashville</a>. Our team ensures that
+                                                class="internal-link" href="{{ route('home') }}" wire:navigate>hourly
+                                                service in Nashville</a>. Our team ensures that
                                             your vehicle stays ready whenever
                                             you need it, eliminating wait times and delays. Whether you need
                                             transportation for a few hours or an entire day, we provide reliable
@@ -72,15 +72,18 @@
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('img/services-details/hourly-limo/professional-hourly.webp') }}"
-                                    alt="Professional Hourly Service Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Professional Hourly Service Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                         </div>
 
                         <!-- Luxury and Comfort Section -->
-                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                            style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
                                 <img src="{{ asset('img/services-details/hourly-limo/hourly-nashville.webp') }}"
-                                    alt="Luxury Hourly Ride Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Luxury Hourly Ride Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                             <div class="col-md-6 order-1 order-md-2">
                                 <div class="sid-service-detail-content">
@@ -116,7 +119,8 @@
                                     consistent transportation. We ensure that your vehicle is always available and
                                     ready, allowing you to focus on your plans without worrying about travel logistics.
                                     Our service is ideal for <a class="internal-link"
-                                        href="{{ route('corporate-transportation') }}" wire:navigate>corporate travel</a>,
+                                        href="{{ route('corporate-transportation') }}" wire:navigate>corporate
+                                        travel</a>,
                                     events, and personal
                                     use.
 
@@ -130,7 +134,8 @@
                             </div>
 
                             <!-- Town Car Service Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <h3>Town Car Service Nashville for Everyday Travel
@@ -153,7 +158,8 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/hourly-limo/town-car-service.webp') }}"
-                                        alt="town car service" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="town car service"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -180,7 +186,8 @@
                                     <h3>Hourly Car Rental in Nashville Made Easy</h3>
                                     <p>
                                         Our <a class="internal-link" href="{{ route('hourly-limo') }}"
-                                            wire:navigate>hourly car rental in Nashville</a> provides a convenient option
+                                            wire:navigate>hourly car rental in Nashville</a> provides a convenient
+                                        option
                                         for travelers who need flexible transportation. Instead of booking multiple
                                         rides, you can rent a vehicle with a professional driver for a set number of
                                         hours. This approach saves time and ensures a smooth travel experience.
@@ -220,7 +227,8 @@
                                 </div>
                                 <div class="col-md-6 order-2 order-md-1">
                                     <img src="{{ asset('img/services-details/hourly-limo/24-hour-car.webp') }}"
-                                        alt="24 hour car" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="24 hour car"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -363,7 +371,7 @@
                                     </div>
                                 </div>
                             </div>
-                            
+
                             <!-- Booking Information Section -->
                             <div class="service-description-block my-5 p-3 rounded" style="background-color: #f5f5f5">
                                 <h2 class="fw-bold">How do I book hourly car service in Nashville?</h2>

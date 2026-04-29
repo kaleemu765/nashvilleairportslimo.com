@@ -1,5 +1,5 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top pt-bkg09">
+    <div class="page-title-style01 page-title-negative-top pt-bkg-tours">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -137,7 +137,8 @@
                             </div>
 
                             <!-- Luxury Sightseeing Tours Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -190,7 +191,8 @@
                             </div>
 
                             <!-- VIP Tour Limo Service Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
