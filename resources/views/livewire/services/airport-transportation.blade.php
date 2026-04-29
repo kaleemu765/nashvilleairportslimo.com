@@ -1,15 +1,14 @@
 <div>
-
     <div class="page-title-style01 page-title-negative-top pt-bkg09">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
-                    <h1>Airport Transportation</h1>
+                    <h1>Reliable Airport Transportation in Nashville You Can Trust</h1>
 
                     <p class="breadcrum-p">
-                        Elevate your travel experience with our premier airport transfer solutions. We offer dependable,
-                        24/7 luxury transportation to and from Nashville International Airport (BNA) and all regional
-                        aviation centers in Middle Tennessee.
+                        Experience smooth, stress-free airport transportation with our professional Nashville limo
+                        service to BNA. We offer affordable airport transfers, luxury vehicles, and 24/7 availability to
+                        ensure you always arrive on time and in comfort.
                     </p>
                     <div class="breadcrumb-container">
                         <ul class="breadcrumb clearfix">
@@ -35,91 +34,278 @@
         <div class="container">
             <div class="row">
                 <!-- Main Content -->
-                <div class="col-lg-8 order-lg-1">
+                <div class="col-lg-8 order-2 order-lg-1">
                     <div class="sid-service-detail-wrapper">
-                        <!-- Section 1: Content Left, Image Right -->
-                        <div class="row align-items-center mb-50">
-                            <div class="col-md-6 mb-30">
+                        <div class="custom-heading">
+                            <h2>Our Airport Transportation Services</h2>
+                        </div>
+
+                        <!-- Professional Airport Transportation Section -->
+                        <div class="row stretch-tablet align-items-center my-5">
+                            <div class="col-md-6">
                                 <div class="sid-service-detail-content">
-                                    <h2>Luxury Airport Transfers in Nashville</h2>
-                                    <p>
-                                        Experience the ultimate in comfort and dependability with our specialized
-                                        Nashville airport transportation services. At Nashville Airports Limo, we
-                                        understand that travel can be demanding, which is why we've refined our service
-                                        to be as smooth and relaxing as possible.
-                                    </p>
-                                    <p>
-                                        Whether you are arriving at Nashville International Airport (BNA) or departing
-                                        from a private airfield, our professional chauffeurs are prepared to greet you
-                                        with a tailored experience and executive-level care.
-                                    </p>
+                                    <div class="service-description-block">
+                                        <h3>Professional Airport Transportation in Nashville</h3>
+                                        <p>
+                                            We provide dependable and efficient <a class="internal-link" href="{{ route('home') }}"
+                                                wire:navigate>airport transportation</a>
+                                            designed to meet the needs of every traveler. Whether you are heading to or
+                                            from the
+                                            airport, our team ensures a seamless experience from start to finish. Our
+                                            drivers follow real-time flight tracking and plan routes carefully so you
+                                            never
+                                            have to worry about delays. With our airport transportation service, you can
+                                            relax knowing that your ride will arrive on time and get you to your
+                                            destination
+                                            safely.
+                                        </p>
+                                        <p>
+                                            Our airport transportation service in Nashville focuses on comfort,
+                                            punctuality,
+                                            and professionalism. We maintain a fleet of clean, modern vehicles that suit
+                                            both individuals and groups. Whether you travel for <a class="internal-link"
+                                                href="{{ route('corporate-transportation') }}" wire:navigate>business or
+                                                leisure</a>
+                                            we make sure your journey is smooth and
+                                            stress-free. Our commitment to excellence makes us a top choice for reliable
+                                            airport transportation in the area.
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
-                            <div class="col-md-6 mb-30">
-                                <div class="sid-service-detail-image">
-                                    <img src="{{ asset('img/service-secs/airport-transfers.webp') }}"
-                                        alt="Airport Transportation" width="660" height="440" class="img-fluid">
+                            <div class="col-md-6">
+                                <img src="{{ asset('img/services-details/airport-details/professional-airport.webp') }}"
+                                    alt="Professional Airport Transportation" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                            </div>
+                        </div>
+
+                        <!-- Affordable Airport Transportation Section -->
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                            <div class="col-md-6 order-2 order-md-1">
+                                <img src="{{ asset('img/services-details/airport-details/affordable-airport-transportation.webp') }}"
+                                    alt="Affordable Airport Transportation" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                            </div>
+                            <div class="col-md-6 order-1 order-md-2">
+                                <div class="sid-service-detail-content">
+                                    <div class="service-description-block">
+                                        <h3>Affordable Airport Transportation for Every Traveler</h3>
+                                        <p>
+                                            We understand that travelers want reliable service without overspending,
+                                            which
+                                            is why we offer <a class="internal-link" href="{{ route('home') }}"
+                                                wire:navigate>affordable airport transportation</a> options. Our
+                                            pricing is
+                                            transparent, competitive, and designed to give you the best value for your
+                                            money. You can enjoy high-quality service without worrying about hidden
+                                            charges
+                                            or unexpected costs. We focus on delivering premium service at prices that
+                                            fit
+                                            your budget.
+                                        </p>
+                                        <p>
+                                            Our affordable airport transportation services do not compromise on quality
+                                            or
+                                            comfort. We combine cost-effectiveness with professional service to ensure
+                                            every
+                                            customer receives the best experience possible. Whether you need a one-way
+                                            ride
+                                            or regular airport transfers, we provide flexible options that meet your
+                                            needs
+                                            while keeping your expenses under control.
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Section 2: Image Left, Content Right -->
-                        <div class="row align-items-center mb-50">
-                            <div class="col-md-6 order-md-2 mb-30">
-                                <div class="sid-service-detail-content">
-                                    <h2>Punctuality Guaranteed</h2>
+                        <div class="sid-service-detail-content my-5">
+                            <!-- Limo to BNA Section -->
+                            <div class="service-description-block mb-5">
+                                <h3>Nashville Limo Service to BNA</h3>
+                                <p>
+                                    Our <a class="internal-link" href="{{ route('home') }}"
+                                        wire:navigate>Nashville limo service </a> to BNA offers a luxurious and
+                                    reliable
+                                    way to travel
+                                    to the airport. We focus on providing a smooth and elegant experience that enhances
+                                    your
+                                    journey. Our chauffeurs arrive on time, assist with luggage, and ensure you enjoy a
+                                    comfortable ride in a well-maintained vehicle. We take pride in delivering a premium
+                                    experience for every passenger.
+                                </p>
+                                <p>
+                                    Choosing our Nashville limo service to BNA means choosing convenience and
+                                    sophistication.
+                                    We handle every detail so you can focus on your trip. Whether you are traveling for
+                                    business or leisure, our limo service ensures you reach the airport relaxed and on
+                                    schedule.
+                                    Our commitment to quality service makes us a trusted choice for airport
+                                    transportation in Nashville.
+                                </p>
+                            </div>
+
+                            <!-- Luxury Nashville Airport Limo Section -->
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                                <div class="col-md-6 order-1">
+                                    <div class="service-description-block">
+                                        <h3>Luxury Nashville Airport Limo Service</h3>
+                                        <p>
+                                            Our Nashville airport limo service delivers a first-class travel experience
+                                            for
+                                            those who value comfort and style. We provide high-end vehicles equipped
+                                            with
+                                            modern amenities to ensure a relaxing journey. Our <a
+                                                class="internal-link"
+                                                href="{{ route('chauffeur-service') }}" wire:navigate>professional
+                                                chauffeurs</a>
+                                            focus on safety and customer satisfaction, making your airport
+                                            transfer smooth and enjoyable from start to finish.
+                                        </p>
+                                        <p>
+                                            With our luxury Nashville airport limo service, you can enjoy a premium
+                                            travel
+                                            experience that stands out. We cater to individuals, families, and corporate
+                                            clients who expect excellence in every ride. Our service ensures that you
+                                            travel
+                                            in comfort while arriving at your destination on time, making your airport
+                                            journey effortless and enjoyable.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 order-2">
+                                    <img src="{{ asset('img/services-details/airport-details/luxury-nashvill-airport.webp') }}"
+                                        alt="Luxury Nashville Airport Limo Service" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                </div>
+                            </div>
+
+                            <!-- Airport Transfers Near Me Section -->
+                            <div class="service-description-block mb-5">
+                                <h3>Convenient Airport Transfers Near Me</h3>
+                                <p>
+                                    If you are searching for airport transfers near me, we provide quick and reliable
+                                    solutions tailored to your location. Our team ensures fast response times and
+                                    efficient
+                                    service so you never have to wait long for your ride. We focus on making airport
+                                    transportation simple and convenient for every customer.
+                                </p>
+                                <p>
+                                    Our airport transfer services prioritize reliability and ease of booking. Whether
+                                    you
+                                    need a last-minute ride or a scheduled pickup, we ensure your transportation is
+                                    handled
+                                    professionally. Our goal is to provide a seamless experience that allows you to
+                                    travel
+                                    without stress, making us a trusted option for airport transfers near you.
+                                </p>
+                            </div>
+
+                            <!-- BNA Luxury Limo Service Section -->
+                            <div class="bg-light p-4 my-5 rounded p-3 rounded" style="background-color: #f5f5f5">
+                                <div class="service-description-block">
+                                    <h3>BNA Luxury Limo Service for Premium Travel</h3>
                                     <p>
-                                        We monitor all arriving flights in real-time to ensure that your chauffeur is
-                                        there waiting for you, regardless of whether your flight is early or delayed.
-                                        Our meet-and-greet service takes the guesswork out of finding your ride.
+                                        Our BNA luxury limo service is designed for travelers who want the highest level
+                                        of
+                                        comfort and style. We offer premium vehicles that provide a smooth and quiet
+                                        ride,
+                                        allowing you to relax before or after your flight. Our chauffeurs deliver
+                                        professional service, ensuring your journey meets the highest standards.
                                     </p>
                                     <p>
-                                        Our diverse fleet of luxury sedans and SUVs is immaculately maintained,
-                                        providing a quiet and productive environment for business travelers or a
-                                        relaxing start to a vacation for families and individuals.
+                                        We focus on delivering a luxury experience that goes beyond transportation. Our
+                                        <a class="internal-link" href="{{ route('home') }}" wire:navigate>BNA
+                                            luxury limo service</a>  combines elegance, reliability, and convenience to
+                                        create a superior travel experience. Whether you are heading to an important
+                                        meeting
+                                        or returning home, we ensure your ride is comfortable and memorable.
                                     </p>
                                 </div>
                             </div>
-                            <div class="col-md-6 order-md-1 mb-30">
-                                <div class="sid-service-detail-image">
-                                    <img src="{{ asset('img/pics/about-sec-page.webp') }}" alt="Punctual Service"
-                                        width="660" height="440" class="img-fluid">
+
+                            <!-- 24/7 Airport Transportation Section -->
+                            <div class="row stretch-tablet align-items-center my-5">
+                                <div class="col-md-6 order-1 order-md-2">
+                                    <div class="service-description-block">
+                                        <h3>24/7 Airport Transportation in Nashville</h3>
+                                        <p>
+                                            We provide 24/7 airport transportation in Nashville to meet your travel
+                                            needs at any
+                                            time of day or night. Whether you have an early morning flight or a
+                                            late-night arrival,
+                                            our services are always available. We ensure timely pickups and drop-offs so
+                                            you never
+                                            have to worry about missing your flight.
+                                        </p>
+                                        <p>
+                                            Our round-the-clock airport transportation service offers flexibility and
+                                            reliability
+                                            for every traveler. We understand that travel schedules can change, and we
+                                            adapt to your
+                                            needs with ease. With our 24/7 availability, you can count on us to provide
+                                            dependable
+                                            airport transportation whenever you need it.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 order-2 order-md-1">
+                                    <img src="{{ asset('img/services-details/airport-details/247-airport-transportation-in-nashville.webp') }}"
+                                        alt="24/7 Airport Transportation in Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
-                        </div>
 
-                        <!-- Additional Paragraphs -->
-                        <div class="sid-service-extra-content mt-40">
-                            <h3>A Better Way to Travel</h3>
-                            <p>
-                                Skip the long taxi lines and the unpredictability of ride-share apps. With a pre-booked
-                                airport transfer from Nashville Airports Limo, you get the peace of mind that comes with
-                                knowing your high-end vehicle and professional driver are reserved exclusively for you.
-                            </p>
-                            <p>
-                                From the moment you land to the moment you reach your destination, our focus is on your
-                                safety, comfort, and satisfaction. We handle the luggage, navigate the traffic, and
-                                ensure you arrive on time and in style.
-                            </p>
+                            <!-- Safe and Reliable Airport Transportation Section -->
+                            <div class="service-description-block mb-5 p-3 rounded" style="background-color: #f5f5f5">
+                                <h3>Safe and Reliable Airport Transportation Services</h3>
+                                <p>
+                                    Safety and reliability are at the core of our airport transportation services. We
+                                    carefully select and train our drivers to ensure they provide professional and
+                                    secure
+                                    transportation. Our vehicles undergo regular maintenance to guarantee a safe and
+                                    smooth
+                                    ride for every passenger.
+                                </p>
+                                <p>
+                                    We take every step to ensure your journey is comfortable and worry-free. From timely
+                                    pickups to efficient routes, we focus on delivering a dependable service that meets
+                                    your
+                                    expectations. Our commitment to safety and reliability makes us a trusted provider
+                                    of
+                                    airport transportation in Nashville.
+                                </p>
+                            </div>
 
-                            <h3 class="mt-40">Serving All Major Areas in Middle Tennessee</h3>
-                            <p>
-                                While our expertise lies in airport arrivals and departures, we offer comprehensive
-                                transportation solutions throughout the entire Nashville metropolitan area and beyond.
-                                Whether you are heading to a Music Row studio, a corporate office in Brentwood, or a
-                                private estate in Franklin, we provide the luxury you deserve.
-                            </p>
+                            <!-- Easy Booking Section -->
+                            <div class="service-description-block">
+                                <div class="custom-heading my-5">
+                                    <h2>Easy Booking and Customer-Focused Service</h2>
+                                </div>
+                                <p>
+                                    We make <a class="internal-link" href="{{ route('book-online') }}" wire:navigate>booking airport transportation</a> simple and convenient for our customers.
+                                    Our user-friendly system allows you to schedule your ride quickly, ensuring a
+                                    hassle-free experience. Our team is always ready to assist you with any questions or
+                                    special requests, making your journey smooth from the beginning.
+                                </p>
+                                <p>
+                                    Our customer-focused approach ensures that every traveler receives personalized
+                                    service.
+                                    We listen to your needs and tailor our services to meet your expectations. Whether
+                                    you
+                                    need a luxury limo or an affordable ride, we provide solutions that make your
+                                    airport
+                                    transportation experience easy and enjoyable.
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Sidebar -->
-                <div class="col-lg-4 order-lg-2">
+                <div class="col-lg-4 order-1 order-lg-2 mb-5 mb-lg-0">
                     <livewire:components.services-sidebar />
                 </div>
             </div>
         </div>
     </div>
-
     <livewire:components.cta-section />
 </div>

@@ -259,12 +259,21 @@
         </div>
     </div>
 
-    <div class="page-content pt-50 pb-50" style="background-color: whi">
+    <div class="page-content pt-50 pb-50" style="background-color: white">
         <div class="container">
-            <div class="row text-center mb-50">
+            <div class="row text-center">
                 <div class="col-md-12">
-                    <div class="custom-heading02" style="font-size: 14px; margin-bottom: 20px">
-                        <h2 style="font-size: 36px; margin-bottom: 0 !important;">What Makes Us Different?</h2>
+                    <style>
+                        .custom-heading02-top:after {
+                            top: 0;
+                            bottom: auto;
+                        }
+                        .custom-heading02-top {
+                            padding-top: 10px;
+                        }
+                    </style>
+                    <div class="custom-heading02 mb-5 custom-heading02-top">
+                        <h2 class="mb-2">What Makes Us Different?</h2>
                     </div>
                 </div>
             </div>
@@ -417,5 +426,4 @@
     </div>
 
     <livewire:components.cta-section />
-
 </div>

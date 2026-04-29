@@ -215,6 +215,23 @@
             align-items: center !important
         }
 
+        @media (min-width: 768px) and (max-width: 991px) {
+            .align-items-md-stretch {
+                align-items: stretch !important
+            }
+        }
+
+        /* Custom Tablet-only Stretch */
+        @media (min-width: 768px) and (max-width: 991px) {
+            /* .stretch-tablet {
+                align-items: stretch !important;
+            }
+            .img-stretch-tablet {
+                height: 100% !important;
+                object-fit: cover !important;
+            } */
+        }
+
         .h-100 {
             height: 100% !important
         }

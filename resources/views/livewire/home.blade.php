@@ -38,7 +38,9 @@
                             href="tel:{{ config('site.contact_number_tel') }}">{{ config('site.contact_number')
                             }}</a>
                     </p>
-                    <p class="text-white">Nashville Airport Limo: Nashville’s Leading Luxury Car & Limo Service</p>
+                    <p class="lead slider-text-p" style="font-weight: 500 !important">
+                        Nashville Airport Limo: Nashville’s Leading Luxury Car & Limo Service
+                    </p>
                     <p class="lead slider-text-p" style="font-weight: 500 !important">
                         At Nashville Airport Limo, we provide premium transportation tailored for comfort, reliability,
                         and style. Whether you’re heading to the airport, attending a corporate event, exploring
@@ -196,38 +198,24 @@
                     transportation solutions designed for your lifestyle.
                 </p>
             </div>
+
+            <!-- FIXED ROW -->
             <div class="row pb-50">
+
+                <!-- SERVICE 1 -->
                 <div class="col-lg-4 col-md-6 col-sm-12 mb-20">
                     <div class="service-feature-box">
                         <div class="service-media">
-                            <img src="{{
-    asset(
-        'img/services/airport-transportation-414.webp'
-    )
-                                }}" srcset="{{
-    asset(
-        'img/services/airport-transportation-220.webp'
-    )
-                                }} 220w,
-                                {{
-    asset(
-        'img/services/airport-transportation-300.webp'
-    )
-                                }} 300w,
-                                {{
-    asset(
-        'img/services/airport-transportation-414.webp'
-    )
-                                }} 414w" sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414"
-                                height="248" decoding="async" wire:loading.remove alt="Airport Transfer"
-                                loading="lazy" />
+                            <img src="{{ asset('img/services/airport-transportation-414.webp') }}" srcset="{{ asset('img/services/airport-transportation-220.webp') }} 220w,
+                                     {{ asset('img/services/airport-transportation-300.webp') }} 300w,
+                                     {{ asset('img/services/airport-transportation-414.webp') }} 414w"
+                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414" height="248"
+                                decoding="async" wire:loading.remove alt="Airport Transfer" loading="lazy" />
                         </div>
-                        <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
                                 <h3>Airport Transportation</h3>
                             </div>
-                            <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
                                 Travel with peace of mind using our premium <b>Nashville airport transportation</b>. We
                                 specialize in seamless transfers to and from Nashville International Airport (BNA) and
@@ -242,57 +230,32 @@
                                 elegance and punctuality.
                             </p>
                             <br />
-                            <div class="row">
-                                <div class="col-md-12">
-                                    <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin"
-                                        style="float: left">
-                                        <span> Call Now </span>
-                                    </a>
-                                    <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
-                                        style="float: left; margin-left: 5px">
-                                        <span style="color: #8b6914">
-                                            Book Now
-                                        </span>
-                                    </a>
-                                </div>
+                            <div class="d-flex gap-2 mt-20">
+                                <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent">
+                                    <span style="color: #8b6914"> Book Now </span>
+                                </a>
+                                <a wire:navigate href="{{ route('airport-transportation') }}" class="btn btn-bin">
+                                    <span> Read More </span>
+                                </a>
                             </div>
                         </div>
-                        <!-- .service-body end -->
                     </div>
-                    <!-- .service-feature-box-end -->
                 </div>
-                <!-- .col-md-6 end -->
+
+                <!-- SERVICE 2 -->
                 <div class="col-lg-4 col-md-6 col-sm-12 mb-20">
                     <div class="service-feature-box">
                         <div class="service-media">
-                            <img src="{{
-    asset(
-        'img/services/corporate-transportation-414.webp'
-    )
-                                }}" srcset="{{
-    asset(
-        'img/services/corporate-transportation-220.webp'
-    )
-                                }} 220w,
-                                {{
-    asset(
-        'img/services/corporate-transportation-300.webp'
-    )
-                                }} 300w,
-                                {{
-    asset(
-        'img/services/corporate-transportation-414.webp'
-    )
-                                }} 414w" sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414"
-                                height="248" decoding="async" wire:loading.remove alt="corporate transportation"
-                                loading="lazy" />
+                            <img src="{{ asset('img/services/corporate-transportation-414.webp') }}" srcset="{{ asset('img/services/corporate-transportation-220.webp') }} 220w,
+                                     {{ asset('img/services/corporate-transportation-300.webp') }} 300w,
+                                     {{ asset('img/services/corporate-transportation-414.webp') }} 414w"
+                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414" height="248"
+                                decoding="async" wire:loading.remove alt="corporate transportation" loading="lazy" />
                         </div>
-                        <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
                                 <h3>Corporate transportation</h3>
                             </div>
-                            <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
                                 For those who require the ultimate in flexibility, our <b>hourly chauffeur services</b>
                                 in Nashville, Franklin, and Brentwood are the perfect solution. This service is designed
@@ -307,57 +270,32 @@
                                 and comfortable environment.
                             </p>
                             <br />
-                            <div class="row">
-                                <div class="col-md-12">
-                                    <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin"
-                                        style="float: left">
-                                        <span> Call Now </span>
-                                    </a>
-                                    <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
-                                        style="float: left; margin-left: 5px">
-                                        <span style="color: #8b6914">
-                                            Book Now
-                                        </span>
-                                    </a>
-                                </div>
+                            <div class="d-flex gap-2 mt-20">
+                                <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent">
+                                    <span style="color: #8b6914"> Book Now </span>
+                                </a>
+                                <a wire:navigate href="{{ route('corporate-transportation') }}" class="btn btn-bin">
+                                    <span> Read More </span>
+                                </a>
                             </div>
                         </div>
-                        <!-- .service-body end -->
                     </div>
-                    <!-- .service-feature-box-end -->
                 </div>
-                <!-- .col-md-6 end -->
 
+                <!-- SERVICE 3 -->
                 <div class="col-lg-4 col-md-6 col-sm-12 mb-20">
                     <div class="service-feature-box">
                         <div class="service-media">
-                            <img src="{{
-    asset(
-        'img/services/wedding-limo-414.webp'
-    )
-                                }}" srcset="{{
-    asset(
-        'img/services/wedding-limo-220.webp'
-    )
-                                }} 220w,
-                                {{
-    asset(
-        'img/services/wedding-limo-300.webp'
-    )
-                                }} 300w,
-                                {{
-    asset(
-        'img/services/wedding-limo-414.webp'
-    )
-                                }} 414w" sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414"
-                                height="248" decoding="async" wire:loading.remove alt="wedding limo" loading="lazy" />
+                            <img src="{{ asset('img/services/wedding-limo-414.webp') }}" srcset="{{ asset('img/services/wedding-limo-220.webp') }} 220w,
+                                     {{ asset('img/services/wedding-limo-300.webp') }} 300w,
+                                     {{ asset('img/services/wedding-limo-414.webp') }} 414w"
+                                sizes="(max-width: 767px) 100vw, (max-width: 991px) 50vw, 33vw" width="414" height="248"
+                                decoding="async" wire:loading.remove alt="wedding limo" loading="lazy" />
                         </div>
-                        <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
                                 <h3>Wedding limo</h3>
                             </div>
-                            <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
                                 Make your big day truly unforgettable with our <b>Nashville wedding limo</b> services.
                                 We provide elegant transportation solutions tailored specifically to the needs of bridal
@@ -371,36 +309,27 @@
                                 committed to making your celebration seamless and stylish.
                             </p>
                             <br />
-                            <div class="row">
-                                <div class="col-md-12">
-                                    <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin"
-                                        style="float: left">
-                                        <span> Call Now </span>
-                                    </a>
-                                    <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
-                                        style="float: left; margin-left: 5px">
-                                        <span style="color: #8b6914">
-                                            Book Now
-                                        </span>
-                                    </a>
-                                </div>
+                            <div class="d-flex gap-2 mt-20">
+                                <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent">
+                                    <span style="color: #8b6914"> Book Now </span>
+                                </a>
+                                <a wire:navigate href="{{ route('wedding-limo') }}" class="btn btn-bin">
+                                    <span> Read More </span>
+                                </a>
                             </div>
                         </div>
-                        <!-- .service-body end -->
                     </div>
-                    <!-- .service-feature-box-end -->
                 </div>
-                <!-- .col-md-6 end -->
-            </div>
-            <!-- .row end -->
+
+            </div> <!-- row end -->
+
             <div class="d-flex justify-content-center">
                 <a wire:navigate href="{{ route('our-services') }}" class="btn btn-bin btn-yellow"
                     style="float: left; margin-left: 5px">
-                    <span>
-                        Explore More Services
-                    </span>
+                    <span>Explore More Services</span>
                 </a>
             </div>
+
         </div>
     </section>
 
