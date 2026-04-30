@@ -44,7 +44,8 @@
                                 Premium Transportation Services
                             </h2>
                             <p>
-                                At <b>Nashville Airports Limo</b>, we specialize in providing elite ground transportation
+                                At <b>Nashville Airports Limo</b>, we specialize in providing elite ground
+                                transportation
                                 results across the Middle Tennessee region. Whether you are traveling for business,
                                 coordinating a special event, or simply need a refined airport transfer, our team is
                                 dedicated to delivering a seamless, elegant, and worry-free experience.
@@ -52,7 +53,8 @@
                             <p>
                                 We proudly serve Nashville, Franklin, Brentwood, Murfreesboro, Hendersonville, and the
                                 surrounding areas. Our fleet of contemporary, well-appointed vehicles and professional
-                                chauffeurs stands ready to accommodate the diverse needs of families, business groups, and
+                                chauffeurs stands ready to accommodate the diverse needs of families, business groups,
+                                and
                                 solo travelers alike.
                             </p>
                         </div>
@@ -75,13 +77,12 @@
                                         Specializing in Nashville International Airport (BNA) and regional hubs.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}"
-                                            class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('airport-transportation') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -104,12 +105,12 @@
                                         their time and comfort above all else.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('corporate-transportation') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -132,40 +133,12 @@
                                         sophistication for all your business travel requirements in Nashville.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('wedding-limo') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Service Card 4 -->
-                        <div class="col-12 col-md-6 col-lg-4 mb-30">
-                            <div class="service-feature-box">
-                                <div class="service-media">
-                                    <img src="{{ asset('img/services/prom-limo.webp') }}"
-                                        alt="Cruise Port Transfers" width="414" height="248" />
-                                </div>
-                                <div class="service-body">
-                                    <div class="custom-heading">
-                                        <h3>Prom Limo</h3>
-                                    </div>
-                                    <p class="sub-p-font-size1">
-                                        Premium <b>Nashville prom limo</b> services. Arrive in style and safety with our
-                                        dedicated chauffeur team for your special night.
-                                    </p>
-                                    <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
-                                        </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
-                                            class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -189,12 +162,12 @@
                                         across Middle Tennessee.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('shuttle-services') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -218,12 +191,12 @@
                                         or dynamic itineraries.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('hourly-limo') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -247,12 +220,12 @@
                                         entire group.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('bachelor-parties') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -263,8 +236,8 @@
                         <div class="col-12 col-md-6 col-lg-4 mb-30">
                             <div class="service-feature-box">
                                 <div class="service-media">
-                                    <img src="{{ asset('img/services/prom-limo.webp') }}"
-                                        alt="Nashville Prom Limo" width="414" height="248" />
+                                    <img src="{{ asset('img/services/prom-limo.webp') }}" alt="Nashville Prom Limo"
+                                        width="414" height="248" />
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
@@ -276,12 +249,12 @@
                                         glamorous experience.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('prom-limo') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -305,12 +278,12 @@
                                         countryside.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a href="tel:{{ config('site.contact_number_tel') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914">Call Now</span>
                                         </a>
                                     </div>
                                 </div>
@@ -334,12 +307,12 @@
                                         professional coordination.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('funeral-transportation') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -355,19 +328,21 @@
                                 </div>
                                 <div class="service-body">
                                     <div class="custom-heading">
-                                        <h3>Sports Events Transortation</h3>
+                                        <h3>Sports Events Transportation</h3>
                                     </div>
                                     <p class="sub-p-font-size1">
-                                        Skip the parking hassle with our <b>Nashville sports events transportation</b>.
-                                        Arrive at Nissan Stadium or Bridgestone Arena like a VIP and focus on the game.
+                                        Arrive in style for any game or match with our <b>Nashville sports
+                                            events</b> transportation. Cheer on the Titans, Predators, or Vanderbilt
+                                        without the hassle of parking and traffic. Our reliable chauffeurs ensure you
+                                        reach your destination on time, every time.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('sports-events') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -391,12 +366,12 @@
                                         your celebration.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('special-occasions') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -420,12 +395,12 @@
                                         chauffeur.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('tours-and-sightseeing') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -449,12 +424,12 @@
                                         resorts.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('hotel-transportation') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -478,12 +453,12 @@
                                         for every passenger.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin">
-                                            <span> Call Now </span>
+                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                            <span> Book Now </span>
                                         </a>
-                                        <a wire:navigate href="{{ route('book-online') }}"
+                                        <a wire:navigate href="{{ route('chauffeur-service') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914"> Book Now </span>
+                                            <span style="color: #8b6914"> Read More </span>
                                         </a>
                                     </div>
                                 </div>
@@ -497,5 +472,3 @@
 
     <livewire:components.cta-section />
 </div>
-
-

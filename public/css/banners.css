@@ -1,0 +1,49 @@
+/* Service Page Banners */
+.service-banner {
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    min-height: 400px; /* Adjust as needed */
+    display: flex;
+    align-items: center;
+}
+
+.banner-airport-transportation {
+    background-image: url('../img/services-banners/airport-transportation.webp');
+}
+.banner-bachelor-parties {
+    background-image: url('../img/services-banners/bachelor-parties.webp');
+}
+.banner-chauffeur-service {
+    background-image: url('../img/services-banners/chauffeur-service.webp');
+}
+.banner-corporate-transportation {
+    background-image: url('../img/services-banners/corporate-transportation.webp');
+}
+.banner-funeral-transportation {
+    background-image: url('../img/services-banners/funeral-transportation.webp');
+}
+.banner-hotel-transportation {
+    background-image: url('../img/services-banners/hotel-transportation.webp');
+}
+.banner-hourly-limo {
+    background-image: url('../img/services-banners/hourly-limo.webp');
+}
+.banner-prom-limo {
+    background-image: url('../img/services-banners/prom-limo.webp');
+}
+.banner-shuttle-services {
+    background-image: url('../img/services-banners/shuttle-services.webp');
+}
+.banner-special-occasion {
+    background-image: url('../img/services-banners/special-occasion.webp');
+}
+.banner-sports-events {
+    background-image: url('../img/services-banners/sports-events.webp');
+}
+.banner-tours-and-sightseeing {
+    background-image: url('../img/services-banners/tours-sightseeing.webp');
+}
+.banner-wedding-limo {
+    background-image: url('../img/services-banners/wedding-limo.webp');
+}

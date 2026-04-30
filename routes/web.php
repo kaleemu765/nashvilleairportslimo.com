@@ -1,5 +1,4 @@
 <?php
-
 use App\Livewire\About;
 use App\Livewire\Book;
 use App\Livewire\Fleet;
@@ -10,6 +9,18 @@ use App\Livewire\Contact;
 
 // Services
 use App\Livewire\Services\AirportTransportation;
+use App\Livewire\Services\BachelorParties;
+use App\Livewire\Services\ChauffeurService;
+use App\Livewire\Services\CorporateTransportation;
+use App\Livewire\Services\FuneralTransportation;
+use App\Livewire\Services\HotelTransportation;
+use App\Livewire\Services\HourlyLimo;
+use App\Livewire\Services\PromLimo;
+use App\Livewire\Services\ShuttleServices;
+use App\Livewire\Services\SpecialOccasion;
+use App\Livewire\Services\SportsEvents;
+use App\Livewire\Services\ToursAndSightseeing;
+use App\Livewire\Services\WeddingLimo;
 
 Route::get('/', Home::class)->name('home');
 Route::get('about-us', About::class)->name('about-us');
@@ -20,4 +31,16 @@ Route::get('blogs', Blogs::class)->name('blogs');
 Route::get('contact-us', Contact::class)->name('contact-us');
 
 // Services
-Route::get('airport-transportation', AirportTransportation::class)->name('airport-transportation');
+Route::get('our-services/airport-transportation', AirportTransportation::class)->name('airport-transportation');
+Route::get('our-services/shuttle-services', ShuttleServices::class)->name('shuttle-services');
+Route::get('our-services/hourly-limo-service', HourlyLimo::class)->name('hourly-limo');
+Route::get('our-services/bachelor-parties', BachelorParties::class)->name('bachelor-parties');
+Route::get('our-services/wedding-limo', WeddingLimo::class)->name('wedding-limo');
+Route::get('our-services/prom-limo', PromLimo::class)->name('prom-limo');
+Route::get('our-services/funeral-transportation', FuneralTransportation::class)->name('funeral-transportation');
+Route::get('our-services/sports-events', SportsEvents::class)->name('sports-events');
+Route::get('our-services/special-occasions', SpecialOccasion::class)->name('special-occasions');
+Route::get('our-services/tours-and-sightseeing', ToursAndSightseeing::class)->name('tours-and-sightseeing');
+Route::get('our-services/corporate-transportation', CorporateTransportation::class)->name('corporate-transportation');
+Route::get('our-services/hotel-transportation', HotelTransportation::class)->name('hotel-transportation');
+Route::get('our-services/chauffeur-service', ChauffeurService::class)->name('chauffeur-service');

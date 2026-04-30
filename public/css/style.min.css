@@ -5673,3 +5673,12 @@ body.loaded #preloader {
 .carousel-caption {
     z-index: 2;
 }
+.pad{
+    padding: 15px 5px;
+}
+.internal-link {
+    text-decoration: none;
+    color: #d7ac63;
+    font-weight: 600;
+    font-size: 18px;
+}

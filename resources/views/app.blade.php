@@ -852,6 +852,8 @@
         <link rel="stylesheet" href="{{ asset('css/style.min.css') }}" />
     </noscript>
 
+    <link rel="stylesheet" href="{{ asset('css/banners.css') }}" />
+
     {{-- Deferred: icons and theme colours not needed for above-the-fold render --}}
     <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
         as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin />

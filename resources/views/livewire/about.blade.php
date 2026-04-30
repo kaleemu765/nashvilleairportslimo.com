@@ -28,12 +28,12 @@
                 <!-- About Us Section -->
                 <div class="col-md-6">
                     <div class="custom-heading" style="margin-top: 20px;">
-                        <h2>About Florida Airport Limo</h2>
+                        <h2>About Nashville Airport Limo</h2>
                         <h3>Nashville’s Trusted Limo & Chauffeur Service</h3>
                     </div>
 
                     <p class="sub-p-font-size1">
-                        At Florida Airport Limo, we are proud to provide reliable, professional, and premium limo
+                        At Nashville Airport Limo, we are proud to provide reliable, professional, and premium limo
                         service in Nashville, TN. Our mission is simple: to deliver luxury transportation with comfort,
                         punctuality, and exceptional customer care.
                     </p>
@@ -103,7 +103,7 @@
                     </div>
 
                     <p class="sub-p-font-size1">
-                        Florida Airport Limo was built on a commitment to professionalism and reliability. We understand
+                        Nashville Airport Limo was built on a commitment to professionalism and reliability. We understand
                         that transportation is more than just getting from one place to another; it’s about arriving on
                         time, feeling comfortable, and experiencing service you can trust.
                     </p>

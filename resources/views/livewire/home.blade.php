@@ -242,19 +242,14 @@
                                 elegance and punctuality.
                             </p>
                             <br />
-                            <div class="row">
-                                <div class="col-md-12">
-                                    <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin"
-                                        style="float: left">
-                                        <span> Call Now </span>
-                                    </a>
-                                    <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
-                                        style="float: left; margin-left: 5px">
-                                        <span style="color: #8b6914">
-                                            Book Now
-                                        </span>
-                                    </a>
-                                </div>
+                            <div class="d-flex gap-2 mt-20">
+                                <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                    <span> Book Now </span>
+                                </a>
+                                <a wire:navigate href="{{ route('airport-transportation') }}"
+                                    class="btn btn-bin-transparent">
+                                    <span style="color: #8b6914"> Read More </span>
+                                </a>
                             </div>
                         </div>
                         <!-- .service-body end -->
@@ -307,19 +302,14 @@
                                 and comfortable environment.
                             </p>
                             <br />
-                            <div class="row">
-                                <div class="col-md-12">
-                                    <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin"
-                                        style="float: left">
-                                        <span> Call Now </span>
-                                    </a>
-                                    <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
-                                        style="float: left; margin-left: 5px">
-                                        <span style="color: #8b6914">
-                                            Book Now
-                                        </span>
-                                    </a>
-                                </div>
+                            <div class="d-flex gap-2 mt-20">
+                                <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                    <span> Book Now </span>
+                                </a>
+                                <a wire:navigate href="{{ route('corporate-transportation') }}"
+                                    class="btn btn-bin-transparent">
+                                    <span style="color: #8b6914"> Read More </span>
+                                </a>
                             </div>
                         </div>
                         <!-- .service-body end -->
@@ -371,19 +361,14 @@
                                 committed to making your celebration seamless and stylish.
                             </p>
                             <br />
-                            <div class="row">
-                                <div class="col-md-12">
-                                    <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin"
-                                        style="float: left">
-                                        <span> Call Now </span>
-                                    </a>
-                                    <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
-                                        style="float: left; margin-left: 5px">
-                                        <span style="color: #8b6914">
-                                            Book Now
-                                        </span>
-                                    </a>
-                                </div>
+                            <div class="d-flex gap-2 mt-20">
+                                <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                    <span> Book Now </span>
+                                </a>
+                                <a wire:navigate href="{{ route('wedding-limo') }}"
+                                    class="btn btn-bin-transparent">
+                                    <span style="color: #8b6914"> Read More </span>
+                                </a>
                             </div>
                         </div>
                         <!-- .service-body end -->
