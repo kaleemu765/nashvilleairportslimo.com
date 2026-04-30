@@ -41,19 +41,15 @@
                             <h3>Our Services</h3>
                         </div>
                         <ul style="color: white;">
-                            <li><a wire:navigate href="{{ route('airport-transportation') }}">Airport Transportation</a></li>
-                            <li><a wire:navigate href="{{ route('corporate-transportation') }}">Corporate Transportation</a></li>
-                            <li><a wire:navigate href="{{ route('shuttle-services') }}">Shuttle Services</a></li>
-                            <li><a wire:navigate href="{{ route('wedding-limo') }}">Wedding Limo</a></li>
-                            <li><a wire:navigate href="{{ route('prom-limo') }}">Prom Limo</a></li>
-                            <li><a wire:navigate href="{{ route('bachelor-parties') }}">Bachelor Parties</a></li>
-                            <li><a wire:navigate href="{{ route('hourly-limo') }}">Hourly Limo</a></li>
-                            <li><a wire:navigate href="{{ route('special-occasions') }}">Special Occasions</a></li>
-                            <li><a wire:navigate href="{{ route('tours-and-sightseeing') }}">Tours & Sightseeing</a></li>
-                            <li><a wire:navigate href="{{ route('funeral-transportation') }}">Funeral Transportation</a></li>
-                            <li><a wire:navigate href="{{ route('sports-events') }}">Sports Events</a></li>
-                            <li><a wire:navigate href="{{ route('hotel-transportation') }}">Hotel Transportation</a></li>
-                            <li><a wire:navigate href="{{ route('chauffeur-service') }}">Chauffeur Service</a></li>
+                            <li><a wire:navigate href="#">Airport Transportation</a></li>
+                            <li><a wire:navigate href="#">Corporate Transportation</a></li>
+                            <li><a wire:navigate href="#">Wedding Limo</a></li>
+                            <li><a wire:navigate href="#">Prom Limo</a></li>
+                            <li><a wire:navigate href="#">Wine Tours</a></li>
+                            <li><a wire:navigate href="#">Funeral Transportation</a></li>
+                            <li><a wire:navigate href="#">Sports Events Transportation</a></li>
+                            <li><a wire:navigate href="#">Special Occasions Limo</a></li>
+                            <li><a wire:navigate href="#">Tours & Sightseeing</a></li>
                         </ul>
                     </div>
                 </div>
