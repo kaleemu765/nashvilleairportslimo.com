@@ -30,7 +30,6 @@ Route::get('our-services', Services::class)->name('our-services');
 Route::get('our-fleet', Fleet::class)->name('our-fleet');
 Route::get('blogs', Blogs::class)->name('blogs');
 Route::get('contact-us', Contact::class)->name('contact-us');
-Route::get('sports-events', SportsEvents::class)->name('sports-events');
 
 
 // Services
