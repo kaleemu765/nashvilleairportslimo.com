@@ -1,5 +1,5 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top pt-bkg09">
+    <div class="page-title-style01 page-title-negative-top service-banner banner-funeral-transportation">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -68,7 +68,7 @@
                                 </div>
                             </div>
                             <div class="col-md-6">
-                                <img src="{{ asset('img/services-details/funeral-tranportation/nashville-funeral-limo-service.webp') }}"
+                                <img src="{{ asset('img/services-details/funeral-tranportation/nashville-funeral.webp') }}"
                                     alt="Nashville Funeral Transportation"
                                     class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
@@ -78,7 +78,7 @@
                         <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
                             style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
-                                <img src="{{ asset('img/services-details/funeral-tranportation/book-funeral-limousine.webp') }}"
+                                <img src="{{ asset('img/services-details/funeral-tranportation/book-funeral.webp') }}"
                                     alt="Funeral Limousine Nashville"
                                     class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
@@ -163,7 +163,7 @@
                                     </div>
                                 </div>
                                 <div class="col-md-6 order-2">
-                                    <img src="{{ asset('img/services-details/funeral-tranportation/same-day-funeral-transportation.webp') }}"
+                                    <img src="{{ asset('img/services-details/funeral-tranportation/same-day.webp') }}"
                                         alt="reliable airport shuttle"
                                         class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>

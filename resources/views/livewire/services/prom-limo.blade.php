@@ -1,5 +1,5 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top pt-bkg09">
+    <div class="page-title-style01 page-title-negative-top service-banner banner-prom-limo">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -44,12 +44,12 @@
                                     <div class="service-description-block">
                                         <h3>Make Your Prom Night Unforgettable</h3>
                                         <p>
-                                            Prom night is one of the most exciting events for students, and our prom
-                                            limo services in Nashville are designed to make it truly unforgettable. At
-                                            Nashville Airport Limo, we provide stylish and comfortable transportation
-                                            that ensures you arrive at your event in elegance. Whether you’re traveling
-                                            solo, with a date, or in a group, our services add a touch of luxury to your
-                                            special night.
+                                            Prom night is one of the most exciting events for students, and our <a wire:navigate class="internal-link" href="{{ route('home') }}">prom
+                                            limo services in Nashville</a> are designed to make it truly
+                                            unforgettable. At Nashville Airport Limo, we provide stylish and comfortable
+                                            transportation that ensures you arrive at your event in elegance. Whether
+                                            you’re traveling solo, with a date, or in a group, our services add a touch
+                                            of luxury to your special night.
                                         </p>
                                         <p>
                                             Our prom transportation Nashville services focus on safety, punctuality, and
@@ -63,15 +63,18 @@
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('img/services-details/prom-limo/make-your-prom.webp') }}"
-                                    alt="Prom Limo Experience Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Prom Limo Experience Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                         </div>
 
                         <!-- Safe Transportation Section -->
-                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                            style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
                                 <img src="{{ asset('img/services-details/prom-limo/safe-and-reliable.webp') }}"
-                                    alt="Safe Prom Transportation Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Safe Prom Transportation Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                             <div class="col-md-6 order-1 order-md-2">
                                 <div class="sid-service-detail-content">
@@ -86,9 +89,12 @@
                                             inspected and well-maintained.
                                         </p>
                                         <p>
-                                            Our chauffeur service for prom offers peace of mind for both students and
+                                            Our <a class="internal-link" href="{{ route('chauffeur-service') }}"
+                                                wire:navigate>chauffeur service for prom</a> offers peace of mind for both students and
                                             parents. We ensure timely pickups and drop-offs, helping you stay on
-                                            schedule throughout the evening. With our prom car service Nashville, you
+                                            schedule throughout the evening. With our <a class="internal-link"
+                                                href="{{ route('hourly-limo') }}" wire:navigate>prom hourly car service
+                                                Nashville</a>, you
                                             can focus on enjoying your prom while we handle all your transportation
                                             needs with care and professionalism.
                                         </p>
@@ -98,7 +104,9 @@
                         </div>
 
                         <div class="sid-service-detail-content my-5">
-                            <div class="custom-heading"><h2>Luxury Fleet for Prom Transportation</h2></div>
+                            <div class="custom-heading">
+                                <h2>Luxury Fleet for Prom Transportation</h2>
+                            </div>
                             <!-- Luxury Fleet Section -->
                             <div class="service-description-block mb-5">
                                 <h3> Travel in Style and Comfort</h3>
@@ -118,7 +126,8 @@
                             </div>
 
                             <!-- Group Transportation Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <h3>Perfect for Groups and Friends
@@ -144,7 +153,8 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/prom-limo/perfect-for-groups.webp') }}"
-                                        alt="Prom Group Limo Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Prom Group Limo Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -210,8 +220,9 @@
                                     </div>
                                 </div>
                                 <div class="col-md-6 order-2 order-md-1">
-                                    <img src="{{ asset('img/services-details/prom-limo/experienced-and-friendly-drivers.webp') }}"
-                                        alt="Professional Prom Chauffeur Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    <img src="{{ asset('img/services-details/prom-limo/experienced.webp') }}"
+                                        alt="Professional Prom Chauffeur Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -236,7 +247,8 @@
                                 <h2>Why Choose Nashville Airport Limo for Prom Limo Services</h2>
                             </div>
                             <!-- Why Choose Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <h3>Trusted and Reliable Service
@@ -255,8 +267,9 @@
                                     </div>
                                 </div>
                                 <div class="col-md-6 order-2">
-                                    <img src="{{ asset('img/services-details/prom-limo/trusted-and-reliable-service.webp') }}"
-                                        alt="Trusted Prom Limo Service" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    <img src="{{ asset('img/services-details/prom-limo/trusted.webp') }}"
+                                        alt="Trusted Prom Limo Service"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -280,8 +293,9 @@
                                     </div>
                                 </div>
                                 <div class="col-md-6 order-2 order-md-1">
-                                    <img src="{{ asset('img/services-details/prom-limo/luxury-safety-and-convenience.webp') }}"
-                                        alt="Premium Prom Night Transportation" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    <img src="{{ asset('img/services-details/prom-limo/luxury-safety.webp') }}"
+                                        alt="Premium Prom Night Transportation"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -300,14 +314,16 @@
                                                 data-bs-toggle="collapse" data-bs-target="#collapseOne"
                                                 aria-expanded="true" aria-controls="collapseOne"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">Are prom limo services safe for students?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">Are prom limo services safe
+                                                    for students?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseOne" class="accordion-collapse collapse show"
                                             aria-labelledby="headingOne" data-bs-parent="#shuttleFaq">
                                             <div class="accordion-body py-3 px-4 bg-white"
                                                 style="line-height: 1.8; color: #666;">
-                                                <p>Yes, our services prioritize safety with trained chauffeurs and well-maintained vehicles.
+                                                <p>Yes, our services prioritize safety with trained chauffeurs and
+                                                    well-maintained vehicles.
                                                 </p>
                                             </div>
                                         </div>
@@ -320,7 +336,8 @@
                                                 type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo"
                                                 aria-expanded="false" aria-controls="collapseTwo"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">Can parents track or contact the driver?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">Can parents track or contact
+                                                    the driver?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseTwo" class="accordion-collapse collapse"
@@ -339,14 +356,16 @@
                                                 type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree"
                                                 aria-expanded="false" aria-controls="collapseThree"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">Do you offer group transportation for prom?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">Do you offer group
+                                                    transportation for prom?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseThree" class="accordion-collapse collapse"
                                             aria-labelledby="headingThree" data-bs-parent="#shuttleFaq">
                                             <div class="accordion-body py-3 px-4 bg-white"
                                                 style="line-height: 1.8; color: #666;">
-                                                <p class="mb-2">Yes, we have vehicles that can accommodate groups of students.</p>
+                                                <p class="mb-2">Yes, we have vehicles that can accommodate groups of
+                                                    students.</p>
                                             </div>
                                         </div>
                                     </div>
@@ -358,14 +377,16 @@
                                                 type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour"
                                                 aria-expanded="false" aria-controls="collapseFour"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">Do you provide airport transportation for prom attendees?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">Do you provide airport
+                                                    transportation for prom attendees?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseFour" class="accordion-collapse collapse"
                                             aria-labelledby="headingFour" data-bs-parent="#shuttleFaq">
                                             <div class="accordion-body py-3 px-4 bg-white"
                                                 style="line-height: 1.8; color: #666;">
-                                                <p class="mb-2">Yes, we offer airport transportation Nashville services for out-of-town guests.</p>
+                                                <p class="mb-2">Yes, we offer airport transportation Nashville services
+                                                    for out-of-town guests.</p>
                                             </div>
                                         </div>
                                     </div>
@@ -377,14 +398,16 @@
                                                 type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive"
                                                 aria-expanded="false" aria-controls="collapseFive"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">How early should I book prom limo services?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">How early should I book prom
+                                                    limo services?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseFive" class="accordion-collapse collapse"
                                             aria-labelledby="headingFive" data-bs-parent="#shuttleFaq">
                                             <div class="accordion-body py-3 px-4 bg-white"
                                                 style="line-height: 1.8; color: #666;">
-                                                <p class="mb-2">It’s recommended to book in advance to ensure availability.</p>
+                                                <p class="mb-2">It’s recommended to book in advance to ensure
+                                                    availability.</p>
                                             </div>
                                         </div>
                                     </div>
