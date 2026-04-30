@@ -1,5 +1,5 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top pt-bkg09">
+    <div class="page-title-style01 page-title-negative-top pt-bkg-sports">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -15,7 +15,7 @@
                                 <a class="text-yellow" wire:navigate href="{{ route('home') }}">Home</a>
                             </li>
                             <span>/</span>
-                            <li class="breadcrum-list">
+                            <li class="breadcrum-list"> 
                                 <a class="text-yellow" wire:navigate href="{{ route('our-services') }}">Services</a>
                             </li>
                             <span>/</span>
@@ -68,15 +68,18 @@
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('img/services-details/sports-events/nashville-sports.webp') }}"
-                                    alt="Nashville Sports Event Limo Service" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Nashville Sports Event Limo Service"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                         </div>
 
                         <!-- Sports Games Booking Section -->
-                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                            style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
                                 <img src="{{ asset('img/services-details/sports-events/book-limo.webp') }}"
-                                    alt="Sports Game Limo Booking Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Sports Game Limo Booking Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                             <div class="col-md-6 order-1 order-md-2">
                                 <div class="sid-service-detail-content">
@@ -131,7 +134,8 @@
                             </div>
 
                             <!-- Luxury Limo to Games Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -157,7 +161,8 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/sports-events/luxury-limo.webp') }}"
-                                        alt="Luxury Game Day Limo Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Luxury Game Day Limo Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -184,7 +189,8 @@
                             </div>
 
                             <!-- Affordable Sports Event Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -211,7 +217,8 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/sports-events/affordable-sports.webp') }}"
-                                        alt="Affordable Sports Limo Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Affordable Sports Limo Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 

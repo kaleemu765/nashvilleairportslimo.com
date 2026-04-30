@@ -24,9 +24,9 @@
 
     <link rel="shortcut icon" type="image/jpeg" href="{{ asset('img/favicon.png') }}" />
     @php
-    $canonicalUrl = url()->current();
-    // Remove trailing slash from all URLs
-    $canonicalUrl = rtrim($canonicalUrl, '/');
+        $canonicalUrl = url()->current();
+        // Remove trailing slash from all URLs
+        $canonicalUrl = rtrim($canonicalUrl, '/');
     @endphp
     <link rel="canonical" href="{{ $canonicalUrl }}" />
 
@@ -841,6 +841,98 @@
                 position: relative
             }
         }
+
+        /* Banner Background Classes */
+        .pt-bkg-airport {
+            background-image: url('/img/services-banners/airport-transportation.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-bachelor {
+            background-image: url('/img/services-banners/bachelor-parties.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-chauffeur {
+            background-image: url('/img/services-banners/chauffeur-service.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-corporate {
+            background-image: url('/img/services-banners/corporate-transportation.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-funeral {
+            background-image: url('/img/services-banners/funeral-transportation.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-hotel {
+            background-image: url('/img/services-banners/hotel-transportation.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-hourly {
+            background-image: url('/img/services-banners/hourly-limo.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-prom {
+            background-image: url('/img/services-banners/prom-limo.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-shuttle {
+            background-image: url('/img/services-banners/shuttle-services.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-special {
+            background-image: url('/img/services-banners/special-occasion.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-sports {
+            background-image: url('/img/services-banners/sports-events.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-tours {
+            background-image: url('/img/services-banners/tours-sightseeing.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .pt-bkg-wedding {
+            background-image: url('/img/services-banners/wedding-limo.webp');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
     </style>
 
     {{-- Google Fonts: non-blocking --}}
@@ -951,36 +1043,36 @@
     </style>
 
     @if (app()->isProduction())
-    <script type="text/javascript">
-        window.$crisp = [];
-        window.CRISP_WEBSITE_ID = "814f8504-23dc-44c4-b98c-87c1ac90f482";
+        <script type="text/javascript">
+            window.$crisp = [];
+            window.CRISP_WEBSITE_ID = "814f8504-23dc-44c4-b98c-87c1ac90f482";
 
-        (function () {
-            let crispLoaded = false;
+            (function () {
+                let crispLoaded = false;
 
-            function loadCrisp() {
-                if (crispLoaded) return;
-                crispLoaded = true;
+                function loadCrisp() {
+                    if (crispLoaded) return;
+                    crispLoaded = true;
 
-                const s = document.createElement("script");
-                s.src = "https://client.crisp.chat/l.js";
-                s.async = true;
-                document.head.appendChild(s);
-            }
+                    const s = document.createElement("script");
+                    s.src = "https://client.crisp.chat/l.js";
+                    s.async = true;
+                    document.head.appendChild(s);
+                }
 
-            const triggerEvents = ["pointerdown", "keydown", "touchstart", "scroll"];
-            const loadOnce = () => {
-                loadCrisp();
-                triggerEvents.forEach((evt) => window.removeEventListener(evt, loadOnce, listenerOptions));
-            };
-            const listenerOptions = { passive: true, once: true };
+                const triggerEvents = ["pointerdown", "keydown", "touchstart", "scroll"];
+                const loadOnce = () => {
+                    loadCrisp();
+                    triggerEvents.forEach((evt) => window.removeEventListener(evt, loadOnce, listenerOptions));
+                };
+                const listenerOptions = { passive: true, once: true };
 
-            triggerEvents.forEach((evt) => window.addEventListener(evt, loadOnce, listenerOptions));
+                triggerEvents.forEach((evt) => window.addEventListener(evt, loadOnce, listenerOptions));
 
-            // Fallback: load after initial page settle.
-            window.setTimeout(loadCrisp, 8000);
-        })();
-    </script>
+                // Fallback: load after initial page settle.
+                window.setTimeout(loadCrisp, 8000);
+            })();
+        </script>
     @endif
 
 </head>
@@ -1016,7 +1108,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"
         crossorigin="anonymous" defer></script>
     <script src="{{ asset('js/include.js') }}"></script>
-    
+
     <script>
         // Load scripts after LCP for mobile
         (function () {
@@ -1024,30 +1116,32 @@
             const loadScripts = function () {
                 const scripts = [
                     { src: '{{ asset('js/ nprogress.js') }}', defer: true },
-                { src: '{{ asset('js/custom.js')
-        }}', defer: true },
-        { src: '{{ asset('js / include.js') }}', defer: true }
+                    {
+                        src: '{{ asset('js/custom.js')
+        }}', defer: true
+                    },
+                    { src: '{{ asset('js / include.js') }}', defer: true }
                 ];
-        scripts.forEach(function (config) {
-            const script = document.createElement('script');
-            script.src = config.src;
-            script.defer = config.defer;
-            document.body.appendChild(script);
-        });
+                scripts.forEach(function (config) {
+                    const script = document.createElement('script');
+                    script.src = config.src;
+                    script.defer = config.defer;
+                    document.body.appendChild(script);
+                });
             };
 
-        if (isMobile) {
-            // On mobile: wait for LCP or 2s max
-            if ('requestIdleCallback' in window) {
-                requestIdleCallback(loadScripts, { timeout: 2000 });
+            if (isMobile) {
+                // On mobile: wait for LCP or 2s max
+                if ('requestIdleCallback' in window) {
+                    requestIdleCallback(loadScripts, { timeout: 2000 });
+                } else {
+                    setTimeout(loadScripts, 1500);
+                }
             } else {
-                setTimeout(loadScripts, 1500);
+                // Desktop: load immediately
+                loadScripts();
             }
-        } else {
-            // Desktop: load immediately
-            loadScripts();
-        }
-        }) ();
+        })();
     </script>
 
     <script>
@@ -1079,86 +1173,86 @@
     </script>
 
     @if (request()->routeIs('home') || request()->routeIs('our-fleet'))
-    <script defer>
-        const vehicleImages = {
-            1: {
-                ext: '/img/our-fleet/hyundai-genesis.webp',
-                int: '/img/our-fleet/hyundai-genesis-int.webp'
-            },
-            2: {
-                ext: '/img/our-fleet/lincoln-mkt.webp',
-                int: '/img/our-fleet/lincoln-mkt-int.webp'
-            },
-            3: {
-                ext: '/img/our-fleet/cadillac-xts.webp',
-                int: '/img/our-fleet/cadillac-xts-int.webp'
-            },
-            4: {
-                ext: '/img/our-fleet/mercedes-s550.webp',
-                int: '/img/our-fleet/mercedes-s550-int.webp'
-            },
-            5: {
-                ext: '/img/our-fleet/chevrolet-suburban.webp',
-                int: '/img/our-fleet/chevrolet-suburban-int.webp'
-            },
-            6: {
-                ext: '/img/our-fleet/cadillac-escalade.webp',
-                int: '/img/our-fleet/cadillac-escalade-int.webp'
-            },
-            7: {
-                ext: '/img/our-fleet/lincoln-town-stretch.webp',
-                int: '/img/our-fleet/lincoln-town-stretch-int.webp'
-            },
-            8: {
-                ext: '/img/our-fleet/lincoln-mkt-stretch.webp',
-                int: '/img/our-fleet/lincoln-mkt-stretch-int.webp'
-            },
-            9: {
-                ext: '/img/our-fleet/mercedes-sprinter.webp',
-                int: '/img/our-fleet/mercedes-sprinter-int.webp'
-            },
-            10: {
-                ext: '/img/our-fleet/escalade-limo.webp',
-                int: '/img/our-fleet/escalade-limo-int.webp'
-            },
-            11: {
-                ext: '/img/our-fleet/black-hummer-limo.webp',
-                int: '/img/our-fleet/black-hummer-limo-int.webp'
-            },
-            12: {
-                ext: '/img/our-fleet/mercedes-sprinter-limo.webp',
-                int: '/img/our-fleet/mercedes-sprinter-limo-int.webp'
-            },
-            13: {
-                ext: '/img/our-fleet/mini-bus-25-passengers.webp',
-                int: '/img/our-fleet/mini-bus-25-passengers-int.webp'
-            },
-            14: {
-                ext: '/img/our-fleet/44-passengers-bus.webp',
-                int: '/img/our-fleet/44-passengers-bus-int.webp'
-            },
-            15: {
-                ext: '/img/our-fleet/55-passengers-bus.webp',
-                int: '/img/our-fleet/55-passengers-bus-int.webp'
-            },
-            16: {
-                ext: '/img/our-fleet/party-bus.webp',
-                int: '/img/our-fleet/party-bus-int.webp'
-            }
-        };
+        <script defer>
+            const vehicleImages = {
+                1: {
+                    ext: '/img/our-fleet/hyundai-genesis.webp',
+                    int: '/img/our-fleet/hyundai-genesis-int.webp'
+                },
+                2: {
+                    ext: '/img/our-fleet/lincoln-mkt.webp',
+                    int: '/img/our-fleet/lincoln-mkt-int.webp'
+                },
+                3: {
+                    ext: '/img/our-fleet/cadillac-xts.webp',
+                    int: '/img/our-fleet/cadillac-xts-int.webp'
+                },
+                4: {
+                    ext: '/img/our-fleet/mercedes-s550.webp',
+                    int: '/img/our-fleet/mercedes-s550-int.webp'
+                },
+                5: {
+                    ext: '/img/our-fleet/chevrolet-suburban.webp',
+                    int: '/img/our-fleet/chevrolet-suburban-int.webp'
+                },
+                6: {
+                    ext: '/img/our-fleet/cadillac-escalade.webp',
+                    int: '/img/our-fleet/cadillac-escalade-int.webp'
+                },
+                7: {
+                    ext: '/img/our-fleet/lincoln-town-stretch.webp',
+                    int: '/img/our-fleet/lincoln-town-stretch-int.webp'
+                },
+                8: {
+                    ext: '/img/our-fleet/lincoln-mkt-stretch.webp',
+                    int: '/img/our-fleet/lincoln-mkt-stretch-int.webp'
+                },
+                9: {
+                    ext: '/img/our-fleet/mercedes-sprinter.webp',
+                    int: '/img/our-fleet/mercedes-sprinter-int.webp'
+                },
+                10: {
+                    ext: '/img/our-fleet/escalade-limo.webp',
+                    int: '/img/our-fleet/escalade-limo-int.webp'
+                },
+                11: {
+                    ext: '/img/our-fleet/black-hummer-limo.webp',
+                    int: '/img/our-fleet/black-hummer-limo-int.webp'
+                },
+                12: {
+                    ext: '/img/our-fleet/mercedes-sprinter-limo.webp',
+                    int: '/img/our-fleet/mercedes-sprinter-limo-int.webp'
+                },
+                13: {
+                    ext: '/img/our-fleet/mini-bus-25-passengers.webp',
+                    int: '/img/our-fleet/mini-bus-25-passengers-int.webp'
+                },
+                14: {
+                    ext: '/img/our-fleet/44-passengers-bus.webp',
+                    int: '/img/our-fleet/44-passengers-bus-int.webp'
+                },
+                15: {
+                    ext: '/img/our-fleet/55-passengers-bus.webp',
+                    int: '/img/our-fleet/55-passengers-bus-int.webp'
+                },
+                16: {
+                    ext: '/img/our-fleet/party-bus.webp',
+                    int: '/img/our-fleet/party-bus-int.webp'
+                }
+            };
 
-        function switchImage(cardNum, type) {
-            const img = document.getElementById(`img${cardNum}`);
-            if (!img || !vehicleImages[cardNum]) return;
-            const buttons = img.closest('.card-image-section').querySelectorAll('.toggle-btn');
+            function switchImage(cardNum, type) {
+                const img = document.getElementById(`img${cardNum}`);
+                if (!img || !vehicleImages[cardNum]) return;
+                const buttons = img.closest('.card-image-section').querySelectorAll('.toggle-btn');
 
-            img.src = vehicleImages[cardNum][type];
-            buttons.forEach(btn => btn.classList.remove('active'));
-            if (window.event && window.event.target) {
-                window.event.target.classList.add('active');
+                img.src = vehicleImages[cardNum][type];
+                buttons.forEach(btn => btn.classList.remove('active'));
+                if (window.event && window.event.target) {
+                    window.event.target.classList.add('active');
+                }
             }
-        }
-    </script>
+        </script>
     @endif
 
 </body>
