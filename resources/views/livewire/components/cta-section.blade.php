@@ -25,9 +25,9 @@
                                 <span>Book Now</span>
                             </a>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
+                    </div><!-- .call-to-action end -->
+                </div><!-- .col-md-12 end -->
+            </div><!-- .row end -->
+        </div><!-- .container end -->
+    </div><!-- .page-content.parallax end -->
 </div>

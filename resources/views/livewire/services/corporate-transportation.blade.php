@@ -1,4 +1,5 @@
 <div>
+    {{-- Simplicity is the ultimate sophistication. - Leonardo da Vinci --}}
     <div class="page-title-style01 page-title-negative-top pt-bkg09">
         <div class="container">
             <div class="row">
