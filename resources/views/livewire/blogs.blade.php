@@ -37,32 +37,66 @@
                 <div class="mb-20 col-lg-4 col-md-6 col-sm-12">
                     <div class="service-feature-box">
                         <div class="service-media">
-                            <img src="{{
-                                    asset('img/blogs/land-relax-and-go.webp')
-                                }}" wire:loading.remove width="414" height="248"
-                                alt="Why Nashville Airport Limo Services are the Best Choice for Stress-Free Travel" />
+                            <img src="{{asset('img/blogs/clarksville/clarksville-card.webp')}}" wire:loading.remove width="414"
+                                height="248" alt="Clarksville Regional Airport Limo Service" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
-                                <h4>
-                                    Land, Relax, and Go: Maximize Your Time in Nashville
-                                </h4>
+                                <h2>
+                                    Clarksville Regional Airport Limo Service
+                                </h2>
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
-                                Arriving in the Music City shouldn't be a source of stress. Discover how a dedicated
-                                Nashville airport transportation service can elevate your travel experience, allowing
-                                you to bypass the crowds and begin your visit—whether for a high-profile business
-                                meeting or an iconic Nashville weekend—on a high note.
+                                Serving Clarksville, Fort Campbell & Surrounding Areas; Luxury Airport Transfers, 24/7.
                             </p>
                             <br />
                             <div class="row">
                                 <div class="col-md-12">
-                                    <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin-transparent"
-                                        style="float: left; margin-left: 5px">
+                                    <a href="{{ route('book-online') }}" class="btn btn-bin"
+                                        style="float: left; margin-left: 5px"><span style="color: #000000">Book
+                                            Now</span></a>
+                                    <a wire:navigate href="{{ route('clarksville-regional-airport') }}"
+                                        class="btn btn-bin-transparent" style="float: left; margin-left: 5px">
                                         <span style="color: #8b6914">
-                                            Book Now
+                                            Read More
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- .service-body end -->
+                    </div>
+                    <!-- .service-feature-box-end -->
+                </div>
+                <div class="mb-20 col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-feature-box">
+                        <div class="service-media">
+                            <img src="{{asset('img/blogs/smyrna/smyrna-card.webp')}}" wire:loading.remove width="414"
+                                height="248" alt="Clarksville Regional Airport Limo Service" />
+                        </div>
+                        <!-- .service-media end -->
+                        <div class="service-body">
+                            <div class="custom-heading">
+                                <h2>
+                                    Smyrna Airport Limo Service: MQY Private & Charter Transfers
+                                </h2>
+                            </div>
+                            <!-- .custom-heading end -->
+                            <p class="sub-p-font-size1">
+                                Luxury. Punctual. Professional. Your Dedicated Chauffeur Service to Smyrna Airport.
+                            </p>
+                            <br />
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <a href="{{ route('book-online') }}" class="btn btn-bin"
+                                        style="float: left; margin-left: 5px"><span style="color: #000000">Book
+                                            Now</span></a>
+                                    <a wire:navigate href="{{ route('smyrna-airport-limo') }}"
+                                        class="btn btn-bin-transparent" style="float: left; margin-left: 5px">
+                                        <span style="color: #8b6914">
+                                            Read More
                                         </span>
                                     </a>
                                 </div>

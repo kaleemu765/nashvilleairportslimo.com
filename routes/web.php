@@ -22,6 +22,17 @@ use App\Livewire\Services\SportsEvents;
 use App\Livewire\Services\ToursAndSightseeing;
 use App\Livewire\Services\WeddingLimo;
 
+// Blogs
+use App\Livewire\Blogs\ClarksvilleRegionalAirport;
+use App\Livewire\Blogs\SmyrnaAirportLimo;
+
+// Blogs Routes
+Route::prefix('blogs')->group(function () {
+    Route::get('clarksville-regional-airport', ClarksvilleRegionalAirport::class)->name('clarksville-regional-airport');
+    Route::get('smyrna-airport-limo', SmyrnaAirportLimo::class)->name('smyrna-airport-limo');
+});
+
+// Home
 Route::get('/', Home::class)->name('home');
 Route::get('about-us', About::class)->name('about-us');
 Route::get('book-online', Book::class)->name('book-online');
@@ -44,3 +55,4 @@ Route::get('our-services/tours-and-sightseeing', ToursAndSightseeing::class)->na
 Route::get('our-services/corporate-transportation', CorporateTransportation::class)->name('corporate-transportation');
 Route::get('our-services/hotel-transportation', HotelTransportation::class)->name('hotel-transportation');
 Route::get('our-services/chauffeur-service', ChauffeurService::class)->name('chauffeur-service');
+
