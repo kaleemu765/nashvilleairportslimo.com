@@ -58,11 +58,11 @@
                                             Fleet</a>
                                     </li>
 
-                                    <!-- <li class="nav-item">
+                                    <li class="nav-item">
                                         <a wire:navigate
                                             class="nav-link {{ $currentRoute === 'blogs' ? 'active' : '' }}"
                                             href="{{ route('blogs') }}">Blogs</a>
-                                    </li> -->
+                                    </li>
 
                                     <li class="nav-item">
                                         <a wire:navigate
@@ -123,7 +123,7 @@
         <div class="offcanvas-body d-flex flex-column" style="margin-right: -4px !important;">
             <ul class="mb-auto nav flex-column mb-booking">
                 <li class="nav-item"><a wire:navigate data-bs-dismiss="offcanvas"
-                        class="nav-link mob-off-pad {{ $currentRoute === 'home' ? 'active' : '' }}"
+                        class="nav-link text-white mob-off-pad {{ $currentRoute === 'home' ? 'active' : '' }}"
                         href="{{ route('home') }}">Home</a></li>
                 <li class="nav-item"><a wire:navigate data-bs-dismiss="offcanvas"
                         class="nav-link text-white mob-off-pad {{ $currentRoute === 'book-online' ? 'active' : '' }}"
