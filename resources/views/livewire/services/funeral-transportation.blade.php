@@ -47,22 +47,25 @@
 
                                         <p>
                                             Losing a loved one is one of life’s most difficult moments, and during such
-                                            times, transportation should be the least of your concerns. Our Nashville
-                                            funeral transportation limo service is designed to provide families with
-                                            peace of mind by offering dependable, respectful, and well-coordinated
-                                            travel solutions. We understand the emotional weight of the occasion, which
-                                            is why our chauffeurs are trained to deliver services with compassion,
-                                            punctuality, and professionalism. Every detail is handled with care to
-                                            ensure a smooth and dignified experience.
+                                            times, transportation should be the least of your concerns. Our <a
+                                                class="internal-link" wire:navigate
+                                                href="{{ route('home') }}">Nashville funeral
+                                                transportation limo service</a> is designed to provide families with peace
+                                            of mind by offering dependable, respectful, and well-coordinated travel
+                                            solutions. We understand the emotional weight of the occasion, which is why
+                                            our chauffeurs are trained to deliver services with compassion, punctuality,
+                                            and professionalism. Every detail is handled with
+                                            care to ensure a smooth and dignified experience.
                                         </p>
                                         <p>
-                                            Our luxury fleet is carefully maintained to provide comfort and serenity for
-                                            grieving families and close relatives. Whether you need transportation from
+                                            Our <a class="internal-link" wire:navigate
+                                                href="{{ route('our-fleet') }}">luxury fleet</a> is carefully maintained
+                                            to provide comfort and serenity
+                                            for grieving families and close relatives. Whether you need transportation from
                                             home to the funeral home, church, or cemetery, we ensure timely arrivals and
-                                            coordinated movements. Our services are tailored to meet your specific
-                                            needs, allowing you to focus on honoring your loved one while we manage the
-                                            logistics with utmost sensitivity and respect.
-
+                                            coordinated movements. Our services are tailored to meet your specific needs,
+                                            allowing you to focus on honoring your loved one while we manage the
+                                            logistics with utmost sensitivity and respect
                                         </p>
                                     </div>
                                 </div>
@@ -89,12 +92,13 @@
                                             <h2>Book Funeral Limousine Nashville TN</h2>
                                         </div>
                                         <p>
-                                            When you need to book a funeral limousine in Nashville, TN, we make the
-                                            process simple, efficient, and stress-free. Our reservation system is
-                                            designed to accommodate both pre-planned and urgent requests, ensuring that
-                                            families can secure transportation without additional burden. Our support
+                                            When you need to book a <a class="internal-link" wire:navigate
+                                                href="{{ route('home') }}">funeral limousine in Nashville, TN</a>, we
+                                            make the process simple, efficient, and stress-free. Our reservation system
+                                            is designed to accommodate both pre-planned and urgent requests, ensuring
+                                            that families can secure transportation without additional burden. Our support
                                             team is available to guide you through vehicle selection, scheduling, and
-                                            customization options, making sure every requirement is met with precision
+                                            customization options, making sure every requirement is met with precision.
                                         </p>
                                         <p>
                                             We offer a variety of limousine options to suit different group sizes and
@@ -184,11 +188,7 @@
                                     sizes.
                                 </p>
                                 <p>
-                                    Our commitment to affordability does not affect the level of care and
-                                    professionalism we deliver. Each vehicle is maintained to the highest standards, and
-                                    our chauffeurs are trained to provide courteous and respectful service at all times.
-                                    By combining cost-effective solutions with exceptional service, we ensure that
-                                    families receive the support they need without added financial stress.
+                                    Our commitment to affordability does not affect the level of care and professionalism we deliver. Each vehicle in our <a class="internal-link" href="{{ route('funeral-transportation') }}">funeral transport fleet</a>, including our luxury hearses and family limousines, is maintained to the highest standards. Our <a class="internal-link" href="{{ route('chauffeur-service') }}">professional chauffeurs</a> are trained to provide courteous and respectful service at all times. By combining cost-effective funeral transport solutions<a class="internal-link" href="{{ route('book-online') }}">book now</a> with exceptional service, we ensure that families receive the support they need without added financial stress. You can also explore our private hire vehicles and premium fleet.
 
                                 </p>
                             </div>
@@ -201,11 +201,7 @@
                                         </h2>
                                     </div>
                                     <p>
-                                        Choosing the right transportation provider during a difficult time is essential.
-                                        Our team is dedicated to delivering compassionate service, ensuring that every
-                                        aspect of transportation is handled with care. From the moment you contact us,
-                                        we focus on understanding your needs and providing personalized solutions that
-                                        reflect your expectations and preferences.
+                                       Choosing the right transportation provider during a difficult time is essential. Our team is dedicated to delivering compassionate service, ensuring that every aspect of transportation is handled with care. From the moment you <a wire:navigate class="internal-link" href="{{ route('contact-us') }}">contact us</a>, we focus on understanding your needs and providing personalized solutions that reflect your expectations and preferences.
 
                                     </p>
                                     <p>

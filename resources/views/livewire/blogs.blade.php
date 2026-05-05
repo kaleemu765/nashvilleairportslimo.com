@@ -37,15 +37,15 @@
                 <div class="mb-20 col-lg-4 col-md-6 col-sm-12">
                     <div class="service-feature-box">
                         <div class="service-media">
-                            <img src="{{asset('img/blogs/clarksville/clarksville-card.webp')}}" wire:loading.remove width="414"
-                                height="248" alt="Clarksville Regional Airport Limo Service" />
+                            <img src="{{asset('img/blogs/clarksville/clarksville-card.webp')}}" wire:loading.remove
+                                width="414" height="248" alt="Clarksville Regional Airport Limo Service" />
                         </div>
                         <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
-                                <h2>
+                                <h4>
                                     Clarksville Regional Airport Limo Service
-                                </h2>
+                                </h4>
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
@@ -70,6 +70,7 @@
                     </div>
                     <!-- .service-feature-box-end -->
                 </div>
+
                 <div class="mb-20 col-lg-4 col-md-6 col-sm-12">
                     <div class="service-feature-box">
                         <div class="service-media">
@@ -79,9 +80,9 @@
                         <!-- .service-media end -->
                         <div class="service-body">
                             <div class="custom-heading">
-                                <h2>
+                                <h4>
                                     Smyrna Airport Limo Service: MQY Private & Charter Transfers
-                                </h2>
+                                </h4>
                             </div>
                             <!-- .custom-heading end -->
                             <p class="sub-p-font-size1">
@@ -94,6 +95,80 @@
                                         style="float: left; margin-left: 5px"><span style="color: #000000">Book
                                             Now</span></a>
                                     <a wire:navigate href="{{ route('smyrna-airport-limo') }}"
+                                        class="btn btn-bin-transparent" style="float: left; margin-left: 5px">
+                                        <span style="color: #8b6914">
+                                            Read More
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- .service-body end -->
+                    </div>
+                    <!-- .service-feature-box-end -->
+                </div>
+                <div class="mb-20 col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-feature-box">
+                        <div class="service-media">
+                            <img src="{{asset('img/blogs/nashville-airport/nashville-international-card.webp')}}" wire:loading.remove width="414"
+                                height="248" alt="Nashville International Airport (BNA) Limo Service" />
+                        </div>
+                        <!-- .service-media end -->
+                        <div class="service-body">
+                            <div class="custom-heading">
+                                <h4>
+                                    Nashville International Airport (BNA) Limo Service
+                                </h4>
+                            </div>
+                            <!-- .custom-heading end -->
+                            <p class="sub-p-font-size1">
+                                Arrive in Style. Depart Without Stress. Your Trusted Nashville Airport Chauffeur, 24/7.
+                            </p>
+                            <br />
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <a href="{{ route('book-online') }}" class="btn btn-bin"
+                                        style="float: left; margin-left: 5px"><span style="color: #000000">Book
+                                            Now</span></a>
+                                    <a wire:navigate href="{{ route('nashville-international-airport') }}"
+                                        class="btn btn-bin-transparent" style="float: left; margin-left: 5px">
+                                        <span style="color: #8b6914">
+                                            Read More
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- .service-body end -->
+                    </div>
+                    <!-- .service-feature-box-end -->
+                </div>
+                <div class="mb-20 col-lg-4 col-md-6 col-sm-12">
+                    <div class="service-feature-box">
+                        <div class="service-media">
+                            <img src="{{asset('img/blogs/premium-sporting/premium-sporting-card.webp')}}" wire:loading.remove width="414"
+                                height="248" alt="Premium Sporting Events Transportation Service for FIFA World Cup 2026 in Atlanta" />
+                        </div>
+                        <!-- .service-media end -->
+                        <div class="service-body">
+                            <div class="custom-heading">
+                                <h4>
+                                    Premium Sporting Events Transportation Service for FIFA World Cup 2026 in Atlanta
+                                </h4>
+                            </div>
+                            <!-- .custom-heading end -->
+                            <p class="sub-p-font-size1">
+                                Travel to FIFA World Cup 2026 matches in Atlanta with a professional sporting events
+                                transportation service. Enjoy luxury, comfort, and on-time stadium transfers with limo
+                                and group travel options.
+                            </p>
+                            <br />
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <a href="{{ route('book-online') }}" class="btn btn-bin"
+                                        style="float: left; margin-left: 5px"><span style="color: #000000">Book
+                                            Now</span></a>
+                                    <a wire:navigate href="{{ route('premium-sporting-events-transportation') }}"
                                         class="btn btn-bin-transparent" style="float: left; margin-left: 5px">
                                         <span style="color: #8b6914">
                                             Read More

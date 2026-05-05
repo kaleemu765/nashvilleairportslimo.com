@@ -22,9 +22,21 @@
                         Smyrna Airport Limo Service <i class="bi bi-chevron-right"></i>
                     </a>
                 </li>
+                <li>
+                    <a wire:navigate href="{{ route('nashville-international-airport') }}"
+                        class="{{ request()->routeIs('nashville-international-airport') ? 'sid-active' : '' }}">
+                        Nashville International Airport (BNA) Limo Service <i class="bi bi-chevron-right"></i>
+                    </a>
+                </li>
+                <li>
+                    <a wire:navigate href="{{ route('premium-sporting-events-transportation') }}"
+                        class="{{ request()->routeIs('premium-sporting-events-transportation') ? 'sid-active' : '' }}">
+                        Premium Sporting Events Transportation Service for FIFA World Cup 2026 in Atlanta
+                        <i class="bi bi-chevron-right"></i>
+                    </a>
+                </li>
                 {{-- <li>
-                    <a wire:navigate href="#"
-                        class="">
+                    <a wire:navigate href="#" class="">
                         Land, Relax, and Go <i class="bi bi-chevron-right"></i>
                     </a>
                 </li> --}}

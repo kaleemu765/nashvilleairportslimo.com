@@ -47,20 +47,24 @@
 
                                         <p>
                                             Attending a sports event should be exciting from start to finish, and our
-                                            Nashville sports event limo service ensures that your experience begins the
-                                            moment you step into one of our luxury vehicles. Whether you're heading to a
-                                            football game, basketball match, or any major sporting event, we provide
-                                            stylish and comfortable transportation tailored to your needs. Our service
-                                            eliminates the hassle of parking, traffic, and navigation, allowing you to
-                                            fully focus on enjoying the game.
+                                            <a class="internal-link" wire:navigate href="{{ route('home') }}">Nashville
+                                                sports event limo service</a> ensures that your experience
+                                            begins the moment you step into one of our luxury vehicles. Whether you're
+                                            heading to a football game, basketball match, or any major sporting event,
+                                            we provide stylish and comfortable transportation tailored to your needs.
+                                            Our service eliminates the hassle of parking, traffic, and navigation,
+                                            allowing you to fully focus on enjoying the game.
                                         </p>
                                         <p>
-                                            Our professional chauffeurs are experienced in navigating Nashville’s
-                                            busiest routes, especially during peak game times. They ensure timely
-                                            pickups and drop-offs so you never miss a moment of the action. With plush
-                                            interiors, spacious seating, and modern amenities, our limousines offer the
-                                            perfect environment to relax, celebrate, and travel with friends or family
-                                            in complete comfort and convenience.
+                                            Our
+                                            <a class="internal-link" wire:navigate
+                                                href="{{ route('chauffeur-service') }}">professional chauffeurs</a>
+                                            are experienced in navigating
+                                            Nashville’s busiest routes, especially during peak game times. They ensure
+                                            timely pickups and drop-offs so you never miss a moment of the action. With
+                                            plush interiors, spacious seating, and modern amenities, our limousines
+                                            offer the perfect environment to relax, celebrate, and travel with friends
+                                            or family in complete comfort and convenience.
 
                                         </p>
                                     </div>
@@ -68,15 +72,18 @@
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('img/services-details/sports-events/nashville-sports.webp') }}"
-                                    alt="Nashville Sports Event Limo Service" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Nashville Sports Event Limo Service"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                         </div>
 
                         <!-- Sports Games Booking Section -->
-                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                            style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
                                 <img src="{{ asset('img/services-details/sports-events/book-limo.webp') }}"
-                                    alt="Sports Game Limo Booking Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Sports Game Limo Booking Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                             <div class="col-md-6 order-1 order-md-2">
                                 <div class="sid-service-detail-content">
@@ -85,18 +92,23 @@
                                             <h2>Book Limo for Sports Games Nashville</h2>
                                         </div>
                                         <p>
-                                            When you need to book a limo for sports games in Nashville, our streamlined
-                                            reservation process makes it easy and efficient. Whether you are planning in
-                                            advance or need last-minute arrangements, our team is ready to assist you
-                                            with selecting the ideal vehicle and schedule. We prioritize flexibility and
-                                            convenience, ensuring that your booking experience is smooth and stress-free
-                                            from start to finish.
+                                            When you need to book a limo for sports games in Nashville
+                                            <a class="internal-link" wire:navigate
+                                                href="{{ route('sports-events') }}">sport event
+                                                page</a>, our streamlined reservation process makes it easy and
+                                            efficient.
+                                            Whether you are planning in advance or need last-minute arrangements, our
+                                            team is ready to assist you with selecting the ideal vehicle and schedule.
+                                            We prioritize flexibility and convenience, ensuring that your booking
+                                            experience is smooth and stress-free from start to finish.
                                         </p>
                                         <p>
                                             Our fleet includes a wide range of vehicles to accommodate different group
                                             sizes and preferences. From elegant stretch limousines for small groups to
-                                            larger SUVs for team outings, we have options to suit every occasion. By
-                                            choosing our services, you ensure that your group travels together
+                                            larger SUVs for team outings, we have options to suit every occasion. <a
+                                                class="internal-link" wire:navigate href="{{ route('book-online') }}">By
+                                                choosing our services</a>, you ensure that your group travels
+                                            together
                                             comfortably, arrives on time, and enjoys a premium transportation experience
                                             tailored specifically for sports events.
                                         </p>
@@ -113,12 +125,13 @@
                             <div class="service-description-block mb-5">
                                 <p>
                                     Getting to and from the stadium can often be one of the most challenging parts of
-                                    attending a major event. Our stadium transportation limo service in Nashville, TN is
-                                    designed to provide seamless travel solutions that eliminate the usual stress
-                                    associated with large crowds and limited parking. We carefully plan routes and
-                                    schedules to ensure smooth arrivals and departures, even during the busiest game
-                                    days.
-
+                                    attending a major event. Our <a class="internal-link" wire:navigate
+                                        href="{{ route('hourly-limo') }}">stadium transportation limo service in
+                                        Nashville</a>, TN is designed to provide seamless travel solutions that
+                                    eliminate
+                                    the usual stress associated with large crowds and limited parking. We carefully plan
+                                    routes and schedules to ensure smooth arrivals and departures, even during the
+                                    busiest game days.
                                 </p>
                                 <p>
                                     Our chauffeurs stay updated with traffic conditions and event schedules, allowing
@@ -131,7 +144,8 @@
                             </div>
 
                             <!-- Luxury Limo to Games Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -157,7 +171,8 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/sports-events/luxury-limo.webp') }}"
-                                        alt="Luxury Game Day Limo Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Luxury Game Day Limo Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -184,7 +199,8 @@
                             </div>
 
                             <!-- Affordable Sports Event Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -211,7 +227,8 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/sports-events/affordable-sports.webp') }}"
-                                        alt="Affordable Sports Limo Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Affordable Sports Limo Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -223,12 +240,15 @@
                                         </h2>
                                     </div>
                                     <p>
-                                        Choosing the right transportation service can significantly enhance your overall
-                                        sports event experience. Our team is dedicated to providing reliable,
-                                        comfortable, and stylish transportation that meets your expectations. From the
-                                        moment you book with us, we focus on delivering a seamless experience that
-                                        prioritizes your convenience and satisfaction.
-
+                                        <a wire:navigate class="internal-link"
+                                            href="{{ route('book-online') }}">Choosing the right
+                                            transportation
+                                            service</a> can significantly enhance your overall sports event experience.
+                                        Our team is
+                                        dedicated to providing reliable, comfortable, and stylish transportation that
+                                        meets your expectations. From the moment you book with us, we focus on
+                                        delivering a
+                                        seamless experience that prioritizes your convenience and satisfaction.
                                     </p>
                                     <p>
                                         We combine professionalism, luxury, and affordability to create a service that

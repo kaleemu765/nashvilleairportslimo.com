@@ -44,13 +44,15 @@
                                             <h2>Nashville Special Occasion Limo Service</h2>
                                         </div>
                                         <p>
-                                            Every special moment deserves to be celebrated in style, and our Nashville
-                                            special occasion limo service is designed to elevate your experience from
-                                            ordinary to unforgettable. Whether it’s a birthday, anniversary, graduation,
-                                            or any milestone event, we provide luxurious transportation that adds
-                                            elegance and excitement to your celebration. Our professional chauffeurs
-                                            ensure a smooth and enjoyable ride, allowing you to focus entirely on your
-                                            event without worrying about travel logistics or parking hassles.
+                                            Every special moment deserves to be celebrated in style, and our <a class="internal-link"
+                                                wire:navigate href="{{ route('home') }}">Nashville special occasion limo
+                                                service</a> is designed to elevate your experience from ordinary to
+                                            unforgettable. Whether it’s a birthday, anniversary, graduation, or any
+                                            milestone event, we provide luxurious transportation that adds elegance and
+                                            excitement to your celebration. Our professional chauffeurs ensure a smooth
+                                            and enjoyable ride, allowing you to focus
+                                            entirely on your event without worrying about travel logistics or parking
+                                            hassles.
                                         </p>
                                         <p>
                                             Our fleet of high-end vehicles is equipped with modern amenities to enhance
@@ -85,12 +87,14 @@
                                             <h2>Book Limo for Special Events Nashville</h2>
                                         </div>
                                         <p>
-                                            When you need to book a limo for special events in Nashville, we make the
-                                            process simple, efficient, and hassle-free. Our booking system is designed
-                                            to accommodate both advance reservations and last-minute requests, ensuring
-                                            flexibility for all types of events. Our customer support team is always
-                                            ready to assist you in choosing the perfect vehicle and scheduling your ride
-                                            according to your event timeline.
+                                            When you need to <a class="internal-link" wire:navigate
+                                                href="{{ route('book-online') }}">book a
+                                                limo for special events in Nashville</a>, we make the process simple,
+                                            efficient, and hassle-free. Our booking system is designed to accommodate
+                                            both advance reservations and last-minute requests, ensuring flexibility for
+                                            all types of events. Our customer support team is always ready to assist
+                                            you in choosing the perfect vehicle and scheduling your ride according to
+                                            your event timeline.
                                         </p>
                                         <p>
                                             We understand that every event is unique, which is why we offer customizable
@@ -190,11 +194,14 @@
                                             </h2>
                                         </div>
                                         <p>
-                                            For those seeking an exclusive and premium experience, our VIP limo service
-                                            for events in Nashville offers unmatched luxury and personalization. This
-                                            service is ideal for high-profile events, corporate gatherings, and private
-                                            celebrations where attention to detail and top-tier service are essential.
-                                            We provide a tailored experience that meets your specific expectations and
+                                            For those seeking an exclusive and premium experience, our <a
+                                                class="internal-link" wire:navigate
+                                                href="{{ route('sports-events') }}">VIP limo service for
+                                                events in Nashville</a> offers unmatched luxury and personalization.
+                                            This service is ideal for high-profile events, corporate gatherings, and
+                                            private celebrations where attention to detail and top-tier service are
+                                            essential. We provide a tailored experience that meets your specific
+                                            expectations and
                                             preferences.
                                         </p>
                                         <p>

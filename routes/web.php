@@ -25,11 +25,15 @@ use App\Livewire\Services\WeddingLimo;
 // Blogs
 use App\Livewire\Blogs\ClarksvilleRegionalAirport;
 use App\Livewire\Blogs\SmyrnaAirportLimo;
+use App\Livewire\Blogs\NashvilleInternationalAirport;
+use App\Livewire\Blogs\PremiumSportingEventsTransportation;
 
 // Blogs Routes
 Route::prefix('blogs')->group(function () {
     Route::get('clarksville-regional-airport', ClarksvilleRegionalAirport::class)->name('clarksville-regional-airport');
     Route::get('smyrna-airport-limo', SmyrnaAirportLimo::class)->name('smyrna-airport-limo');
+    Route::get('nashville-international-airport', NashvilleInternationalAirport::class)->name('nashville-international-airport');
+    Route::get('best-sporting-events-transportation-service-for-fifa-world-cup-2026-matches-in-atlanta', PremiumSportingEventsTransportation::class)->name('premium-sporting-events-transportation');
 });
 
 // Home

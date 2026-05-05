@@ -47,13 +47,18 @@
                                         </div>
 
                                         <p>
-                                            Corporate transportation plays a vital role in ensuring smooth and efficient
-                                            business operations. Companies rely on professional transportation services
-                                            to move executives, clients, and employees safely and on time. With a
-                                            well-managed service, businesses can eliminate the stress of travel
-                                            logistics and focus on productivity. Whether it is airport transfers,
-                                            meetings, or corporate events, having reliable transportation ensures
-                                            everything runs according to schedule without delays or disruptions.
+                                            <a wire:navigate class="internal-link" href="{{ route('home') }}">Nashville
+                                                Airport Limo</a> plays a vital role in ensuring smooth and
+                                            efficient business operations. Companies rely on professional transportation
+                                            services to move executives, clients, and employees safely and on time. With
+                                            a well-managed service, businesses can eliminate the stress of travel
+                                            logistics and focus on productivity. Whether it is airport transfers[airport
+                                            transfer page], meetings, or corporate events, <a wire:navigate
+                                                class="internal-link"
+                                                href="{{ route('airport-transportation') }}">having reliable
+                                                transportation</a> ensures everything runs according to schedule without
+                                            delays
+                                            or disruptions.
                                         </p>
                                         <p>
                                             Modern businesses demand flexibility and professionalism in every aspect of
@@ -69,15 +74,18 @@
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('img/services-details/corporate-transportation/corporate-transportation.webp') }}"
-                                    alt="Corporate Transportation Service Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Corporate Transportation Service Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                         </div>
 
                         <!-- Executive Transportation Section -->
-                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                            style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
                                 <img src="{{ asset('img/services-details/corporate-transportation/executive-transportation.webp') }}"
-                                    alt="Executive Transportation Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Executive Transportation Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                             <div class="col-md-6 order-1 order-md-2">
                                 <div class="sid-service-detail-content">
@@ -97,10 +105,13 @@
                                         <p>
                                             Providing executive transportation also reflects positively on your company
                                             when hosting clients or partners. It shows that you value their time and
-                                            comfort, which strengthens business relationships. Professional chauffeurs
-                                            ensure punctuality and discretion, allowing your guests to enjoy a
-                                            stress-free journey. This attention to detail enhances your company’s
-                                            reputation and sets the tone for successful interactions.
+                                            comfort, which strengthens business relationships. <a wire:navigate
+                                                class="internal-link"
+                                                href="{{ route('chauffeur-service') }}">Professional chauffeurs</a>
+                                            ensure
+                                            punctuality and discretion, allowing your
+                                            guests to enjoy a stress-free journey. This attention to detail enhances
+                                            your company’s reputation and sets the tone for successful interactions.
                                         </p>
                                     </div>
                                 </div>
@@ -114,25 +125,30 @@
                             <!-- Airport Transfers Section -->
                             <div class="service-description-block mb-5">
                                 <p>
-                                    Airport transfers are a crucial component of corporate transportation services.
-                                    Business travelers often work on tight schedules, and delays can disrupt important
-                                    plans. A reliable airport transfer service ensures timely pickups and drop-offs,
-                                    allowing travelers to focus on their work instead of worrying about transportation.
-                                    With real-time tracking and efficient route planning, these services minimize travel
-                                    time and maximize convenience.
+                                    <a wire:navigate class="internal-link"
+                                        href="{{ route('airport-transportation') }}">Airport
+                                        transfers</a> are a crucial component of corporate transportation services.
+                                    Business
+                                    travelers often work on tight schedules, and
+                                    delays can disrupt important plans. A reliable airport transfer service ensures
+                                    timely pickups and drop-offs, allowing travelers to focus on their work instead of
+                                    worrying about transportation. With real-time tracking and efficient route planning,
+                                    these services minimize travel time and maximize convenience.
                                 </p>
                                 <p>
-                                    In addition to punctuality, airport transfer services provide a comfortable and
-                                    relaxing environment after long flights. Travelers can unwind in clean and
-                                    well-maintained vehicles while heading to their destination. Professional drivers
-                                    handle luggage and navigation, making the entire process seamless. This level of
-                                    service is essential for maintaining productivity and ensuring a positive travel
-                                    experience for business professionals.
+                                    In addition to punctuality group transportation
+                                    services provide a comfortable and relaxing environment after long flights.
+                                    Travelers can
+                                    unwind in clean and well-maintained vehicles while heading to their destination.
+                                    Professional drivers handle luggage and navigation, making the entire process
+                                    seamless. This level of service is essential for maintaining productivity and
+                                    ensuring a positive travel experience for business professionals.
                                 </p>
                             </div>
 
                             <!-- Corporate Event Transportation Section -->
-                             <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -160,7 +176,8 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/corporate-transportation/corporate-event.webp') }}"
-                                        alt="Corporate Event Transportation Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Corporate Event Transportation Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -178,17 +195,19 @@
                                     professionals.
                                 </p>
                                 <p>
-                                    Having a dependable transportation service also reduces the challenges associated
-                                    with managing company vehicles or reimbursing travel expenses. It provides a
-                                    cost-effective and organized solution for regular business travel. With professional
-                                    drivers and well-maintained vehicles, companies can ensure safety and reliability at
-                                    all times. This makes corporate transportation an essential part of modern business
-                                    operations.
+                                    <a wire:navigate class="internal-link" href="{{ route('hourly-limo') }}">Hourly
+                                        transportation service</a> also reduces the challenges
+                                    associated with managing company vehicles or reimbursing travel expenses. It
+                                    provides a cost-effective and organized solution for regular business travel. With
+                                    professional drivers and well-maintained vehicles, companies can ensure safety and
+                                    reliability at all times. This makes corporate transportation an essential part of
+                                    modern business operations.
                                 </p>
                             </div>
 
                             <!-- Luxury Fleet Section -->
-                             <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -204,18 +223,22 @@
                                             passengers to relax or work during their journey.
                                         </p>
                                         <p>
-                                            The availability of a luxury fleet also ensures that businesses can choose
-                                            the right vehicle for every occasion. Whether it is a solo executive trip or
-                                            group transportation, there is always a suitable option. This flexibility
-                                            allows companies to maintain a professional image while meeting their
-                                            transportation requirements. A well-maintained fleet reflects reliability
-                                            and attention to detail, which are essential for corporate travel.
+                                            The availability of a <a wire:navigate
+                                                href="{{ route('our-fleet') }}">luxury
+                                                fleet</a> also ensures that businesses
+                                            can choose the right vehicle for every occasion. Whether it is a solo
+                                            executive trip or group transportation, there is always a suitable option.
+                                            This flexibility allows companies to maintain a professional image while
+                                            meeting their transportation requirements. A well-maintained fleet reflects
+                                            reliability and attention to detail, which are essential for corporate
+                                            travel.
                                         </p>
                                     </div>
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/corporate-transportation/luxury-fleet.webp') }}"
-                                        alt="Luxury Corporate Fleet Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Luxury Corporate Fleet Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -246,10 +269,12 @@
                             </div>
 
                             <!-- Why Choose Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5; ">
                                 <div class="col-md-6 order-2 order-md-1">
                                     <img src="{{ asset('img/services-details/corporate-transportation/why-choose.webp') }}"
-                                        alt="Why Choose Our Corporate Transportation" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Why Choose Our Corporate Transportation"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                                 <div class="col-md-6 order-1 order-md-2">
                                     <div class="sid-service-detail-content">
@@ -259,7 +284,8 @@
                                             </div>
                                             <p>
                                                 Choosing the right transportation provider can make a significant
-                                                difference in your travel experience. Our corporate transportation service
+                                                difference in your travel experience. Our corporate transportation
+                                                service
                                                 in Nashville[BOOK NOW] stands out because of our dedication to
                                                 reliability, comfort, and customer satisfaction. We aim to provide a
                                                 seamless journey that meets the needs of every traveler.
