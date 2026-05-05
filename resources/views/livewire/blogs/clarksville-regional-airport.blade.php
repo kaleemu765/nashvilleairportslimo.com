@@ -1,5 +1,72 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top" style="background-image: url('{{ asset('img/blogs/clarksville/clarksville-banner.webp') }}'); background-size: cover; background-position: center;">
+    @verbatim
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does Clarksville have its own airport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Clarksville Regional Airport (CKV) is a public-use general aviation airport located in Clarksville, Tennessee. It serves private pilots and charter flights, though it does not handle commercial airline service. For commercial flights, travelers typically use Nashville International Airport (BNA), about 50 miles away."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I get a limo service from Clarksville to Nashville Airport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Nashville Airports Limo provides professional limo and luxury car service from Clarksville, TN to Nashville International Airport (BNA) and back. It is one of our most popular long-distance transfer routes, serving residents, Fort Campbell personnel, and visitors."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take to drive from Clarksville to Nashville Airport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The drive from Clarksville, TN to Nashville International Airport (BNA) typically takes 50–65 minutes, depending on traffic on I-24. Nashville Airports Limo plans your pickup time to account for traffic and ensure you arrive well before your flight."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you serve Fort Campbell personnel for airport transfers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Nashville Airports Limo regularly serves military personnel stationed at Fort Campbell, Kentucky,  located just north of Clarksville. We understand the importance of punctuality for military travel and are experienced with the scheduling demands of service members and their families."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the best way to get from Clarksville, TN to Nashville Airport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The most reliable and comfortable option is a pre-booked limo or luxury car service. Driving and parking at BNA is expensive, and rideshare availability from Clarksville can be unpredictable. With Nashville Airports Limo, you get a confirmed, professional chauffeur at a flat rate,  door to door."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is service available 24 hours for early morning flights from Clarksville?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. Nashville Airports Limo operates 24/7, 365 days a year. Many of our Clarksville clients travel on early morning departures. We schedule pickups as early as 3–4 AM to ensure you reach BNA with time to spare."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I book a Clarksville airport limo service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Booking is easy. Visit nashvilleairportslimo.com, enter your Clarksville pickup address, select Nashville International Airport (BNA) as your destination, and choose your vehicle. You can also call or text us anytime. We recommend booking at least 48 hours in advance for Clarksville transfers."
+              }
+            }
+          ]
+        }
+        </script>
+    @endverbatim
+    <div class="page-title-style01 page-title-negative-top"
+        style="background-image: url('{{ asset('img/blogs/clarksville/clarksville-banner.webp') }}'); background-size: cover; background-position: center;">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -56,8 +123,8 @@
                             rideshare, and how to book your limo service in minutes.</p>
 
                         <div class="my-5">
-                            <img src="{{ asset('img/blogs/clarksville/clarksville-1.webp') }}" alt="Luxury Black Car Service Clarksville"
-                                class="img-fluid rounded shadow-lg"
+                            <img src="{{ asset('img/blogs/clarksville/clarksville-1.webp') }}"
+                                alt="Luxury Black Car Service Clarksville" class="img-fluid rounded shadow-lg"
                                 style="border: 1px solid #e8b470; width: 100%; height: auto;">
                         </div>
 

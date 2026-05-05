@@ -1,4 +1,56 @@
 <div>
+    @verbatim
+            <script type="application/ld+json">
+                  {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is included in wedding limo services?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Wedding limo services include luxury transportation, professional chauffeurs, and customized packages for weddings and related events."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How far in advance should I book a wedding limo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It’s recommended to book at least a few weeks in advance to ensure availability."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I decorate the limo for my wedding?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we offer customization options including decorations upon request."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide transportation for wedding guests?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we can arrange transportation for guests with multiple vehicles."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are your chauffeurs experienced with weddings?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, our chauffeurs are trained to handle wedding transportation professionally."
+              }
+            }
+          ]
+        }
+
+        </script>
+    @endverbatim
+
     <div class="page-title-style01 page-title-negative-top service-banner banner-wedding-limo">
         <div class="container">
             <div class="row">
@@ -432,4 +484,4 @@
         </div>
     </div>
     <livewire:components.cta-section />
-</div> 
+</div>

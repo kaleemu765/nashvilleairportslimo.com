@@ -1,4 +1,55 @@
 <div>
+    @verbatim
+        <script type="application/ld+json">
+                    {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What types of events do you provide limo services for?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We provide limo services for birthdays, anniversaries, proms, weddings, corporate events, and private celebrations."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I book a limo for special events in Nashville in advance?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, you can book in advance, and we also accept last-minute bookings depending on availability."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you offer prom limo services in Nashville?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, we offer safe and stylish prom limo services for students attending special events."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is your special occasion limo service affordable?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We offer affordable pricing and flexible packages without compromising on luxury and service quality."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you provide VIP limo services for events?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, our VIP limo service offers premium vehicles, professional chauffeurs, and personalized experiences."
+                  }
+                }
+              ]
+            }
+
+        </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top service-banner banner-special-occasion">
         <div class="container">
             <div class="row">
@@ -44,8 +95,9 @@
                                             <h2>Nashville Special Occasion Limo Service</h2>
                                         </div>
                                         <p>
-                                            Every special moment deserves to be celebrated in style, and our <a class="internal-link"
-                                                wire:navigate href="{{ route('home') }}">Nashville special occasion limo
+                                            Every special moment deserves to be celebrated in style, and our <a
+                                                class="internal-link" wire:navigate href="{{ route('home') }}">Nashville
+                                                special occasion limo
                                                 service</a> is designed to elevate your experience from ordinary to
                                             unforgettable. Whether it’s a birthday, anniversary, graduation, or any
                                             milestone event, we provide luxurious transportation that adds elegance and

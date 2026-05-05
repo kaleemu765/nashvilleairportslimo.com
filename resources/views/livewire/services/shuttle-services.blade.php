@@ -1,4 +1,54 @@
 <div>
+    @verbatim
+        <script type="application/ld+json">
+                {
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  "mainEntity": [
+                    {
+                      "@type": "Question",
+                      "name": "What are shuttle services in Nashville?",
+                      "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shuttle services in Nashville provide shared or private transportation for airport transfers and city travel, offering a reliable and affordable travel option."
+                      }
+                    },
+                    {
+                      "@type": "Question",
+                      "name": "Do you offer airport shuttle service in Nashville?",
+                      "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes, we provide airport shuttle service in Nashville with timely pickups, flight tracking, and professional drivers for a stress-free experience."
+                      }
+                    },
+                    {
+                      "@type": "Question",
+                      "name": "What is included in meet and greet airport service?",
+                      "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Meet and greet airport service includes chauffeur assistance, luggage help, and a personalized pickup experience at the airport."
+                      }
+                    },
+                    {
+                      "@type": "Question",
+                      "name": "Are your shuttle services affordable?",
+                      "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes, we offer affordable shuttle services with transparent pricing and no hidden fees while maintaining high service quality."
+                      }
+                    },
+                    {
+                      "@type": "Question",
+                      "name": "How do I book shuttle services near me?",
+                      "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "You can book shuttle services online or contact our team directly for quick and convenient scheduling."
+                      }
+                    }
+                  ]
+                }
+                    </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top service-banner banner-shuttle-services">
         <div class="container">
             <div class="row">
@@ -57,7 +107,9 @@
 
                                         </p>
                                         <p>
-                                            We focus on delivering consistent and <a class="internal-link" href="{{ route('home') }}" wire:navigate>professional shuttle services</a>
+                                            We focus on delivering consistent and <a class="internal-link"
+                                                href="{{ route('home') }}" wire:navigate>professional shuttle
+                                                services</a>
                                             that you can trust. Our team plans each ride carefully, ensuring timely
                                             pickups and efficient routes. We maintain clean and well-equipped vehicles
                                             that provide comfort throughout your journey. With our commitment to
@@ -70,15 +122,18 @@
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('img/services-details/shuttle-services/professional-shuttle.webp') }}"
-                                    alt="Professional Shuttle Service Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Professional Shuttle Service Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                         </div>
 
                         <!-- Reliable Airport Shuttle Section -->
-                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                            style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
                                 <img src="{{ asset('img/services-details/shuttle-services/reliable-airport-shuttle.webp') }}"
-                                    alt="Reliable Airport Shuttle Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Reliable Airport Shuttle Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                             <div class="col-md-6 order-1 order-md-2">
                                 <div class="sid-service-detail-content">
@@ -89,7 +144,7 @@
                                             Our airport shuttle service offers a convenient way to
                                             <a class="internal-link" href="{{ route('airport-transportation') }}"
                                                 wire:navigate>travel to and from
-                                            the airport</a> without any hassle. We track your flight
+                                                the airport</a> without any hassle. We track your flight
                                             schedules and adjust pickup times to ensure you never miss a ride. Our
                                             drivers arrive on time and assist with your luggage, making your journey
                                             smooth from start to finish. Whether you travel for business or leisure, our
@@ -114,7 +169,8 @@
                             <div class="service-description-block mb-5">
                                 <h3> Comprehensive Airport Transportation Services</h3>
                                 <p>
-                                    Our <a class="internal-link" href="{{ route('airport-transportation') }}">airport transportation services</a> cover all your travel
+                                    Our <a class="internal-link" href="{{ route('airport-transportation') }}">airport
+                                        transportation services</a> cover all your travel
                                     needs, from pickups to drop-offs and everything in between. We provide flexible
                                     options that cater to different preferences and group sizes. Whether you need a
                                     shared shuttle or a private ride, we offer solutions that match your requirements.
@@ -131,7 +187,8 @@
                             </div>
 
                             <!-- Nashville Airport Shuttle Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <h3>Nashville Airport Shuttle for Easy Travel
@@ -156,7 +213,8 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/shuttle-services/nashville-airport.webp') }}"
-                                        alt="Nashville Airport Shuttle" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Nashville Airport Shuttle"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -165,8 +223,9 @@
                                 <h3>Meet and Greet Airport Service for a Premium Experience</h3>
                                 <p>
                                     Our meet and greet airport service provides a personalized travel experience for
-                                    passengers who want extra convenience. Our <a class="internal-link" href="{{ route('chauffeur-service') }}"
-                                        wire:navigate> professional chauffeurs </a>
+                                    passengers who want extra convenience. Our
+                                    <a class="internal-link" href="{{ route('chauffeur-service') }}" wire:navigate>
+                                        professional chauffeurs </a>
                                     welcome you at the airport, assist with your luggage, and guide you to your
                                     vehicle. This service ensures a smooth transition from the airport to your
                                     destination without any confusion or delays.
@@ -209,7 +268,8 @@
                                         <h3>Best Airport Limo Service Nashville for Luxury Travel
                                         </h3>
                                         <p>
-                                            Our <a class="internal-link" href="{{ route('home') }}" wire:navigate>best airport limo service Nashville </a> offers a luxurious travel
+                                            Our <a class="internal-link" href="{{ route('home') }}" wire:navigate>best
+                                                airport limo service Nashville </a> offers a luxurious travel
                                             experience for those who prefer comfort and style. We provide high-end
                                             vehicles equipped with modern amenities to ensure a relaxing journey. Our
                                             professional chauffeurs deliver exceptional service, making your airport
@@ -227,7 +287,8 @@
                                 </div>
                                 <div class="col-md-6 order-2 order-md-1">
                                     <img src="{{ asset('img/services-details/shuttle-services/best-airport-limo.webp') }}"
-                                        alt="Best Airport Limo Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Best Airport Limo Nashville"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
@@ -245,8 +306,8 @@
                                 </p>
                                 <p>
                                     We also focus on delivering a customer-centered experience that meets your needs.
-                                    From <a class="internal-link" href="{{ route('book-online') }}"
-                                        wire:navigate> easy booking</a> to timely service, we ensure every aspect of
+                                    From <a class="internal-link" href="{{ route('book-online') }}" wire:navigate> easy
+                                        booking</a> to timely service, we ensure every aspect of
                                     your
                                     journey is handled professionally. Our goal is to provide shuttle services that
                                     combine safety, comfort, and reliability, giving you peace of mind every time you
@@ -270,7 +331,8 @@
                                                 data-bs-toggle="collapse" data-bs-target="#collapseOne"
                                                 aria-expanded="true" aria-controls="collapseOne"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">What are shuttle services in Nashville?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">What are shuttle services in
+                                                    Nashville?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseOne" class="accordion-collapse collapse show"
@@ -278,10 +340,12 @@
                                             <div class="accordion-body py-3 px-4 bg-white"
                                                 style="line-height: 1.8; color: #666;">
                                                 <p>Our shuttle services focus on providing comfort, reliability, and
-                                                punctuality. We ensure that every ride meets high standards of quality,
-                                                making your travel experience smooth and enjoyable. Whether you need
-                                                airport transportation or local travel, our shuttle services provide a
-                                                dependable solution.</p>
+                                                    punctuality. We ensure that every ride meets high standards of
+                                                    quality,
+                                                    making your travel experience smooth and enjoyable. Whether you need
+                                                    airport transportation or local travel, our shuttle services provide
+                                                    a
+                                                    dependable solution.</p>
                                             </div>
                                         </div>
                                     </div>
@@ -289,11 +353,12 @@
                                     <!-- FAQ Item 2 -->
                                     <div class="accordion-item border-0 mb-3 shadow-sm rounded overflow-hidden">
                                         <div class="accordion-header" id="headingTwo">
-                                            <button class="accordion-button collapsed fw-bold pt-3 pb-2 px-4" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                                            <button class="accordion-button collapsed fw-bold pt-3 pb-2 px-4"
+                                                type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo"
                                                 aria-expanded="false" aria-controls="collapseTwo"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">Do you offer airport shuttle service in Nashville?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">Do you offer airport shuttle
+                                                    service in Nashville?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseTwo" class="accordion-collapse collapse"
@@ -301,10 +366,12 @@
                                             <div class="accordion-body py-3 px-4 bg-white"
                                                 style="line-height: 1.8; color: #666;">
                                                 <p>Yes, we provide professional airport shuttle service in Nashville for
-                                                travelers who need reliable transportation. Our service ensures timely
-                                                pickups and drop-offs, allowing you to travel without stress. We monitor
-                                                flight schedules and adjust accordingly to provide a seamless
-                                                experience.</p>
+                                                    travelers who need reliable transportation. Our service ensures
+                                                    timely
+                                                    pickups and drop-offs, allowing you to travel without stress. We
+                                                    monitor
+                                                    flight schedules and adjust accordingly to provide a seamless
+                                                    experience.</p>
                                             </div>
                                         </div>
                                     </div>
@@ -312,11 +379,12 @@
                                     <!-- FAQ Item 3 -->
                                     <div class="accordion-item border-0 mb-3 shadow-sm rounded overflow-hidden">
                                         <div class="accordion-header" id="headingThree">
-                                            <button class="accordion-button collapsed fw-bold pt-3 pb-2 px-4" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapseThree"
+                                            <button class="accordion-button collapsed fw-bold pt-3 pb-2 px-4"
+                                                type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree"
                                                 aria-expanded="false" aria-controls="collapseThree"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">What is included in meet and greet airport service?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">What is included in meet and
+                                                    greet airport service?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseThree" class="accordion-collapse collapse"
@@ -340,11 +408,12 @@
                                     <!-- FAQ Item 4 -->
                                     <div class="accordion-item border-0 mb-3 shadow-sm rounded overflow-hidden">
                                         <div class="accordion-header" id="headingFour">
-                                            <button class="accordion-button collapsed fw-bold pt-3 pb-2 px-4" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapseFour"
+                                            <button class="accordion-button collapsed fw-bold pt-3 pb-2 px-4"
+                                                type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour"
                                                 aria-expanded="false" aria-controls="collapseFour"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">Are your shuttle services affordable?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">Are your shuttle services
+                                                    affordable?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseFour" class="accordion-collapse collapse"
@@ -367,11 +436,12 @@
                                     <!-- FAQ Item 5 -->
                                     <div class="accordion-item border-0 mb-3 shadow-sm rounded overflow-hidden">
                                         <div class="accordion-header" id="headingFive">
-                                            <button class="accordion-button collapsed fw-bold pt-3 pb-2 px-4" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapseFive"
+                                            <button class="accordion-button collapsed fw-bold pt-3 pb-2 px-4"
+                                                type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive"
                                                 aria-expanded="false" aria-controls="collapseFive"
                                                 style="background: #fdfdfd; color: #333; font-size: 1.1rem;">
-                                                <h3 class="m-0" style="font-size: inherit;">How do I book shuttle services near me?</h3>
+                                                <h3 class="m-0" style="font-size: inherit;">How do I book shuttle
+                                                    services near me?</h3>
                                             </button>
                                         </div>
                                         <div id="collapseFive" class="accordion-collapse collapse"

@@ -1,4 +1,55 @@
 <div>
+    @verbatim
+    <script type="application/ld+json">
+                  {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is included in your chauffeur service in Nashville?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our chauffeur service includes luxury vehicles, professional drivers, timely pickups, and a comfortable travel experience tailored to your needs."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I book a private chauffeur in Nashville TN?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can book a private chauffeur through our website or by contacting our support team for quick and easy reservations."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer executive chauffeur services for business travel?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we provide executive chauffeur services designed for business professionals, ensuring punctual and reliable transportation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is your chauffeur service in Nashville affordable?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we offer competitive and transparent pricing while maintaining high-quality luxury service standards."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide VIP chauffeur service in Nashville TN?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, our VIP chauffeur service includes premium vehicles, personalized travel plans, and exclusive features for a luxury experience."
+              }
+            }
+          ]
+        }
+
+    </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top service-banner banner-chauffeur-service">
         <div class="container">
             <div class="row">

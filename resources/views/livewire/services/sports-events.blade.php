@@ -1,4 +1,54 @@
 <div>
+    @verbatim
+    <script type="application/ld+json">
+                           {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What types of vehicles are available for sports event transportation?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We offer luxury sedans, stretch limousines, and SUVs for comfortable and stylish sports event transportation."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I book a limo for sports games in Nashville in advance?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, you can book in advance to secure your preferred vehicle, and we also accept last-minute bookings based on availability."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you provide transportation to all stadiums in Nashville?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, we provide reliable transportation to all major stadiums and sports venues in Nashville, TN."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Is your sports event limo service affordable?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We offer affordable pricing and flexible packages without compromising on service quality."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Do you offer private chauffeur services for sports events?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, we provide private chauffeur services for a personalized and convenient sports event transportation experience."
+                  }
+                }
+              ]
+            }
+        </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top service-banner banner-sports-events">
         <div class="container">
             <div class="row">

@@ -1,4 +1,56 @@
 <div>
+    @verbatim
+        <script type="application/ld+json">
+                  {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is included in your Nashville sightseeing limo service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our sightseeing limo service includes a luxury vehicle, professional chauffeur, customizable tour routes, and a comfortable travel experience to explore Nashville’s top attractions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I book a city tour limo in Nashville TN?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can easily book a city tour limo through our website or by contacting our customer service team for quick and convenient reservations."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are your sightseeing limo services affordable?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we offer affordable city tour limo services in Nashville with competitive pricing while maintaining high-quality luxury standards."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer VIP tour limo services in Nashville?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we provide VIP Nashville tour limo services with premium vehicles, personalized experiences, and exclusive features for special occasions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I customize my Nashville sightseeing tour?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. Our tours are fully customizable, allowing you to choose destinations, duration, and preferences for a personalized experience."
+              }
+            }
+          ]
+        }
+
+
+    </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top service-banner banner-tours-and-sightseeing">
         <div class="container">
             <div class="row">
@@ -137,7 +189,8 @@
                             </div>
 
                             <!-- Luxury Sightseeing Tours Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
@@ -190,7 +243,8 @@
                             </div>
 
                             <!-- VIP Tour Limo Service Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <div class="custom-heading">

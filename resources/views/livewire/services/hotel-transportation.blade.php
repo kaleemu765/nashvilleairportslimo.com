@@ -1,4 +1,55 @@
 <div>
+    @verbatim
+    <script type="application/ld+json">
+              {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does your hotel transportation service in Nashville include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our service includes luxury vehicles, professional chauffeurs, timely pickups, and comfortable transfers between the airport and hotels or other destinations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I book a hotel limo pickup in Nashville TN?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can easily book your hotel limo pickup through our website or by contacting our support team for quick and convenient reservations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you provide airport to hotel limo service in Nashville?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer reliable airport to hotel limo services with real-time flight tracking and timely pickups for a stress-free experience."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is your hotel shuttle limo service suitable for groups?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, our shuttle limo service is ideal for groups and families, offering spacious vehicles and comfortable travel options."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are your chauffeur hotel transfers in Nashville reliable?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. Our chauffeur services are professional, punctual, and focused on providing a safe and comfortable travel experience."
+      }
+    }
+  ]
+}
+
+    </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top service-banner banner-hotel-transportation">
         <div class="container">
             <div class="row">
@@ -47,13 +98,12 @@
 
                                         <p>
                                             Our <a class="internal-link" wire:navigate
-                                                href="{{ route('home') }}">hotel transportation service in
-                                                Nashville</a> is designed to provide travelers with a smooth and
-                                            dependable way to reach their destination. Whether you are arriving in the
-                                            city for business or leisure, having a reliable transportation option
-                                            ensures your trip starts and ends stress-free. We focus on punctuality,
-                                            comfort, and professionalism, making sure every ride meets the highest
-                                            standards of service.
+                                             href="{{ route('home') }}">hotel transportation service in Nashville</a>
+                                            is designed to provide travelers with a smooth and dependable way to reach
+                                            their destination. Whether you are arriving in the city for business or leisure,
+                                            having a reliable transportation option ensures your trip starts and ends
+                                            stress-free. We focus on punctuality, comfort, and professionalism, making
+                                            sure every ride meets the highest standards of service.
                                         </p>
                                         <p>
                                             With our Nashville hotel transportation limo service, you can avoid the

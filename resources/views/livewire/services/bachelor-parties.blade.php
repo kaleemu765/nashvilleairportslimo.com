@@ -1,4 +1,60 @@
 <div>
+    @verbatim
+    <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+        {
+        "@type": "Question",
+        "name": "What is included in a bachelor party limo service in Nashville?",
+        "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A bachelor party limo service in Nashville typically includes luxury seating, sound systems, LED lighting,
+        professional chauffeurs, and a comfortable ride between destinations. Some services also offer customizable features
+        for special events."
+        }
+        },
+        {
+        "@type": "Question",
+        "name": "How many people can fit in a Nashville party bus?",
+        "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Nashville party bus can accommodate small to large groups, typically ranging from 10 to 30 passengers
+        depending on the vehicle size and configuration."
+        }
+        },
+        {
+        "@type": "Question",
+        "name": "Is party transportation in Nashville safe for bachelor parties?",
+        "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, professional party transportation services in Nashville prioritize safety with experienced drivers and
+        well-maintained vehicles, ensuring a secure and enjoyable experience."
+        }
+        },
+        {
+        "@type": "Question",
+        "name": "Why choose a limo instead of driving yourself?",
+        "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choosing a limo allows you to relax, avoid parking issues, stay together as a group, and enjoy a premium
+        experience without worrying about driving responsibilities."
+        }
+        },
+        {
+        "@type": "Question",
+        "name": "Can I book transportation for both bachelor and bachelorette parties?",
+        "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, limousine and party bus services in Nashville cater to both bachelor and bachelorette parties,
+        offering flexible options for different group sizes and preferences."
+        }
+        }
+        ]
+        }
+        </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top service-banner banner-bachelor-parties">
         <div class="container">
             <div class="row">
@@ -42,7 +98,8 @@
                                 <div class="sid-service-detail-content">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
-                                        <h2>Bachelor Parties Transportation in Nashville: Ride in Style and Comfort</h2>
+                                            <h2>Bachelor Parties Transportation in Nashville: Ride in Style and Comfort
+                                            </h2>
                                         </div>
                                         <p>
                                             Planning bachelor parties in Nashville should be exciting, not stressful.
@@ -54,9 +111,9 @@
                                             time.
                                         </p>
                                         <p>
-                                            Choosing a <a class="internal-link"
-                                                href="{{ route('home') }}" wire:navigate> Nashville
-                                                bachelor party bus rental</a> or limousine service
+                                            Choosing a <a class="internal-link" href="{{ route('home') }}"
+                                                wire:navigate>
+                                                Nashville bachelor party bus rental</a> or limousine service
                                             adds a premium touch to your celebration. You do not have to worry about
                                             parking, traffic, or coordinating multiple cars. Instead, you enjoy a
                                             seamless experience with comfortable seating, music systems, and a
@@ -68,15 +125,18 @@
                             </div>
                             <div class="col-md-6">
                                 <img src="{{ asset('img/services-details/bachelor-party-detail/bachelor-parties-transportation.webp') }}"
-                                    alt="Bachelor Party Transportation Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Bachelor Party Transportation Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                         </div>
 
                         <!-- Bachelor Party Limo Service Section -->
-                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5; ">
+                        <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                            style="background-color: #f5f5f5; ">
                             <div class="col-md-6 order-2 order-md-1">
                                 <img src="{{ asset('img/services-details/bachelor-party-detail/bachelor-party-limo.webp') }}"
-                                    alt="Bachelor Party Limo Nashville" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                    alt="Bachelor Party Limo Nashville"
+                                    class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                             </div>
                             <div class="col-md-6 order-1 order-md-2">
                                 <div class="sid-service-detail-content">
@@ -112,7 +172,8 @@
                                 <h3>Nashville Party Limo for Bachelor Party Nights</h3>
                                 <p>
                                     A Nashville party limo for <a class="internal-link"
-                                        href="{{ route('sports-events') }}"wire:navigate>bachelor party events</a> is more
+                                        href="{{ route('sports-events') }}" wire:navigate>bachelor party events</a> is
+                                    more
                                     than
                                     just transportation, it is part of the celebration. These vehicles are equipped with
                                     features that keep the energy high throughout the night. From surround sound systems
@@ -130,7 +191,8 @@
                             </div>
 
                             <!-- Nashville Bachelor Party Bus Rental Section -->
-                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded" style="background-color: #f5f5f5;">
+                            <div class="row stretch-tablet align-items-center my-5 p-3 rounded"
+                                style="background-color: #f5f5f5;">
                                 <div class="col-md-6 order-1">
                                     <div class="service-description-block">
                                         <h3>Nashville Bachelor Party Bus Rental for Large Groups
@@ -158,14 +220,15 @@
                                 </div>
                                 <div class="col-md-6 order-2">
                                     <img src="{{ asset('img/services-details/bachelor-party-detail/nashville-bachelor-party.webp') }}"
-                                        alt="Nashville Bachelor Party Bus" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Nashville Bachelor Party Bus"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 
                             <!-- Bachelor/Bachelorette Party Limousine Service Section -->
                             <div class="service-description-block mb-5">
                                 <div class="custom-heading">
-                                <h2>Bachelor/Bachelorette Parties Limousine Service for Every Celebration</h2>
+                                    <h2>Bachelor/Bachelorette Parties Limousine Service for Every Celebration</h2>
                                 </div>
                                 <p>
                                     Bachelor and bachelorette parties often share the same goal, creating unforgettable
@@ -198,8 +261,8 @@
                                         distractions and ensures that your plans run smoothly from start to finish.
                                     </p>
                                     <p>
-                                        <a class="internal-link" href="{{ route('hourly-limo') }}"
-                                            wire:navigate>Hourly party bus rentals</a> also enhance safety, which is
+                                        <a class="internal-link" href="{{ route('hourly-limo') }}" wire:navigate>Hourly
+                                            party bus rentals</a> also enhance safety, which is
                                         especially important during celebrations. Professional drivers are experienced
                                         and ensure that everyone reaches their destination securely. This peace of mind
                                         lets you focus entirely on having fun. Whether you choose a limo or a party bus,
@@ -214,11 +277,11 @@
                                 <div class="col-md-6 order-1 order-md-2">
                                     <div class="service-description-block">
                                         <div class="custom-heading">
-                                        <h2>Nashville Bachelorette and Bachelor Party Experiences Combined</h2>
+                                            <h2>Nashville Bachelorette and Bachelor Party Experiences Combined</h2>
                                         </div>
                                         <p>
-                                            <a class="internal-link" href="{{ route('home') }}"
-                                                wire:navigate>Nashville limo service</a> is known for its vibrant
+                                            <a class="internal-link" href="{{ route('home') }}" wire:navigate>Nashville
+                                                limo service</a> is known for its vibrant
                                             nightlife, making it a
                                             top destination for both bachelor and Nashville bachelorette celebrations.
                                             Combining great venues with premium transportation creates a complete party
@@ -236,7 +299,8 @@
                                 </div>
                                 <div class="col-md-6 order-2 order-md-1">
                                     <img src="{{ asset('img/services-details/bachelor-party-detail/nashville-bachelorette.webp') }}"
-                                        alt="Nashville Bachelorette Experience" class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
+                                        alt="Nashville Bachelorette Experience"
+                                        class="img-fluid rounded shadow-sm img-stretch-tablet d-block mx-auto">
                                 </div>
                             </div>
 

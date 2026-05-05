@@ -13,6 +13,57 @@
 @endphp
 
 <div>
+
+    @verbatim
+            <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What areas do you serve in Nashville?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We provide limo, chauffeur, and executive car services throughout Nashville, TN, including the airport, downtown, Midtown, Music Row, Opryland, and surrounding areas."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are your limo services available 24/7?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes! Our limo and chauffeur services in Nashville are available 24 hours a day, 7 days a week, including holidays."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I book a luxury car or limo service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can easily book online through our website, call our reservation team, or request a quote directly for your preferred date and vehicle."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What types of vehicles do you offer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We offer a range of premium vehicles, including luxury sedans, SUVs, stretch limousines, and executive cars to fit any occasion or group size."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide chauffeur services for corporate events?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, our professional chauffeur services are ideal for corporate events, business travel, airport transfers, and VIP transportation."
+              }
+            }
+          ]
+        }
+        </script>
+    @endverbatim
     <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
         <div class="carousel-inner">
             <!-- First Slide -->
@@ -365,8 +416,7 @@
                                 <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
                                     <span> Book Now </span>
                                 </a>
-                                <a wire:navigate href="{{ route('wedding-limo') }}"
-                                    class="btn btn-bin-transparent">
+                                <a wire:navigate href="{{ route('wedding-limo') }}" class="btn btn-bin-transparent">
                                     <span style="color: #8b6914"> Read More </span>
                                 </a>
                             </div>

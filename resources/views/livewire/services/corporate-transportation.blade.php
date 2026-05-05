@@ -1,4 +1,54 @@
 <div>
+    @verbatim
+            <script type="application/ld+json">
+             {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is corporate transportation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Corporate transportation refers to professional travel services designed for businesses, including executive travel, airport transfers, and transportation for meetings and corporate events."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why is corporate transportation important for businesses?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Corporate transportation ensures reliable and efficient travel for employees and clients, helping businesses maintain professionalism, improve productivity, and manage time effectively."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What types of vehicles are used in corporate transportation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Corporate transportation services typically offer executive sedans, SUVs, and luxury vehicles equipped with modern amenities to ensure comfort and convenience."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are corporate transportation services suitable for events?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, corporate transportation services are ideal for events such as conferences, meetings, and seminars, providing organized and efficient travel for attendees."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do corporate transportation services ensure safety?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "These services use professional chauffeurs, maintain their vehicles regularly, and follow strict safety standards to ensure a secure and reliable travel experience."
+              }
+            }
+          ]
+        }
+    </script>
+    @endverbatim
     {{-- Simplicity is the ultimate sophistication. - Leonardo da Vinci --}}
 
     <div class="page-title-style01 page-title-negative-top service-banner banner-corporate-transportation">

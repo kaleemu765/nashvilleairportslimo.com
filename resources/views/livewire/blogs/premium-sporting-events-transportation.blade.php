@@ -1,4 +1,55 @@
 <div>
+    @verbatim
+        <script type="application/ld+json">
+               {
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "@type": "Question",
+                  "name": "What is a sporting events transportation service for FIFA World Cup 2026?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A sporting events transportation service provides pre-booked luxury or group travel to stadiums for events like FIFA World Cup 2026. It includes limos, shuttles, SUVs, and buses for stress-free match-day transportation in Atlanta."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Why should I book transportation for FIFA 2026 matches in Atlanta?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Booking transportation ensures on-time arrival, avoids traffic congestion, eliminates parking issues, and provides a comfortable and safe journey to the stadium during FIFA World Cup 2026 matches."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "What types of vehicles are used for sporting events transportation service?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Common options include luxury limousines, party buses, private SUVs, and group shuttle buses. These options serve both small and large groups attending sporting events like FIFA 2026."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "Can I book airport to stadium transportation in Atlanta for FIFA 2026?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, many transportation providers offer direct airport to stadium transfers in Atlanta. This service includes pickup from the airport, luggage assistance, and direct drop-off at hotels or stadiums."
+                  }
+                },
+                {
+                  "@type": "Question",
+                  "name": "How early should I book sporting events transportation service for FIFA World Cup 2026?",
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It is recommended to book at least 2 to 4 weeks in advance due to high demand during FIFA World Cup 2026 matches in Atlanta. Early booking ensures availability and better pricing."
+                  }
+                }
+              ]
+            }
+
+            </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top"
         style="background-image: url('{{ asset('img/blogs/premium-sporting/premium-sporting-banner.webp') }}'); background-size: cover; background-position: center;">
         <div class="container">

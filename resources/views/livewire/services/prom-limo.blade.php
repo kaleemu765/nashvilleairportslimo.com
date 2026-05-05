@@ -1,4 +1,56 @@
 <div>
+    @verbatim
+            <script type="application/ld+json">
+                    {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Are prom limo services safe for students?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, our services prioritize safety with trained chauffeurs and well-maintained vehicles."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can parents track or contact the driver?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we provide communication options for added peace of mind."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer group transportation for prom?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we have vehicles that can accommodate groups of students."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide airport transportation for prom attendees?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we offer airport transportation Nashville services for out-of-town guests."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How early should I book prom limo services?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It’s recommended to book in advance to ensure availability."
+              }
+            }
+          ]
+        }
+
+        </script>
+    @endverbatim
+
     <div class="page-title-style01 page-title-negative-top service-banner banner-prom-limo">
         <div class="container">
             <div class="row">
@@ -44,8 +96,9 @@
                                     <div class="service-description-block">
                                         <h3>Make Your Prom Night Unforgettable</h3>
                                         <p>
-                                            Prom night is one of the most exciting events for students, and our <a wire:navigate class="internal-link" href="{{ route('home') }}">prom
-                                            limo services in Nashville</a> are designed to make it truly
+                                            Prom night is one of the most exciting events for students, and our <a
+                                                wire:navigate class="internal-link" href="{{ route('home') }}">prom
+                                                limo services in Nashville</a> are designed to make it truly
                                             unforgettable. At Nashville Airport Limo, we provide stylish and comfortable
                                             transportation that ensures you arrive at your event in elegance. Whether
                                             you’re traveling solo, with a date, or in a group, our services add a touch
@@ -90,7 +143,8 @@
                                         </p>
                                         <p>
                                             Our <a class="internal-link" href="{{ route('chauffeur-service') }}"
-                                                wire:navigate>chauffeur service for prom</a> offers peace of mind for both students and
+                                                wire:navigate>chauffeur service for prom</a> offers peace of mind for
+                                            both students and
                                             parents. We ensure timely pickups and drop-offs, helping you stay on
                                             schedule throughout the evening. With our <a class="internal-link"
                                                 href="{{ route('hourly-limo') }}" wire:navigate>prom hourly car service

@@ -1,5 +1,72 @@
 <div>
-    <div class="page-title-style01 page-title-negative-top" style="background-image: url('{{ asset('img/blogs/smyrna/smyrna-banner.webp') }}'); background-size: cover; background-position: center;">
+    @verbatim
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is Smyrna Airport (MQY) and who uses it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Smyrna Airport (MQY), also known as Smyrna/Rutherford County Regional Airport, is a general aviation and charter airport located about 20 miles southeast of Nashville. It is used primarily by private flyers, charter travelers, and corporate aviation clients who prefer a quieter, more personalized airport experience."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I get a limo service directly to Smyrna Airport (MQY)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Nashville Airports Limo provides dedicated limo and luxury car service directly to and from Smyrna Airport. We serve both departures and arrivals, with curbside or ramp-side pickup depending on the terminal."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How far is Smyrna Airport from Downtown Nashville?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Smyrna Airport (MQY) is approximately 20–25 miles southeast of Downtown Nashville, which is typically a 30–40 minute drive depending on traffic conditions on I-24."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Smyrna Airport limo service available for corporate and charter travelers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. Our Smyrna Airport limo service is especially popular with corporate travelers and charter flight clients who value privacy, punctuality, and a luxury vehicle experience without the crowds of BNA."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What vehicles are available for Smyrna Airport transfers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We offer the full Nashville Airports Limo fleet for Smyrna Airport transfers — including luxury sedans, SUVs, Sprinter vans, and stretch limousines. Every vehicle is late-model, immaculately maintained, and driven by a professional chauffeur."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I book Smyrna Airport limo service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Visit nashvilleairportslimo.com, select Smyrna Airport (MQY) as your pickup or drop-off location, choose your vehicle, and confirm your booking. You can also call or text us 24/7. We recommend booking at least 24 hours in advance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Nashville Airports Limo track private flights at Smyrna Airport?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For private and charter flight arrangements, our dispatch team monitors your estimated arrival time and can coordinate directly with the Smyrna Airport FBO (Fixed-Base Operator) to ensure your chauffeur is ready when you deplane."
+              }
+            }
+          ]
+        }
+    </script>
+    @endverbatim
+    <div class="page-title-style01 page-title-negative-top"
+        style="background-image: url('{{ asset('img/blogs/smyrna/smyrna-banner.webp') }}'); background-size: cover; background-position: center;">
         <div class="container">
             <div class="row">
                 <div class="col-md-12">
@@ -222,7 +289,8 @@
                         <div class="table-responsive mb-40 mt-4">
                             <table class="table shadow-sm rounded overflow-hidden"
                                 style="border: 1px solid #f1f1f1; border-collapse: separate; border-spacing: 0;">
-                                <thead class="text-center" style="background-color: #fdfaf5; border-bottom: 2px solid #e8b470;">
+                                <thead class="text-center"
+                                    style="background-color: #fdfaf5; border-bottom: 2px solid #e8b470;">
                                     <tr>
                                         <th
                                             style="color: #8b6914; font-weight: 700; text-transform: uppercase; padding: 15px; border: none;">

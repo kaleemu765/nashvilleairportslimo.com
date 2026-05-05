@@ -1,4 +1,70 @@
 <div>
+    @verbatim
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I book a limo to Nashville International Airport (BNA)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Booking is simple. Visit nashvilleairportslimo.com, enter your pickup address, select your vehicle type, choose your date and flight details, and confirm. You can also call or text us 24/7 for immediate assistance."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Nashville Airports Limo track my flight at BNA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We use real-time flight tracking software linked to your BNA flight number. If your flight is delayed or arrives early, your chauffeur adjusts automatically — you never have to call us to update your status."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where does my limo driver meet me at BNA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "After baggage claim, your chauffeur will meet you in the designated Ground Transportation pickup area. They will have a sign with your name. For curbside pickup, they will text you their exact location."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What types of vehicles are available for BNA airport transfers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We offer luxury sedans for solo or business travelers, SUVs for small groups or extra luggage, Sprinter vans for larger groups, and stretch limousines for special occasions. All vehicles are late-model, clean, and fully maintained."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How early should I book a Nashville airport limo service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We recommend booking at least 24–48 hours in advance to guarantee vehicle availability. For peak travel dates like holidays and major Nashville events, booking 1–2 weeks ahead is advised."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Nashville Airports Limo service available 24 hours a day?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. We operate 24/7, 365 days a year — including holidays. Whether your flight lands at 2 AM or departs at 4 AM, a professional chauffeur will be ready for you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What areas does Nashville Airports Limo serve from BNA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We serve all of Greater Nashville including Downtown Nashville, Franklin, Brentwood, Murfreesboro, Hendersonville, Gallatin, and surrounding Middle Tennessee communities."
+              }
+            }
+          ]
+        }
+    </script>
+    @endverbatim
     <div class="page-title-style01 page-title-negative-top"
         style="background-image: url('{{ asset('img/blogs/nashville-airport/nashville-international-banner.webp') }}'); background-size: cover; background-position: center;">
         <div class="container">
