@@ -1,5 +1,4 @@
 <div>
-        @verbatim
     @verbatim
     <script type="application/ld+json">
         {
