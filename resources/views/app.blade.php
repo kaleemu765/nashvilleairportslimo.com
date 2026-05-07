@@ -1008,10 +1008,10 @@
             const isMobile = window.innerWidth <= 768;
             const loadScripts = function () {
                 const scripts = [
-                    { src: '{{ asset('js/ nprogress.js') }}', defer: true },
+                    { src: '{{ asset('js/nprogress.js') }}', defer: true },
                 { src: '{{ asset('js/custom.js')
         }}', defer: true },
-        { src: '{{ asset('js / include.js') }}', defer: true }
+        { src: '{{ asset('js/include.js') }}', defer: true }
                 ];
         scripts.forEach(function (config) {
             const script = document.createElement('script');

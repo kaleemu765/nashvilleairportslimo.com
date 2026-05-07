@@ -21,6 +21,7 @@ use App\Livewire\Services\SpecialOccasion;
 use App\Livewire\Services\SportsEvents;
 use App\Livewire\Services\ToursAndSightseeing;
 use App\Livewire\Services\WeddingLimo;
+use App\Livewire\Services\WineTours;
 
 // Blogs
 use App\Livewire\Blogs\ClarksvilleRegionalAirport;
@@ -59,4 +60,5 @@ Route::get('our-services/tours-and-sightseeing', ToursAndSightseeing::class)->na
 Route::get('our-services/corporate-transportation', CorporateTransportation::class)->name('corporate-transportation');
 Route::get('our-services/hotel-transportation', HotelTransportation::class)->name('hotel-transportation');
 Route::get('our-services/chauffeur-service', ChauffeurService::class)->name('chauffeur-service');
+Route::get('our-services/wine-tours', WineTours::class)->name('wine-tours');
 

@@ -77,6 +77,12 @@
                     </a>
                 </li>
                 <li>
+                    <a wire:navigate href="{{ route('wine-tours') }}"
+                        class="{{ request()->routeIs('wine-tours') ? 'sid-active' : '' }}">
+                        Wine Tours <i class="bi bi-chevron-right"></i>
+                    </a>
+                </li>
+                <li>
                     <a wire:navigate href="{{ route('chauffeur-service') }}"
                         class="{{ request()->routeIs('chauffeur-service') ? 'sid-active' : '' }}">
                         Chauffeur Service <i class="bi bi-chevron-right"></i>
@@ -92,7 +98,7 @@
                 <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin btn-yellow">
                     <span>Book Online</span>
                 </a>
-                <a wire:navigate href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
+                <a href="tel:{{ config('site.contact_number_tel') }}" class="btn btn-bin-transparent">
                     <span>Call Us</span>
                 </a>
             </div>

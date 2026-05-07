@@ -53,6 +53,7 @@
                             <li><a wire:navigate href="{{ route('tours-and-sightseeing') }}">Tours & Sightseeing</a></li>
                             <li><a wire:navigate href="{{ route('corporate-transportation') }}">Corporate Transportation</a></li>
                             <li><a wire:navigate href="{{ route('hotel-transportation') }}">Hotel Transportation</a></li>
+                            <li><a wire:navigate href="{{ route('wine-tours') }}">Wine Tours</a></li>
                             <li><a wire:navigate href="{{ route('chauffeur-service') }}">Chauffeur Service</a></li>
                         </ul>
                     </div>

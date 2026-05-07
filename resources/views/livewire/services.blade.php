@@ -278,12 +278,12 @@
                                         countryside.
                                     </p>
                                     <div class="d-flex gap-2 mt-20">
-                                        <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
+                                         <a wire:navigate href="{{ route('book-online') }}" class="btn btn-bin">
                                             <span> Book Now </span>
                                         </a>
-                                        <a href="tel:{{ config('site.contact_number_tel') }}"
+                                        <a wire:navigate href="{{ route('wine-tours') }}"
                                             class="btn btn-bin-transparent">
-                                            <span style="color: #8b6914">Call Now</span>
+                                            <span style="color: #8b6914">Read More</span>
                                         </a>
                                     </div>
                                 </div>
