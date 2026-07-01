@@ -80,7 +80,8 @@
                     class="text-center carousel-caption d-flex flex-column justify-content-center align-items-center h-100">
                     <h1 class="text-white mb-45 slider-text-1">
                         Nashville’s Top Rated Limo & Chauffeur Service
-                    </h1>
+                    </h1> 
+                    
                     <p class="text-white mb-45 slider-text" style="
                             font-weight: 700;
                             text-shadow: 2px 2px 5px #000;
